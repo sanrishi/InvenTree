@@ -8,7 +8,7 @@ msgstr ""
 "Language: vi\n"
 "Project-Id-Version: inventree\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-06-01 11:48\n"
+"PO-Revision-Date: 2026-06-05 13:31\n"
 "Last-Translator: \n"
 "Language-Team: Vietnamese\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
@@ -69,20 +69,21 @@ msgstr "Xóa"
 #: src/pages/Index/Settings/AccountSettings/MFASettings.tsx:148
 #: src/pages/Index/Settings/AccountSettings/MFASettings.tsx:323
 #: src/pages/Index/Settings/AccountSettings/MFASettings.tsx:414
-#: src/tables/FilterSelectDrawer.tsx:382
-#: src/tables/build/BuildOutputTable.tsx:662
+#: src/tables/FilterSelectDrawer.tsx:556
+#: src/tables/FilterSelectDrawer.tsx:606
+#: src/tables/build/BuildOutputTable.tsx:664
 msgid "Cancel"
 msgstr "Hủy bỏ"
 
 #: lib/components/RowActions.tsx:136
 #: src/components/nav/NavigationDrawer.tsx:190
-#: src/forms/PurchaseOrderForms.tsx:917
-#: src/forms/StockForms.tsx:841
-#: src/forms/StockForms.tsx:889
-#: src/forms/StockForms.tsx:955
-#: src/forms/StockForms.tsx:1001
-#: src/forms/StockForms.tsx:1042
-#: src/forms/StockForms.tsx:1158
+#: src/forms/PurchaseOrderForms.tsx:919
+#: src/forms/StockForms.tsx:843
+#: src/forms/StockForms.tsx:891
+#: src/forms/StockForms.tsx:957
+#: src/forms/StockForms.tsx:1003
+#: src/forms/StockForms.tsx:1044
+#: src/forms/StockForms.tsx:1160
 #: src/pages/Index/Settings/AccountSettings/MFASettings.tsx:976
 msgid "Actions"
 msgstr "Chức năng"
@@ -93,7 +94,7 @@ msgstr "Chức năng"
 #: src/components/wizards/ImportPartWizard.tsx:200
 #: src/components/wizards/ImportPartWizard.tsx:233
 #: src/pages/Index/Settings/UserSettings.tsx:74
-#: src/pages/part/PartDetail.tsx:1109
+#: src/pages/part/PartDetail.tsx:1113
 msgid "Search"
 msgstr "Tìm kiếm"
 
@@ -124,28 +125,28 @@ msgstr "Không"
 
 #: lib/enums/ModelInformation.tsx:30
 #: src/components/wizards/OrderPartsWizard.tsx:281
-#: src/forms/BuildForms.tsx:361
-#: src/forms/BuildForms.tsx:438
-#: src/forms/BuildForms.tsx:508
-#: src/forms/BuildForms.tsx:666
-#: src/forms/BuildForms.tsx:830
-#: src/forms/BuildForms.tsx:933
-#: src/forms/PurchaseOrderForms.tsx:913
-#: src/forms/ReturnOrderForms.tsx:244
-#: src/forms/SalesOrderForms.tsx:434
-#: src/forms/StockForms.tsx:368
-#: src/forms/StockForms.tsx:836
-#: src/forms/StockForms.tsx:884
-#: src/forms/StockForms.tsx:950
-#: src/forms/StockForms.tsx:996
-#: src/forms/StockForms.tsx:1037
-#: src/forms/StockForms.tsx:1086
-#: src/forms/StockForms.tsx:1154
-#: src/forms/StockForms.tsx:1202
-#: src/forms/StockForms.tsx:1246
-#: src/forms/TransferOrderForms.tsx:232
-#: src/pages/build/BuildDetail.tsx:258
-#: src/pages/part/PartDetail.tsx:1161
+#: src/forms/BuildForms.tsx:368
+#: src/forms/BuildForms.tsx:450
+#: src/forms/BuildForms.tsx:525
+#: src/forms/BuildForms.tsx:683
+#: src/forms/BuildForms.tsx:847
+#: src/forms/BuildForms.tsx:950
+#: src/forms/PurchaseOrderForms.tsx:915
+#: src/forms/ReturnOrderForms.tsx:246
+#: src/forms/SalesOrderForms.tsx:436
+#: src/forms/StockForms.tsx:370
+#: src/forms/StockForms.tsx:838
+#: src/forms/StockForms.tsx:886
+#: src/forms/StockForms.tsx:952
+#: src/forms/StockForms.tsx:998
+#: src/forms/StockForms.tsx:1039
+#: src/forms/StockForms.tsx:1088
+#: src/forms/StockForms.tsx:1156
+#: src/forms/StockForms.tsx:1204
+#: src/forms/StockForms.tsx:1248
+#: src/forms/TransferOrderForms.tsx:234
+#: src/pages/build/BuildDetail.tsx:260
+#: src/pages/part/PartDetail.tsx:1165
 #: src/pages/part/bom/BomCompare.tsx:203
 #: src/tables/ColumnRenderers.tsx:93
 #: src/tables/build/BuildOrderParametricTable.tsx:29
@@ -165,7 +166,7 @@ msgstr "Phụ kiện"
 #: src/pages/part/CategoryDetail.tsx:284
 #: src/pages/part/CategoryDetail.tsx:339
 #: src/pages/part/CategoryDetail.tsx:381
-#: src/pages/part/PartDetail.tsx:890
+#: src/pages/part/PartDetail.tsx:893
 msgid "Parts"
 msgstr "Phụ tùng"
 
@@ -187,7 +188,7 @@ msgstr ""
 #: src/components/wizards/ImportPartWizard.tsx:807
 #: src/pages/Index/Settings/AdminCenter/Index.tsx:193
 #: src/pages/Index/Settings/SystemSettings.tsx:198
-#: src/pages/part/PartDetail.tsx:846
+#: src/pages/part/PartDetail.tsx:849
 msgid "Parameters"
 msgstr "Thông số"
 
@@ -211,13 +212,13 @@ msgstr "Mẫu thử nghiệm"
 
 #: lib/enums/ModelInformation.tsx:60
 #: src/components/wizards/OrderPartsWizard.tsx:293
-#: src/pages/company/SupplierPartDetail.tsx:421
-#: src/pages/stock/StockDetail.tsx:291
+#: src/pages/company/SupplierPartDetail.tsx:427
+#: src/pages/stock/StockDetail.tsx:300
 #: src/tables/build/BuildAllocatedStockTable.tsx:152
 #: src/tables/part/PartPurchaseOrdersTable.tsx:50
 #: src/tables/purchasing/SupplierPartParametricTable.tsx:29
-#: src/tables/purchasing/SupplierPartTable.tsx:106
-#: src/tables/stock/StockItemTable.tsx:103
+#: src/tables/purchasing/SupplierPartTable.tsx:108
+#: src/tables/stock/StockItemTable.tsx:104
 msgid "Supplier Part"
 msgstr "Phụ kiện nhà cung cấp"
 
@@ -227,10 +228,10 @@ msgid "Supplier Parts"
 msgstr "Nhà cung cấp phụ kiện"
 
 #: lib/enums/ModelInformation.tsx:70
-#: src/pages/company/ManufacturerPartDetail.tsx:289
-#: src/pages/company/SupplierPartDetail.tsx:164
+#: src/pages/company/ManufacturerPartDetail.tsx:295
+#: src/pages/company/SupplierPartDetail.tsx:166
 #: src/tables/part/PartPurchaseOrdersTable.tsx:56
-#: src/tables/stock/StockItemTable.tsx:110
+#: src/tables/stock/StockItemTable.tsx:111
 msgid "Manufacturer Part"
 msgstr "Phụ kiện nhà sản xuất"
 
@@ -241,7 +242,7 @@ msgstr "Nhà sản xuất phụ kiện"
 
 #: lib/enums/ModelInformation.tsx:80
 #: src/pages/part/CategoryDetail.tsx:381
-#: src/tables/Filter.tsx:467
+#: src/tables/Filter.tsx:490
 msgid "Part Category"
 msgstr "Danh mục phụ kiện"
 
@@ -249,17 +250,17 @@ msgstr "Danh mục phụ kiện"
 #: lib/enums/Roles.tsx:39
 #: src/pages/part/CategoryDetail.tsx:278
 #: src/pages/part/CategoryDetail.tsx:372
-#: src/pages/part/PartDetail.tsx:1150
+#: src/pages/part/PartDetail.tsx:1154
 msgid "Part Categories"
 msgstr "Danh mục phụ kiện"
 
 #: lib/enums/ModelInformation.tsx:89
-#: src/forms/BuildForms.tsx:509
-#: src/forms/BuildForms.tsx:669
-#: src/forms/BuildForms.tsx:831
-#: src/forms/SalesOrderForms.tsx:436
-#: src/forms/TransferOrderForms.tsx:234
-#: src/pages/stock/StockDetail.tsx:1062
+#: src/forms/BuildForms.tsx:526
+#: src/forms/BuildForms.tsx:686
+#: src/forms/BuildForms.tsx:848
+#: src/forms/SalesOrderForms.tsx:438
+#: src/forms/TransferOrderForms.tsx:236
+#: src/pages/stock/StockDetail.tsx:1075
 #: src/tables/ColumnRenderers.tsx:131
 #: src/tables/part/PartTestResultTable.tsx:256
 #: src/tables/stock/InstalledItemsTable.tsx:66
@@ -271,24 +272,24 @@ msgstr "Hàng trong kho"
 
 #: lib/enums/ModelInformation.tsx:90
 #: lib/enums/Roles.tsx:49
-#: src/pages/company/CompanyDetail.tsx:211
+#: src/pages/company/CompanyDetail.tsx:217
 #: src/pages/part/CategoryDetail.tsx:313
 #: src/pages/part/PartStockHistoryDetail.tsx:117
-#: src/pages/stock/LocationDetail.tsx:139
-#: src/pages/stock/LocationDetail.tsx:218
+#: src/pages/stock/LocationDetail.tsx:155
+#: src/pages/stock/LocationDetail.tsx:234
 msgid "Stock Items"
 msgstr "Hàng trong kho"
 
 #: lib/enums/ModelInformation.tsx:99
 #: lib/enums/Roles.tsx:51
-#: src/pages/stock/LocationDetail.tsx:511
+#: src/pages/stock/LocationDetail.tsx:521
 msgid "Stock Location"
 msgstr "Vị trí kho hàng"
 
 #: lib/enums/ModelInformation.tsx:100
-#: src/pages/stock/LocationDetail.tsx:192
-#: src/pages/stock/LocationDetail.tsx:503
-#: src/pages/stock/StockDetail.tsx:1053
+#: src/pages/stock/LocationDetail.tsx:208
+#: src/pages/stock/LocationDetail.tsx:513
+#: src/pages/stock/StockDetail.tsx:1066
 msgid "Stock Locations"
 msgstr "Vị trí kho hàng"
 
@@ -301,7 +302,7 @@ msgid "Stock Location Types"
 msgstr "Phân loại vị trí kho hàng"
 
 #: lib/enums/ModelInformation.tsx:115
-#: src/pages/part/PartDetail.tsx:798
+#: src/pages/part/PartDetail.tsx:801
 msgid "Stock History"
 msgstr "Lịch sử kho hàng"
 
@@ -310,12 +311,32 @@ msgid "Stock Histories"
 msgstr "Lịch sử kho hàng"
 
 #: lib/enums/ModelInformation.tsx:121
-msgid "Build"
-msgstr "Xây dựng"
+#: src/pages/build/BuildDetail.tsx:810
+#: src/pages/stock/StockDetail.tsx:355
+#: src/tables/build/BuildAllocatedStockTable.tsx:85
+#: src/tables/part/PartBuildAllocationsTable.tsx:45
+#: src/tables/purchasing/PurchaseOrderLineItemTable.tsx:153
+#: src/tables/stock/StockTrackingTable.tsx:142
+msgid "Build Order"
+msgstr "Xây dựng đơn hàng"
+
+#: lib/enums/ModelInformation.tsx:121
+#~ msgid "Build"
+#~ msgstr "Build"
 
 #: lib/enums/ModelInformation.tsx:122
-msgid "Builds"
-msgstr "Bản dựng"
+#: lib/enums/Roles.tsx:35
+#: src/defaults/actions.tsx:161
+#: src/pages/Index/Settings/SystemSettings.tsx:301
+#: src/pages/build/BuildIndex.tsx:73
+#: src/pages/part/PartDetail.tsx:780
+#: src/pages/sales/SalesOrderDetail.tsx:437
+msgid "Build Orders"
+msgstr "Đơn đặt bản dựng"
+
+#: lib/enums/ModelInformation.tsx:122
+#~ msgid "Builds"
+#~ msgstr "Builds"
 
 #: lib/enums/ModelInformation.tsx:131
 msgid "Build Line"
@@ -334,8 +355,8 @@ msgid "Build Items"
 msgstr "Xây dựng mặt hàng"
 
 #: lib/enums/ModelInformation.tsx:145
-#: src/pages/company/CompanyDetail.tsx:347
-#: src/tables/company/CompanyTable.tsx:56
+#: src/pages/company/CompanyDetail.tsx:354
+#: src/tables/company/CompanyTable.tsx:57
 #: src/tables/company/ContactTable.tsx:67
 #: src/tables/company/ParametricCompanyTable.tsx:29
 msgid "Company"
@@ -346,11 +367,11 @@ msgid "Companies"
 msgstr "Doanh nghiệp"
 
 #: lib/enums/ModelInformation.tsx:153
-#: src/pages/build/BuildDetail.tsx:374
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:254
-#: src/pages/sales/ReturnOrderDetail.tsx:232
-#: src/pages/sales/SalesOrderDetail.tsx:225
-#: src/pages/stock/TransferOrderDetail.tsx:178
+#: src/pages/build/BuildDetail.tsx:376
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:257
+#: src/pages/sales/ReturnOrderDetail.tsx:234
+#: src/pages/sales/SalesOrderDetail.tsx:227
+#: src/pages/stock/TransferOrderDetail.tsx:180
 #: src/tables/ColumnRenderers.tsx:565
 #: src/tables/Filter.tsx:364
 #: src/tables/TableHoverCard.tsx:101
@@ -365,10 +386,10 @@ msgstr "Mã dự án"
 #: lib/enums/ModelInformation.tsx:160
 #: src/components/wizards/OrderPartsWizard.tsx:341
 #: src/pages/part/pricing/PurchaseHistoryPanel.tsx:33
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:571
-#: src/pages/stock/StockDetail.tsx:354
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:577
+#: src/pages/stock/StockDetail.tsx:363
 #: src/tables/part/PartPurchaseOrdersTable.tsx:32
-#: src/tables/stock/StockItemTable.tsx:95
+#: src/tables/stock/StockItemTable.tsx:96
 #: src/tables/stock/StockTrackingTable.tsx:153
 msgid "Purchase Order"
 msgstr "Đơn đặt mua"
@@ -377,9 +398,9 @@ msgstr "Đơn đặt mua"
 #: lib/enums/Roles.tsx:41
 #: src/defaults/actions.tsx:110
 #: src/pages/Index/Settings/SystemSettings.tsx:328
-#: src/pages/company/CompanyDetail.tsx:204
-#: src/pages/company/SupplierPartDetail.tsx:269
-#: src/pages/part/PartDetail.tsx:748
+#: src/pages/company/CompanyDetail.tsx:210
+#: src/pages/company/SupplierPartDetail.tsx:274
+#: src/pages/part/PartDetail.tsx:751
 #: src/pages/purchasing/PurchasingIndex.tsx:94
 msgid "Purchase Orders"
 msgstr "Đơn hàng mua"
@@ -393,15 +414,15 @@ msgid "Purchase Order Lines"
 msgstr "Các dòng đơn đặt hàng"
 
 #: lib/enums/ModelInformation.tsx:176
-#: src/pages/build/BuildDetail.tsx:347
+#: src/pages/build/BuildDetail.tsx:349
 #: src/pages/part/pricing/SaleHistoryPanel.tsx:24
-#: src/pages/sales/SalesOrderDetail.tsx:635
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:103
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:442
-#: src/pages/stock/StockDetail.tsx:363
+#: src/pages/sales/SalesOrderDetail.tsx:641
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:105
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:448
+#: src/pages/stock/StockDetail.tsx:372
 #: src/tables/part/PartSalesAllocationsTable.tsx:42
 #: src/tables/sales/SalesOrderAllocationTable.tsx:111
-#: src/tables/sales/SalesOrderShipmentTable.tsx:136
+#: src/tables/sales/SalesOrderShipmentTable.tsx:134
 #: src/tables/stock/StockTrackingTable.tsx:164
 msgid "Sales Order"
 msgstr "Đơn đặt bán"
@@ -410,14 +431,14 @@ msgstr "Đơn đặt bán"
 #: lib/enums/Roles.tsx:47
 #: src/defaults/actions.tsx:120
 #: src/pages/Index/Settings/SystemSettings.tsx:346
-#: src/pages/company/CompanyDetail.tsx:224
-#: src/pages/part/PartDetail.tsx:760
+#: src/pages/company/CompanyDetail.tsx:230
+#: src/pages/part/PartDetail.tsx:763
 #: src/pages/sales/SalesIndex.tsx:105
 msgid "Sales Orders"
 msgstr "Đơn hàng bán"
 
 #: lib/enums/ModelInformation.tsx:186
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:441
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:447
 msgid "Sales Order Shipment"
 msgstr "Vận chuyển đơn hàng"
 
@@ -426,7 +447,7 @@ msgid "Sales Order Shipments"
 msgstr "Vận chuyển đơn hàng"
 
 #: lib/enums/ModelInformation.tsx:196
-#: src/pages/sales/ReturnOrderDetail.tsx:564
+#: src/pages/sales/ReturnOrderDetail.tsx:570
 #: src/tables/stock/StockTrackingTable.tsx:175
 msgid "Return Order"
 msgstr "Đơn hàng trả lại"
@@ -435,8 +456,8 @@ msgstr "Đơn hàng trả lại"
 #: lib/enums/Roles.tsx:43
 #: src/defaults/actions.tsx:142
 #: src/pages/Index/Settings/SystemSettings.tsx:358
-#: src/pages/company/CompanyDetail.tsx:231
-#: src/pages/part/PartDetail.tsx:767
+#: src/pages/company/CompanyDetail.tsx:237
+#: src/pages/part/PartDetail.tsx:770
 #: src/pages/sales/SalesIndex.tsx:145
 msgid "Return Orders"
 msgstr "Đơn hàng trả lại"
@@ -450,7 +471,7 @@ msgid "Return Order Line Items"
 msgstr "Đơn hàng trả lại"
 
 #: lib/enums/ModelInformation.tsx:212
-#: src/pages/stock/TransferOrderDetail.tsx:524
+#: src/pages/stock/TransferOrderDetail.tsx:530
 #: src/tables/stock/StockTrackingTable.tsx:186
 #: src/tables/stock/TransferOrderAllocationTable.tsx:95
 msgid "Transfer Order"
@@ -460,8 +481,8 @@ msgstr ""
 #: lib/enums/Roles.tsx:45
 #: src/defaults/actions.tsx:131
 #: src/pages/Index/Settings/SystemSettings.tsx:371
-#: src/pages/part/PartDetail.tsx:784
-#: src/pages/stock/LocationDetail.tsx:232
+#: src/pages/part/PartDetail.tsx:787
+#: src/pages/stock/LocationDetail.tsx:248
 msgid "Transfer Orders"
 msgstr ""
 
@@ -479,21 +500,21 @@ msgid "Address"
 msgstr "Địa chỉ"
 
 #: lib/enums/ModelInformation.tsx:229
-#: src/pages/company/CompanyDetail.tsx:266
+#: src/pages/company/CompanyDetail.tsx:272
 msgid "Addresses"
 msgstr "Địa chỉ"
 
 #: lib/enums/ModelInformation.tsx:235
 #: src/pages/Index/Settings/AccountSettings/AccountDetailPanel.tsx:89
 #: src/pages/core/UserDetail.tsx:135
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:230
-#: src/pages/sales/ReturnOrderDetail.tsx:208
-#: src/pages/sales/SalesOrderDetail.tsx:201
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:233
+#: src/pages/sales/ReturnOrderDetail.tsx:210
+#: src/pages/sales/SalesOrderDetail.tsx:203
 msgid "Contact"
 msgstr "Liên hệ"
 
 #: lib/enums/ModelInformation.tsx:236
-#: src/pages/company/CompanyDetail.tsx:260
+#: src/pages/company/CompanyDetail.tsx:266
 #: src/pages/core/CoreIndex.tsx:34
 msgid "Contacts"
 msgstr "Danh bạ"
@@ -511,7 +532,7 @@ msgstr "Chủ sở hữu"
 #: src/pages/Auth/ChangePassword.tsx:36
 #: src/pages/core/UserDetail.tsx:220
 #: src/tables/ColumnRenderers.tsx:598
-#: src/tables/Filter.tsx:413
+#: src/tables/Filter.tsx:436
 #: src/tables/settings/ApiTokenTable.tsx:107
 #: src/tables/settings/ApiTokenTable.tsx:127
 #: src/tables/settings/BarcodeScanHistoryTable.tsx:79
@@ -613,7 +634,7 @@ msgstr ""
 #: src/components/dashboard/DashboardLayout.tsx:295
 #: src/components/editors/NotesEditor.tsx:81
 #: src/components/editors/TemplateEditor/TemplateEditor.tsx:158
-#: src/components/forms/fields/ApiFormField.tsx:254
+#: src/components/forms/fields/ApiFormField.tsx:259
 #: src/components/forms/fields/TableField.tsx:45
 #: src/components/importer/ImportDataSelector.tsx:215
 #: src/components/importer/ImporterColumnSelector.tsx:278
@@ -649,18 +670,19 @@ msgstr "Lỗi"
 msgid "Errors"
 msgstr "Lỗi"
 
+#: lib/enums/ModelInformation.tsx:324
+msgid "Tag"
+msgstr ""
+
+#: lib/enums/ModelInformation.tsx:325
+#: src/forms/CommonFields.tsx:15
+#: src/tables/Filter.tsx:409
+msgid "Tags"
+msgstr ""
+
 #: lib/enums/Roles.tsx:33
 msgid "Admin"
 msgstr "Quản trị"
-
-#: lib/enums/Roles.tsx:35
-#: src/defaults/actions.tsx:161
-#: src/pages/Index/Settings/SystemSettings.tsx:301
-#: src/pages/build/BuildIndex.tsx:73
-#: src/pages/part/PartDetail.tsx:777
-#: src/pages/sales/SalesOrderDetail.tsx:431
-msgid "Build Orders"
-msgstr "Đơn đặt bản dựng"
 
 #: lib/functions/Notification.tsx:11
 msgid "Not implemented"
@@ -767,8 +789,8 @@ msgstr "Nhập dữ liệu mã vạch"
 #: src/components/barcodes/BarcodeScanDialog.tsx:56
 #: src/components/buttons/ScanButton.tsx:27
 #: src/components/nav/NavigationDrawer.tsx:122
-#: src/forms/PurchaseOrderForms.tsx:533
-#: src/forms/PurchaseOrderForms.tsx:674
+#: src/forms/PurchaseOrderForms.tsx:535
+#: src/forms/PurchaseOrderForms.tsx:676
 msgid "Scan Barcode"
 msgstr "Quét mã vạch"
 
@@ -838,13 +860,13 @@ msgid "Failed to link barcode"
 msgstr "Liên kết với mã vạch thất bại"
 
 #: src/components/barcodes/QRCode.tsx:179
-#: src/pages/part/PartDetail.tsx:380
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:223
-#: src/pages/sales/ReturnOrderDetail.tsx:189
-#: src/pages/sales/SalesOrderDetail.tsx:182
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:120
-#: src/pages/stock/StockDetail.tsx:188
-#: src/pages/stock/TransferOrderDetail.tsx:171
+#: src/pages/part/PartDetail.tsx:382
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:226
+#: src/pages/sales/ReturnOrderDetail.tsx:191
+#: src/pages/sales/SalesOrderDetail.tsx:184
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:122
+#: src/pages/stock/StockDetail.tsx:197
+#: src/pages/stock/TransferOrderDetail.tsx:173
 msgid "Link"
 msgstr "Liên kết"
 
@@ -854,7 +876,7 @@ msgstr "Thao tác này sẽ xóa liên kết đến mã vạch được liên k�
 
 #: src/components/barcodes/QRCode.tsx:205
 #: src/components/items/ActionDropdown.tsx:192
-#: src/forms/PurchaseOrderForms.tsx:664
+#: src/forms/PurchaseOrderForms.tsx:666
 msgid "Unlink Barcode"
 msgstr "Gỡ liên kết mã vạch"
 
@@ -979,8 +1001,8 @@ msgstr ""
 msgid "Subscribe to notifications"
 msgstr ""
 
-#: src/components/calendar/Calendar.tsx:164
-#: src/components/calendar/Calendar.tsx:227
+#: src/components/calendar/Calendar.tsx:167
+#: src/components/calendar/Calendar.tsx:242
 msgid "Calendar Filters"
 msgstr ""
 
@@ -989,53 +1011,57 @@ msgstr ""
 #~ msgid "Download data"
 #~ msgstr "Download data"
 
-#: src/components/calendar/Calendar.tsx:179
+#: src/components/calendar/Calendar.tsx:182
 msgid "Previous month"
 msgstr ""
 
-#: src/components/calendar/Calendar.tsx:188
+#: src/components/calendar/Calendar.tsx:191
 msgid "Select month"
 msgstr ""
 
-#: src/components/calendar/Calendar.tsx:209
+#: src/components/calendar/Calendar.tsx:212
 msgid "Next month"
 msgstr ""
 
-#: src/components/calendar/Calendar.tsx:240
+#: src/components/calendar/Calendar.tsx:227
+msgid "Refresh calendar"
+msgstr ""
+
+#: src/components/calendar/Calendar.tsx:255
 #: src/tables/InvenTreeTableHeader.tsx:293
 msgid "Export data"
 msgstr ""
 
-#: src/components/calendar/OrderCalendar.tsx:144
+#: src/components/calendar/OrderCalendar.tsx:148
 msgid "Order Updated"
 msgstr ""
 
-#: src/components/calendar/OrderCalendar.tsx:154
+#: src/components/calendar/OrderCalendar.tsx:158
 msgid "Error updating order"
 msgstr ""
 
-#: src/components/calendar/OrderCalendar.tsx:190
+#: src/components/calendar/OrderCalendar.tsx:194
 #: src/components/calendar/OrderCalendarToolTip.tsx:48
 #: src/tables/Filter.tsx:194
 msgid "Overdue"
 msgstr "Quá hạn"
 
 #: src/components/calendar/OrderCalendarToolTip.tsx:38
-#: src/pages/build/BuildDetail.tsx:416
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:287
-#: src/pages/sales/ReturnOrderDetail.tsx:266
-#: src/pages/sales/SalesOrderDetail.tsx:258
-#: src/pages/stock/TransferOrderDetail.tsx:212
+#: src/pages/build/BuildDetail.tsx:418
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:290
+#: src/pages/sales/ReturnOrderDetail.tsx:268
+#: src/pages/sales/SalesOrderDetail.tsx:260
+#: src/pages/stock/TransferOrderDetail.tsx:214
 #: src/tables/ColumnRenderers.tsx:690
 msgid "Start Date"
 msgstr ""
 
 #: src/components/calendar/OrderCalendarToolTip.tsx:44
-#: src/pages/build/BuildDetail.tsx:424
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:295
-#: src/pages/sales/ReturnOrderDetail.tsx:274
-#: src/pages/sales/SalesOrderDetail.tsx:266
-#: src/pages/stock/TransferOrderDetail.tsx:220
+#: src/pages/build/BuildDetail.tsx:426
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:298
+#: src/pages/sales/ReturnOrderDetail.tsx:276
+#: src/pages/sales/SalesOrderDetail.tsx:268
+#: src/pages/stock/TransferOrderDetail.tsx:222
 #: src/tables/ColumnRenderers.tsx:698
 #: src/tables/part/PartPurchaseOrdersTable.tsx:101
 #: src/tables/sales/ReturnOrderLineItemTable.tsx:153
@@ -1045,12 +1071,12 @@ msgid "Target Date"
 msgstr "Ngày mục tiêu"
 
 #: src/components/calendar/OrderCalendarToolTip.tsx:55
-#: src/pages/build/BuildDetail.tsx:367
-#: src/pages/part/PartDetail.tsx:557
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:262
-#: src/pages/sales/ReturnOrderDetail.tsx:240
-#: src/pages/sales/SalesOrderDetail.tsx:233
-#: src/pages/stock/TransferOrderDetail.tsx:186
+#: src/pages/build/BuildDetail.tsx:369
+#: src/pages/part/PartDetail.tsx:559
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:265
+#: src/pages/sales/ReturnOrderDetail.tsx:242
+#: src/pages/sales/SalesOrderDetail.tsx:235
+#: src/pages/stock/TransferOrderDetail.tsx:188
 #: src/tables/ColumnRenderers.tsx:667
 #: src/tables/Filter.tsx:397
 msgid "Responsible"
@@ -1147,7 +1173,7 @@ msgid "Latest parts"
 msgstr ""
 
 #: src/components/dashboard/DashboardWidgetLibrary.tsx:65
-#: src/tables/part/PartTableFilters.tsx:77
+#: src/tables/part/PartTableFilters.tsx:79
 msgid "Low Stock"
 msgstr "Còn ít hàng"
 
@@ -1156,7 +1182,7 @@ msgid "Show the number of parts which are low on stock"
 msgstr ""
 
 #: src/components/dashboard/DashboardWidgetLibrary.tsx:76
-#: src/tables/part/PartTableFilters.tsx:83
+#: src/tables/part/PartTableFilters.tsx:85
 msgid "High Stock"
 msgstr ""
 
@@ -1352,20 +1378,20 @@ msgstr ""
 msgid "There are no unread news items"
 msgstr ""
 
-#: src/components/dashboard/widgets/OrderHistoryWidget.tsx:91
-#: src/pages/build/BuildDetail.tsx:432
+#: src/components/dashboard/widgets/OrderHistoryWidget.tsx:93
+#: src/pages/build/BuildDetail.tsx:434
 #: src/tables/build/BuildOrderTable.tsx:76
 #: src/tables/sales/SalesOrderLineItemTable.tsx:394
 #: src/tables/stock/TransferOrderLineItemTable.tsx:495
 msgid "Completed"
 msgstr "Đã hoàn thành"
 
-#: src/components/dashboard/widgets/OrderHistoryWidget.tsx:117
-#: src/components/dashboard/widgets/OrderHistoryWidget.tsx:127
+#: src/components/dashboard/widgets/OrderHistoryWidget.tsx:121
+#: src/components/dashboard/widgets/OrderHistoryWidget.tsx:131
 msgid "Completed {models}"
 msgstr ""
 
-#: src/components/dashboard/widgets/OrderHistoryWidget.tsx:118
+#: src/components/dashboard/widgets/OrderHistoryWidget.tsx:122
 msgid "Display number of completed {models} per month"
 msgstr ""
 
@@ -1437,7 +1463,7 @@ msgid "Remove the associated image from this item?"
 msgstr "Xóa hình liên quan khỏi mục này?"
 
 #: src/components/details/DetailsImage.tsx:82
-#: src/forms/StockForms.tsx:954
+#: src/forms/StockForms.tsx:956
 #: src/pages/Index/Settings/AccountSettings/MFASettings.tsx:326
 #: src/pages/Index/Settings/AccountSettings/MFASettings.tsx:417
 #: src/pages/Index/Settings/AccountSettings/MFASettings.tsx:898
@@ -1945,8 +1971,8 @@ msgstr "Host"
 #: src/components/plugins/PluginDrawer.tsx:68
 #: src/pages/Index/Settings/AdminCenter/UnitManagementPanel.tsx:19
 #: src/pages/part/CategoryDetail.tsx:93
-#: src/pages/part/PartDetail.tsx:303
-#: src/pages/stock/LocationDetail.tsx:100
+#: src/pages/part/PartDetail.tsx:305
+#: src/pages/stock/LocationDetail.tsx:116
 #: src/tables/machine/MachineTypeTable.tsx:67
 #: src/tables/machine/MachineTypeTable.tsx:149
 #: src/tables/machine/MachineTypeTable.tsx:252
@@ -1973,6 +1999,7 @@ msgstr "Thêm host"
 #: src/components/items/RoleTable.tsx:224
 #: src/components/items/TransferList.tsx:215
 #: src/components/items/TransferList.tsx:223
+#: src/tables/FilterSelectDrawer.tsx:594
 msgid "Save"
 msgstr "Lưu lại"
 
@@ -2066,7 +2093,7 @@ msgstr ""
 msgid "Running"
 msgstr ""
 
-#: src/components/forms/fields/ApiFormField.tsx:214
+#: src/components/forms/fields/ApiFormField.tsx:215
 msgid "Select file to upload"
 msgstr ""
 
@@ -2187,7 +2214,7 @@ msgstr "Lọc theo tình trạng xác thực"
 
 #: src/components/importer/ImportDataSelector.tsx:405
 #: src/components/wizards/WizardDrawer.tsx:113
-#: src/tables/build/BuildOutputTable.tsx:634
+#: src/tables/build/BuildOutputTable.tsx:636
 msgid "Complete"
 msgstr "Hoàn thành"
 
@@ -2446,7 +2473,7 @@ msgstr ""
 #: src/pages/part/pricing/BomPricingPanel.tsx:151
 #: src/pages/part/pricing/VariantPricingPanel.tsx:51
 #: src/tables/ColumnRenderers.tsx:730
-#: src/tables/purchasing/SupplierPartTable.tsx:186
+#: src/tables/purchasing/SupplierPartTable.tsx:188
 msgid "Updated"
 msgstr "Đã cập nhật"
 
@@ -2468,7 +2495,7 @@ msgid "Change"
 msgstr ""
 
 #: src/components/items/RoleTable.tsx:150
-#: src/forms/StockForms.tsx:1000
+#: src/forms/StockForms.tsx:1002
 #: src/tables/stock/StockItemTestResultTable.tsx:368
 msgid "Add"
 msgstr "Thêm"
@@ -2491,14 +2518,14 @@ msgstr ""
 
 #: src/components/items/TransferList.tsx:161
 #: src/components/render/Stock.tsx:102
-#: src/pages/part/PartDetail.tsx:932
-#: src/pages/stock/StockDetail.tsx:267
-#: src/pages/stock/StockDetail.tsx:998
+#: src/pages/part/PartDetail.tsx:935
+#: src/pages/stock/StockDetail.tsx:276
+#: src/pages/stock/StockDetail.tsx:1011
 #: src/tables/ColumnRenderers.tsx:245
 #: src/tables/build/BuildAllocatedStockTable.tsx:125
 #: src/tables/build/BuildLineTable.tsx:198
 #: src/tables/part/PartTable.tsx:155
-#: src/tables/stock/StockItemTable.tsx:205
+#: src/tables/stock/StockItemTable.tsx:206
 msgid "Available"
 msgstr "Có sẵn"
 
@@ -2868,21 +2895,21 @@ msgstr "Đăng xuất"
 #: src/components/render/Part.tsx:36
 #: src/components/wizards/ImportPartWizard.tsx:808
 #: src/defaults/links.tsx:47
-#: src/forms/StockForms.tsx:839
+#: src/forms/StockForms.tsx:841
 #: src/pages/Index/Settings/SystemSettings.tsx:246
-#: src/pages/part/PartDetail.tsx:660
-#: src/pages/stock/LocationDetail.tsx:470
-#: src/pages/stock/LocationDetail.tsx:511
-#: src/pages/stock/StockDetail.tsx:676
-#: src/pages/stock/TransferOrderDetail.tsx:530
-#: src/tables/stock/StockItemTable.tsx:79
+#: src/pages/part/PartDetail.tsx:663
+#: src/pages/stock/LocationDetail.tsx:480
+#: src/pages/stock/LocationDetail.tsx:521
+#: src/pages/stock/StockDetail.tsx:689
+#: src/pages/stock/TransferOrderDetail.tsx:536
+#: src/tables/stock/StockItemTable.tsx:80
 msgid "Stock"
 msgstr "Kho hàng"
 
 #: src/components/nav/NavigationDrawer.tsx:84
 #: src/defaults/links.tsx:57
 #: src/pages/Index/Settings/SystemSettings.tsx:296
-#: src/pages/build/BuildDetail.tsx:810
+#: src/pages/build/BuildDetail.tsx:816
 #: src/pages/build/BuildIndex.tsx:107
 msgid "Manufacturing"
 msgstr ""
@@ -2891,10 +2918,10 @@ msgstr ""
 #: src/defaults/links.tsx:63
 #: src/pages/Index/Settings/SystemSettings.tsx:324
 #: src/pages/company/ManufacturerDetail.tsx:9
-#: src/pages/company/ManufacturerPartDetail.tsx:268
+#: src/pages/company/ManufacturerPartDetail.tsx:274
 #: src/pages/company/SupplierDetail.tsx:9
-#: src/pages/company/SupplierPartDetail.tsx:368
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:574
+#: src/pages/company/SupplierPartDetail.tsx:374
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:580
 #: src/pages/purchasing/PurchasingIndex.tsx:236
 msgid "Purchasing"
 msgstr "Mua sắm"
@@ -2903,10 +2930,10 @@ msgstr "Mua sắm"
 #: src/defaults/links.tsx:69
 #: src/pages/Index/Settings/SystemSettings.tsx:341
 #: src/pages/company/CustomerDetail.tsx:9
-#: src/pages/sales/ReturnOrderDetail.tsx:569
+#: src/pages/sales/ReturnOrderDetail.tsx:575
 #: src/pages/sales/SalesIndex.tsx:209
-#: src/pages/sales/SalesOrderDetail.tsx:640
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:444
+#: src/pages/sales/SalesOrderDetail.tsx:646
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:450
 msgid "Sales"
 msgstr "Bán hàng"
 
@@ -2960,8 +2987,8 @@ msgid "Remove search group"
 msgstr ""
 
 #: src/components/nav/SearchDrawer.tsx:304
-#: src/pages/company/ManufacturerPartDetail.tsx:179
-#: src/pages/part/PartDetail.tsx:735
+#: src/pages/company/ManufacturerPartDetail.tsx:184
+#: src/pages/part/PartDetail.tsx:738
 #: src/pages/part/PartSupplierDetail.tsx:15
 #: src/pages/purchasing/PurchasingIndex.tsx:122
 msgid "Suppliers"
@@ -3025,7 +3052,7 @@ msgid "Attachments"
 msgstr "Đính kèm"
 
 #: src/components/panels/NotesPanel.tsx:27
-#: src/forms/StockForms.tsx:909
+#: src/forms/StockForms.tsx:911
 #: src/tables/part/PartTestResultTable.tsx:214
 #: src/tables/stock/StockTrackingTable.tsx:279
 msgid "Notes"
@@ -3070,18 +3097,18 @@ msgstr ""
 
 #: src/components/plugins/PluginDrawer.tsx:73
 #: src/forms/selectionListFields.tsx:102
-#: src/pages/build/BuildDetail.tsx:308
-#: src/pages/company/CompanyDetail.tsx:94
-#: src/pages/company/ManufacturerPartDetail.tsx:92
-#: src/pages/company/ManufacturerPartDetail.tsx:119
-#: src/pages/company/SupplierPartDetail.tsx:148
+#: src/pages/build/BuildDetail.tsx:310
+#: src/pages/company/CompanyDetail.tsx:97
+#: src/pages/company/ManufacturerPartDetail.tsx:94
+#: src/pages/company/ManufacturerPartDetail.tsx:121
+#: src/pages/company/SupplierPartDetail.tsx:150
 #: src/pages/part/CategoryDetail.tsx:113
-#: src/pages/part/PartDetail.tsx:317
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:163
-#: src/pages/sales/ReturnOrderDetail.tsx:130
-#: src/pages/sales/SalesOrderDetail.tsx:120
-#: src/pages/stock/LocationDetail.tsx:120
-#: src/pages/stock/TransferOrderDetail.tsx:123
+#: src/pages/part/PartDetail.tsx:319
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:166
+#: src/pages/sales/ReturnOrderDetail.tsx:132
+#: src/pages/sales/SalesOrderDetail.tsx:122
+#: src/pages/stock/LocationDetail.tsx:136
+#: src/pages/stock/TransferOrderDetail.tsx:125
 #: src/tables/ColumnRenderers.tsx:458
 #: src/tables/build/BuildAllocatedStockTable.tsx:91
 #: src/tables/machine/MachineTypeTable.tsx:159
@@ -3107,27 +3134,27 @@ msgstr "Ngày"
 #: src/pages/Index/Settings/AccountSettings/AccountDetailPanel.tsx:68
 #: src/pages/core/UserDetail.tsx:81
 #: src/pages/core/UserDetail.tsx:209
-#: src/pages/part/PartDetail.tsx:481
+#: src/pages/part/PartDetail.tsx:483
 #: src/tables/bom/UsedInTable.tsx:105
-#: src/tables/company/CompanyTable.tsx:66
-#: src/tables/company/CompanyTable.tsx:101
+#: src/tables/company/CompanyTable.tsx:67
+#: src/tables/company/CompanyTable.tsx:102
 #: src/tables/company/ParametricCompanyTable.tsx:19
 #: src/tables/machine/MachineListTable.tsx:384
 #: src/tables/machine/MachineListTable.tsx:799
-#: src/tables/part/PartTableFilters.tsx:11
+#: src/tables/part/PartTableFilters.tsx:13
 #: src/tables/part/PartVariantTable.tsx:15
 #: src/tables/plugin/PluginListTable.tsx:96
 #: src/tables/plugin/PluginListTable.tsx:420
-#: src/tables/purchasing/SupplierPartTable.tsx:135
-#: src/tables/purchasing/SupplierPartTable.tsx:249
+#: src/tables/purchasing/SupplierPartTable.tsx:137
+#: src/tables/purchasing/SupplierPartTable.tsx:251
 #: src/tables/settings/ApiTokenTable.tsx:63
 #: src/tables/settings/UserTable.tsx:401
-#: src/tables/stock/StockItemTable.tsx:184
+#: src/tables/stock/StockItemTable.tsx:185
 msgid "Active"
 msgstr "Hoạt động"
 
 #: src/components/plugins/PluginDrawer.tsx:99
-#: src/pages/company/CompanyDetail.tsx:100
+#: src/pages/company/CompanyDetail.tsx:103
 #: src/tables/plugin/PluginListTable.tsx:140
 msgid "Website"
 msgstr "Trang web"
@@ -3200,24 +3227,28 @@ msgstr ""
 msgid "Error Loading Plugin Preview"
 msgstr ""
 
-#: src/components/plugins/RemoteComponent.tsx:111
-msgid "Invalid source or function name"
+#: src/components/plugins/RemoteComponent.tsx:50
+msgid "Error Loading Plugin Content"
 msgstr ""
+
+#: src/components/plugins/RemoteComponent.tsx:111
+#~ msgid "Invalid source or function name"
+#~ msgstr "Invalid source or function name"
 
 #: src/components/plugins/RemoteComponent.tsx:143
-msgid "Error Loading Content"
-msgstr ""
+#~ msgid "Error Loading Content"
+#~ msgstr "Error Loading Content"
 
 #: src/components/plugins/RemoteComponent.tsx:147
-msgid "Error occurred while loading plugin content"
-msgstr ""
+#~ msgid "Error occurred while loading plugin content"
+#~ msgstr "Error occurred while loading plugin content"
 
-#: src/components/render/Instance.tsx:207
+#: src/components/render/Instance.tsx:209
 msgid "ID"
 msgstr ""
 
-#: src/components/render/Instance.tsx:223
-#: src/tables/InvenTreeTable.tsx:729
+#: src/components/render/Instance.tsx:225
+#: src/tables/InvenTreeTable.tsx:741
 msgid "View details"
 msgstr ""
 
@@ -3225,7 +3256,7 @@ msgstr ""
 #~ msgid "Unknown model: {model}"
 #~ msgstr "Unknown model: {model}"
 
-#: src/components/render/Instance.tsx:353
+#: src/components/render/Instance.tsx:355
 msgid "Unknown model: {model_name}"
 msgstr ""
 
@@ -3253,16 +3284,16 @@ msgstr "Lô hàng"
 #: src/components/render/Part.tsx:28
 #: src/components/render/Plugin.tsx:17
 #: src/components/render/User.tsx:37
-#: src/pages/company/CompanyDetail.tsx:330
-#: src/pages/company/SupplierPartDetail.tsx:381
+#: src/pages/company/CompanyDetail.tsx:337
+#: src/pages/company/SupplierPartDetail.tsx:387
 #: src/pages/core/UserDetail.tsx:211
-#: src/pages/part/PartDetail.tsx:977
+#: src/pages/part/PartDetail.tsx:980
 #: src/tables/ColumnRenderers.tsx:613
 msgid "Inactive"
 msgstr "Không hoạt động"
 
 #: src/components/render/Part.tsx:31
-#: src/tables/part/PartTableFilters.tsx:101
+#: src/tables/part/PartTableFilters.tsx:103
 #: src/tables/part/PartVariantTable.tsx:25
 msgid "Virtual"
 msgstr "Ảo"
@@ -3275,9 +3306,9 @@ msgstr "Hết hàng"
 
 #: src/components/render/Part.tsx:51
 #: src/components/wizards/OrderPartsWizard.tsx:135
-#: src/pages/company/SupplierPartDetail.tsx:200
-#: src/pages/company/SupplierPartDetail.tsx:402
-#: src/pages/part/PartDetail.tsx:959
+#: src/pages/company/SupplierPartDetail.tsx:202
+#: src/pages/company/SupplierPartDetail.tsx:408
+#: src/pages/part/PartDetail.tsx:962
 #: src/tables/bom/BomTable.tsx:477
 #: src/tables/build/BuildLineTable.tsx:228
 #: src/tables/part/PartTable.tsx:126
@@ -3286,11 +3317,11 @@ msgstr "On Order"
 
 #: src/components/render/Part.tsx:59
 #: src/components/wizards/OrderPartsWizard.tsx:141
-#: src/pages/part/PartDetail.tsx:446
-#: src/pages/part/PartDetail.tsx:965
-#: src/pages/stock/StockDetail.tsx:981
+#: src/pages/part/PartDetail.tsx:448
+#: src/pages/part/PartDetail.tsx:968
+#: src/pages/stock/StockDetail.tsx:994
 #: src/tables/part/PartTestResultTable.tsx:306
-#: src/tables/stock/StockItemTable.tsx:221
+#: src/tables/stock/StockItemTable.tsx:222
 msgid "In Production"
 msgstr "Đang sản xuất"
 
@@ -3301,7 +3332,7 @@ msgstr "Chi tiết"
 
 #: src/components/render/Part.tsx:116
 #: src/components/wizards/ImportPartWizard.tsx:807
-#: src/pages/part/PartDetail.tsx:346
+#: src/pages/part/PartDetail.tsx:348
 #: src/tables/ColumnRenderers.tsx:413
 #: src/tables/ColumnRenderers.tsx:422
 #: src/tables/notifications/NotificationTable.tsx:32
@@ -3312,30 +3343,30 @@ msgstr "Danh mục"
 #: src/components/render/Stock.tsx:36
 #: src/components/render/Stock.tsx:114
 #: src/components/render/Stock.tsx:132
-#: src/forms/BuildForms.tsx:832
-#: src/forms/PurchaseOrderForms.tsx:707
-#: src/forms/StockForms.tsx:837
-#: src/forms/StockForms.tsx:885
-#: src/forms/StockForms.tsx:951
-#: src/forms/StockForms.tsx:997
-#: src/forms/StockForms.tsx:1038
-#: src/forms/StockForms.tsx:1087
-#: src/forms/StockForms.tsx:1155
-#: src/forms/StockForms.tsx:1203
-#: src/forms/StockForms.tsx:1247
+#: src/forms/BuildForms.tsx:849
+#: src/forms/PurchaseOrderForms.tsx:709
+#: src/forms/StockForms.tsx:839
+#: src/forms/StockForms.tsx:887
+#: src/forms/StockForms.tsx:953
+#: src/forms/StockForms.tsx:999
+#: src/forms/StockForms.tsx:1040
+#: src/forms/StockForms.tsx:1089
+#: src/forms/StockForms.tsx:1157
+#: src/forms/StockForms.tsx:1205
+#: src/forms/StockForms.tsx:1249
 #: src/pages/Index/Settings/AccountSettings/AccountDetailPanel.tsx:88
 #: src/pages/core/UserDetail.tsx:158
-#: src/pages/stock/StockDetail.tsx:300
+#: src/pages/stock/StockDetail.tsx:309
 #: src/tables/ColumnRenderers.tsx:365
 #: src/tables/ColumnRenderers.tsx:374
-#: src/tables/Filter.tsx:478
+#: src/tables/Filter.tsx:501
 #: src/tables/stock/StockTrackingTable.tsx:131
 msgid "Location"
 msgstr "Vị trí"
 
 #: src/components/render/Stock.tsx:99
-#: src/pages/stock/StockDetail.tsx:200
-#: src/pages/stock/StockDetail.tsx:986
+#: src/pages/stock/StockDetail.tsx:209
+#: src/pages/stock/StockDetail.tsx:999
 #: src/tables/build/BuildOutputTable.tsx:109
 #: src/tables/sales/SalesOrderAllocationTable.tsx:139
 #: src/tables/stock/TransferOrderAllocationTable.tsx:127
@@ -3345,14 +3376,14 @@ msgstr "Số sê-ri"
 #: src/components/render/Stock.tsx:104
 #: src/components/wizards/OrderPartsWizard.tsx:380
 #: src/forms/BomForms.tsx:42
-#: src/forms/BuildForms.tsx:264
-#: src/forms/BuildForms.tsx:670
-#: src/forms/BuildForms.tsx:834
-#: src/forms/PurchaseOrderForms.tsx:916
-#: src/forms/ReturnOrderForms.tsx:245
-#: src/forms/SalesOrderForms.tsx:437
-#: src/forms/StockForms.tsx:887
-#: src/forms/TransferOrderForms.tsx:235
+#: src/forms/BuildForms.tsx:266
+#: src/forms/BuildForms.tsx:687
+#: src/forms/BuildForms.tsx:851
+#: src/forms/PurchaseOrderForms.tsx:918
+#: src/forms/ReturnOrderForms.tsx:247
+#: src/forms/SalesOrderForms.tsx:439
+#: src/forms/StockForms.tsx:889
+#: src/forms/TransferOrderForms.tsx:237
 #: src/pages/part/PartStockHistoryDetail.tsx:61
 #: src/pages/part/PartStockHistoryDetail.tsx:241
 #: src/pages/part/PartStockHistoryDetail.tsx:265
@@ -3361,8 +3392,8 @@ msgstr "Số sê-ri"
 #: src/pages/part/pricing/BomPricingPanel.tsx:106
 #: src/pages/part/pricing/PriceBreakPanel.tsx:89
 #: src/pages/part/pricing/PriceBreakPanel.tsx:172
-#: src/pages/stock/StockDetail.tsx:260
-#: src/pages/stock/StockDetail.tsx:992
+#: src/pages/stock/StockDetail.tsx:269
+#: src/pages/stock/StockDetail.tsx:1005
 #: src/tables/build/BuildLineTable.tsx:86
 #: src/tables/part/PartPurchaseOrdersTable.tsx:94
 #: src/tables/part/PartTestResultTable.tsx:277
@@ -3374,18 +3405,18 @@ msgid "Quantity"
 msgstr "Số lượng"
 
 #: src/components/render/Stock.tsx:117
-#: src/forms/BuildForms.tsx:364
-#: src/forms/BuildForms.tsx:441
-#: src/forms/BuildForms.tsx:510
-#: src/forms/StockForms.tsx:838
-#: src/forms/StockForms.tsx:886
-#: src/forms/StockForms.tsx:952
-#: src/forms/StockForms.tsx:998
-#: src/forms/StockForms.tsx:1039
-#: src/forms/StockForms.tsx:1088
-#: src/forms/StockForms.tsx:1156
-#: src/forms/StockForms.tsx:1204
-#: src/forms/StockForms.tsx:1248
+#: src/forms/BuildForms.tsx:371
+#: src/forms/BuildForms.tsx:453
+#: src/forms/BuildForms.tsx:527
+#: src/forms/StockForms.tsx:840
+#: src/forms/StockForms.tsx:888
+#: src/forms/StockForms.tsx:954
+#: src/forms/StockForms.tsx:1000
+#: src/forms/StockForms.tsx:1041
+#: src/forms/StockForms.tsx:1090
+#: src/forms/StockForms.tsx:1158
+#: src/forms/StockForms.tsx:1206
+#: src/forms/StockForms.tsx:1250
 #: src/tables/build/BuildLineTable.tsx:96
 msgid "Batch"
 msgstr ""
@@ -3891,14 +3922,14 @@ msgid "Already Imported"
 msgstr ""
 
 #: src/components/wizards/ImportPartWizard.tsx:205
-#: src/pages/company/CompanyDetail.tsx:137
+#: src/pages/company/CompanyDetail.tsx:140
 #: src/pages/company/SupplierDetail.tsx:8
-#: src/pages/company/SupplierPartDetail.tsx:133
-#: src/pages/company/SupplierPartDetail.tsx:238
-#: src/pages/company/SupplierPartDetail.tsx:372
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:157
-#: src/tables/Filter.tsx:438
-#: src/tables/company/CompanyTable.tsx:106
+#: src/pages/company/SupplierPartDetail.tsx:135
+#: src/pages/company/SupplierPartDetail.tsx:243
+#: src/pages/company/SupplierPartDetail.tsx:378
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:160
+#: src/tables/Filter.tsx:461
+#: src/tables/company/CompanyTable.tsx:107
 #: src/tables/part/PartPurchaseOrdersTable.tsx:43
 #: src/tables/purchasing/PurchaseOrderParametricTable.tsx:27
 #: src/tables/purchasing/PurchaseOrderTable.tsx:68
@@ -3907,7 +3938,7 @@ msgid "Supplier"
 msgstr "Nhà cung cấp"
 
 #: src/components/wizards/ImportPartWizard.tsx:221
-#: src/forms/StockForms.tsx:643
+#: src/forms/StockForms.tsx:645
 msgid "Loading..."
 msgstr "Đang tải..."
 
@@ -3969,7 +4000,7 @@ msgid "Next"
 msgstr ""
 
 #: src/components/wizards/ImportPartWizard.tsx:540
-#: src/pages/part/PartDetail.tsx:999
+#: src/pages/part/PartDetail.tsx:1002
 #: src/tables/part/PartTable.tsx:291
 msgid "Edit Part"
 msgstr "Sửa phụ kiện"
@@ -4053,19 +4084,19 @@ msgid "Sales Requirements"
 msgstr ""
 
 #: src/components/wizards/OrderPartsWizard.tsx:129
-#: src/forms/StockForms.tsx:953
-#: src/forms/StockForms.tsx:999
-#: src/forms/StockForms.tsx:1040
-#: src/forms/StockForms.tsx:1089
-#: src/forms/StockForms.tsx:1157
-#: src/forms/StockForms.tsx:1205
-#: src/forms/StockForms.tsx:1249
-#: src/pages/company/SupplierPartDetail.tsx:193
-#: src/pages/company/SupplierPartDetail.tsx:386
-#: src/pages/part/PartDetail.tsx:393
-#: src/pages/part/PartDetail.tsx:926
+#: src/forms/StockForms.tsx:955
+#: src/forms/StockForms.tsx:1001
+#: src/forms/StockForms.tsx:1042
+#: src/forms/StockForms.tsx:1091
+#: src/forms/StockForms.tsx:1159
+#: src/forms/StockForms.tsx:1207
+#: src/forms/StockForms.tsx:1251
+#: src/pages/company/SupplierPartDetail.tsx:195
+#: src/pages/company/SupplierPartDetail.tsx:392
+#: src/pages/part/PartDetail.tsx:395
+#: src/pages/part/PartDetail.tsx:929
 #: src/tables/Filter.tsx:134
-#: src/tables/purchasing/SupplierPartTable.tsx:269
+#: src/tables/purchasing/SupplierPartTable.tsx:271
 msgid "In Stock"
 msgstr "Còn hàng"
 
@@ -4087,8 +4118,8 @@ msgid "New Supplier Part"
 msgstr ""
 
 #: src/components/wizards/OrderPartsWizard.tsx:221
-#: src/tables/purchasing/SupplierPartTable.tsx:213
-#: src/tables/purchasing/SupplierPartTable.tsx:302
+#: src/tables/purchasing/SupplierPartTable.tsx:215
+#: src/tables/purchasing/SupplierPartTable.tsx:304
 msgid "Supplier part created"
 msgstr "Đã tạo sản phẩm nhà cung cấp"
 
@@ -4702,36 +4733,36 @@ msgstr ""
 #~ msgid "Remove output"
 #~ msgstr "Remove output"
 
-#: src/forms/BuildForms.tsx:362
-#: src/forms/BuildForms.tsx:439
-#: src/forms/BuildForms.tsx:721
+#: src/forms/BuildForms.tsx:369
+#: src/forms/BuildForms.tsx:451
+#: src/forms/BuildForms.tsx:738
 #: src/tables/build/BuildAllocatedStockTable.tsx:147
-#: src/tables/build/BuildOutputTable.tsx:684
+#: src/tables/build/BuildOutputTable.tsx:686
 #: src/tables/part/PartTestResultTable.tsx:280
 msgid "Build Output"
 msgstr ""
 
-#: src/forms/BuildForms.tsx:363
+#: src/forms/BuildForms.tsx:370
 msgid "Quantity to Complete"
 msgstr ""
 
-#: src/forms/BuildForms.tsx:365
-#: src/forms/BuildForms.tsx:442
-#: src/forms/BuildForms.tsx:511
-#: src/forms/PurchaseOrderForms.tsx:832
-#: src/forms/ReturnOrderForms.tsx:199
-#: src/forms/ReturnOrderForms.tsx:246
-#: src/forms/StockForms.tsx:757
+#: src/forms/BuildForms.tsx:372
+#: src/forms/BuildForms.tsx:454
+#: src/forms/BuildForms.tsx:528
+#: src/forms/PurchaseOrderForms.tsx:834
+#: src/forms/ReturnOrderForms.tsx:201
+#: src/forms/ReturnOrderForms.tsx:248
+#: src/forms/StockForms.tsx:759
 #: src/pages/Index/Settings/AccountSettings/AccountDetailPanel.tsx:87
-#: src/pages/build/BuildDetail.tsx:280
+#: src/pages/build/BuildDetail.tsx:282
 #: src/pages/core/UserDetail.tsx:151
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:169
-#: src/pages/sales/ReturnOrderDetail.tsx:136
-#: src/pages/sales/SalesOrderDetail.tsx:126
-#: src/pages/stock/StockDetail.tsx:172
-#: src/pages/stock/TransferOrderDetail.tsx:129
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:172
+#: src/pages/sales/ReturnOrderDetail.tsx:138
+#: src/pages/sales/SalesOrderDetail.tsx:128
+#: src/pages/stock/StockDetail.tsx:181
+#: src/pages/stock/TransferOrderDetail.tsx:131
 #: src/tables/Filter.tsx:352
-#: src/tables/build/BuildOutputTable.tsx:494
+#: src/tables/build/BuildOutputTable.tsx:496
 #: src/tables/machine/MachineListTable.tsx:387
 #: src/tables/part/PartPurchaseOrdersTable.tsx:38
 #: src/tables/part/PartTestResultTable.tsx:318
@@ -4740,12 +4771,12 @@ msgstr ""
 #: src/tables/settings/CustomStateTable.tsx:79
 #: src/tables/settings/EmailTable.tsx:95
 #: src/tables/settings/ImportSessionTable.tsx:118
-#: src/tables/stock/StockItemTable.tsx:189
+#: src/tables/stock/StockItemTable.tsx:190
 #: src/tables/stock/StockTrackingTable.tsx:83
 msgid "Status"
 msgstr "Trạng thái"
 
-#: src/forms/BuildForms.tsx:389
+#: src/forms/BuildForms.tsx:396
 msgid "Complete Build Outputs"
 msgstr "Hoàn thành xây dựng đầu ra"
 
@@ -4753,46 +4784,46 @@ msgstr "Hoàn thành xây dựng đầu ra"
 #~ msgid "Selected build outputs will be deleted"
 #~ msgstr "Selected build outputs will be deleted"
 
-#: src/forms/BuildForms.tsx:440
+#: src/forms/BuildForms.tsx:452
 msgid "Quantity to Scrap"
-msgstr ""
-
-#: src/forms/BuildForms.tsx:460
-#: src/forms/BuildForms.tsx:462
-msgid "Scrap Build Outputs"
-msgstr "Loại bỏ xây dựng đầu ra"
-
-#: src/forms/BuildForms.tsx:465
-msgid "Selected build outputs will be completed, but marked as scrapped"
-msgstr ""
-
-#: src/forms/BuildForms.tsx:467
-msgid "Allocated stock items will be consumed"
 msgstr ""
 
 #: src/forms/BuildForms.tsx:470
 #~ msgid "Remove line"
 #~ msgstr "Remove line"
 
-#: src/forms/BuildForms.tsx:521
-#: src/forms/BuildForms.tsx:523
+#: src/forms/BuildForms.tsx:472
+#: src/forms/BuildForms.tsx:474
+msgid "Scrap Build Outputs"
+msgstr "Loại bỏ xây dựng đầu ra"
+
+#: src/forms/BuildForms.tsx:477
+msgid "Selected build outputs will be completed, but marked as scrapped"
+msgstr ""
+
+#: src/forms/BuildForms.tsx:479
+msgid "Allocated stock items will be consumed"
+msgstr ""
+
+#: src/forms/BuildForms.tsx:538
+#: src/forms/BuildForms.tsx:540
 msgid "Cancel Build Outputs"
 msgstr "Loại bỏ xây dựng đầu ra"
 
-#: src/forms/BuildForms.tsx:525
+#: src/forms/BuildForms.tsx:542
 msgid "Selected build outputs will be removed"
 msgstr ""
 
-#: src/forms/BuildForms.tsx:527
+#: src/forms/BuildForms.tsx:544
 msgid "Allocated stock items will be returned to stock"
 msgstr ""
 
-#: src/forms/BuildForms.tsx:667
-#: src/pages/build/BuildDetail.tsx:265
-#: src/pages/company/ManufacturerPartDetail.tsx:84
-#: src/pages/company/SupplierPartDetail.tsx:99
-#: src/pages/part/PartDetail.tsx:310
-#: src/pages/stock/StockDetail.tsx:155
+#: src/forms/BuildForms.tsx:684
+#: src/pages/build/BuildDetail.tsx:267
+#: src/pages/company/ManufacturerPartDetail.tsx:86
+#: src/pages/company/SupplierPartDetail.tsx:101
+#: src/pages/part/PartDetail.tsx:312
+#: src/pages/stock/StockDetail.tsx:164
 #: src/tables/ColumnRenderers.tsx:118
 #: src/tables/part/RelatedPartTable.tsx:73
 #: src/tables/stock/TransferOrderAllocationTable.tsx:120
@@ -4800,43 +4831,43 @@ msgstr ""
 msgid "IPN"
 msgstr "IPN"
 
-#: src/forms/BuildForms.tsx:668
-#: src/forms/BuildForms.tsx:833
-#: src/forms/BuildForms.tsx:934
-#: src/forms/SalesOrderForms.tsx:435
-#: src/forms/TransferOrderForms.tsx:233
-#: src/pages/part/PartDetail.tsx:947
+#: src/forms/BuildForms.tsx:685
+#: src/forms/BuildForms.tsx:850
+#: src/forms/BuildForms.tsx:951
+#: src/forms/SalesOrderForms.tsx:437
+#: src/forms/TransferOrderForms.tsx:235
+#: src/pages/part/PartDetail.tsx:950
 #: src/tables/build/BuildAllocatedStockTable.tsx:129
 #: src/tables/build/BuildLineTable.tsx:188
 #: src/tables/sales/SalesOrderLineItemTable.tsx:389
-#: src/tables/stock/StockItemTable.tsx:200
+#: src/tables/stock/StockItemTable.tsx:201
 #: src/tables/stock/TransferOrderLineItemTable.tsx:490
 msgid "Allocated"
 msgstr ""
 
-#: src/forms/BuildForms.tsx:703
-#: src/forms/SalesOrderForms.tsx:424
-#: src/forms/TransferOrderForms.tsx:222
-#: src/pages/build/BuildDetail.tsx:127
-#: src/pages/build/BuildDetail.tsx:384
-#: src/pages/stock/TransferOrderDetail.tsx:110
-#: src/tables/stock/TransferOrderTable.tsx:105
+#: src/forms/BuildForms.tsx:720
+#: src/forms/SalesOrderForms.tsx:426
+#: src/forms/TransferOrderForms.tsx:224
+#: src/pages/build/BuildDetail.tsx:128
+#: src/pages/build/BuildDetail.tsx:386
+#: src/pages/stock/TransferOrderDetail.tsx:112
+#: src/tables/stock/TransferOrderTable.tsx:48
 msgid "Source Location"
 msgstr "Vị trí nguồn cung"
 
-#: src/forms/BuildForms.tsx:704
-#: src/forms/SalesOrderForms.tsx:425
-#: src/forms/TransferOrderForms.tsx:223
+#: src/forms/BuildForms.tsx:721
+#: src/forms/SalesOrderForms.tsx:427
+#: src/forms/TransferOrderForms.tsx:225
 msgid "Select the source location for the stock allocation"
 msgstr ""
 
-#: src/forms/BuildForms.tsx:736
-#: src/forms/SalesOrderForms.tsx:466
-#: src/forms/TransferOrderForms.tsx:256
+#: src/forms/BuildForms.tsx:753
+#: src/forms/SalesOrderForms.tsx:468
+#: src/forms/TransferOrderForms.tsx:258
 #: src/tables/build/BuildLineTable.tsx:611
 #: src/tables/build/BuildLineTable.tsx:785
 #: src/tables/build/BuildLineTable.tsx:887
-#: src/tables/build/BuildOutputTable.tsx:236
+#: src/tables/build/BuildOutputTable.tsx:238
 #: src/tables/sales/SalesOrderLineItemTable.tsx:427
 #: src/tables/sales/SalesOrderLineItemTable.tsx:472
 #: src/tables/stock/TransferOrderLineItemTable.tsx:340
@@ -4844,9 +4875,9 @@ msgstr ""
 msgid "Allocate Stock"
 msgstr "Phân kho"
 
-#: src/forms/BuildForms.tsx:739
-#: src/forms/SalesOrderForms.tsx:471
-#: src/forms/TransferOrderForms.tsx:261
+#: src/forms/BuildForms.tsx:756
+#: src/forms/SalesOrderForms.tsx:473
+#: src/forms/TransferOrderForms.tsx:263
 msgid "Stock items allocated"
 msgstr ""
 
@@ -4855,39 +4886,48 @@ msgstr ""
 #~ msgid "Stock items consumed"
 #~ msgstr "Stock items consumed"
 
-#: src/forms/BuildForms.tsx:853
-#: src/forms/BuildForms.tsx:954
-#: src/pages/stock/TransferOrderDetail.tsx:148
-#: src/tables/build/BuildAllocatedStockTable.tsx:261
-#: src/tables/build/BuildAllocatedStockTable.tsx:297
-#: src/tables/build/BuildLineTable.tsx:795
-#: src/tables/build/BuildLineTable.tsx:921
-#: src/tables/stock/TransferOrderTable.tsx:113
-msgid "Consume Stock"
-msgstr ""
-
 #: src/forms/BuildForms.tsx:856
 #: src/forms/BuildForms.tsx:957
 #~ msgid "Stock items scheduled to be consumed"
 #~ msgstr "Stock items scheduled to be consumed"
 
-#: src/forms/BuildForms.tsx:890
+#: src/forms/BuildForms.tsx:870
+#: src/forms/BuildForms.tsx:971
+#: src/pages/stock/TransferOrderDetail.tsx:150
+#: src/tables/build/BuildAllocatedStockTable.tsx:261
+#: src/tables/build/BuildAllocatedStockTable.tsx:297
+#: src/tables/build/BuildLineTable.tsx:795
+#: src/tables/build/BuildLineTable.tsx:921
+#: src/tables/stock/TransferOrderTable.tsx:56
+msgid "Consume Stock"
+msgstr ""
+
+#: src/forms/BuildForms.tsx:907
 #: src/tables/build/BuildLineTable.tsx:516
 #: src/tables/part/PartBuildAllocationsTable.tsx:101
 msgid "Fully consumed"
 msgstr ""
 
-#: src/forms/BuildForms.tsx:935
+#: src/forms/BuildForms.tsx:952
 #: src/tables/build/BuildLineTable.tsx:193
-#: src/tables/stock/StockItemTable.tsx:229
+#: src/tables/stock/StockItemTable.tsx:230
 msgid "Consumed"
 msgstr ""
 
+#: src/forms/CommonFields.tsx:16
+msgid "Tags for this item"
+msgstr ""
+
+#: src/forms/CommonFields.tsx:17
+#: src/tables/Filter.tsx:411
+msgid "Select tags"
+msgstr ""
+
 #: src/forms/CommonForms.tsx:94
-#: src/forms/PurchaseOrderForms.tsx:194
-#: src/forms/ReturnOrderForms.tsx:140
-#: src/forms/SalesOrderForms.tsx:196
-#: src/forms/TransferOrderForms.tsx:93
+#: src/forms/PurchaseOrderForms.tsx:195
+#: src/forms/ReturnOrderForms.tsx:142
+#: src/forms/SalesOrderForms.tsx:198
+#: src/forms/TransferOrderForms.tsx:95
 msgid "Select project code for this line item"
 msgstr ""
 
@@ -4896,19 +4936,19 @@ msgstr ""
 #~ msgstr "Company updated"
 
 #: src/forms/PartForms.tsx:108
-#: src/forms/PartForms.tsx:242
-#: src/pages/part/CategoryDetail.tsx:129
-#: src/pages/part/PartDetail.tsx:534
-#: src/tables/part/PartCategoryTable.tsx:96
-#: src/tables/part/PartTableFilters.tsx:141
-msgid "Subscribed"
-msgstr ""
-
-#: src/forms/PartForms.tsx:108
 #~ msgid "Part created"
 #~ msgstr "Part created"
 
-#: src/forms/PartForms.tsx:109
+#: src/forms/PartForms.tsx:110
+#: src/forms/PartForms.tsx:244
+#: src/pages/part/CategoryDetail.tsx:129
+#: src/pages/part/PartDetail.tsx:536
+#: src/tables/part/PartCategoryTable.tsx:96
+#: src/tables/part/PartTableFilters.tsx:143
+msgid "Subscribed"
+msgstr ""
+
+#: src/forms/PartForms.tsx:111
 msgid "Subscribe to notifications for this part"
 msgstr ""
 
@@ -4916,11 +4956,11 @@ msgstr ""
 #~ msgid "Part updated"
 #~ msgstr "Part updated"
 
-#: src/forms/PartForms.tsx:228
+#: src/forms/PartForms.tsx:230
 msgid "Parent part category"
 msgstr "Danh mục phụ kiện cha"
 
-#: src/forms/PartForms.tsx:243
+#: src/forms/PartForms.tsx:245
 msgid "Subscribe to notifications for this category"
 msgstr ""
 
@@ -4937,35 +4977,35 @@ msgstr ""
 #~ msgid "Remove item from list"
 #~ msgstr "Remove item from list"
 
-#: src/forms/PurchaseOrderForms.tsx:480
+#: src/forms/PurchaseOrderForms.tsx:482
 msgid "Choose Location"
 msgstr "Chọn vị trí"
 
-#: src/forms/PurchaseOrderForms.tsx:488
+#: src/forms/PurchaseOrderForms.tsx:490
 msgid "Item Destination selected"
 msgstr "Đã chọn đích đến của mặt hàng"
 
-#: src/forms/PurchaseOrderForms.tsx:498
+#: src/forms/PurchaseOrderForms.tsx:500
 msgid "Part category default location selected"
 msgstr "Vị trí mặc định danh mục đã được chọn"
 
-#: src/forms/PurchaseOrderForms.tsx:508
+#: src/forms/PurchaseOrderForms.tsx:510
 msgid "Received stock location selected"
 msgstr "Vị trí kho hàng nhận đã được chọn"
 
-#: src/forms/PurchaseOrderForms.tsx:516
+#: src/forms/PurchaseOrderForms.tsx:518
 msgid "Default location selected"
 msgstr "Vị trí mặc định đã chọn"
 
-#: src/forms/PurchaseOrderForms.tsx:563
-#: src/pages/part/PartDetail.tsx:529
-#: src/pages/part/PartDetail.tsx:983
+#: src/forms/PurchaseOrderForms.tsx:565
+#: src/pages/part/PartDetail.tsx:531
+#: src/pages/part/PartDetail.tsx:986
 #: src/tables/bom/BomTable.tsx:177
 #: src/tables/bom/BomTable.tsx:467
 msgid "Virtual Part"
 msgstr "Nguyên liệu ảo"
 
-#: src/forms/PurchaseOrderForms.tsx:564
+#: src/forms/PurchaseOrderForms.tsx:566
 msgid "This part is virtual, no physical stock will be received."
 msgstr ""
 
@@ -4977,34 +5017,34 @@ msgstr ""
 #~ msgid "Store at line item destination"
 #~ msgstr "Store at line item destination"
 
-#: src/forms/PurchaseOrderForms.tsx:599
+#: src/forms/PurchaseOrderForms.tsx:601
 msgid "Set Location"
 msgstr "Cài đặt vị trí"
 
-#: src/forms/PurchaseOrderForms.tsx:608
+#: src/forms/PurchaseOrderForms.tsx:610
 msgid "Assign Batch Code"
 msgstr ""
 
-#: src/forms/PurchaseOrderForms.tsx:618
+#: src/forms/PurchaseOrderForms.tsx:620
 msgid "Assign Serial Numbers"
 msgstr ""
 
-#: src/forms/PurchaseOrderForms.tsx:630
+#: src/forms/PurchaseOrderForms.tsx:632
 msgid "Set Expiry Date"
 msgstr ""
 
-#: src/forms/PurchaseOrderForms.tsx:639
-#: src/forms/StockForms.tsx:738
+#: src/forms/PurchaseOrderForms.tsx:641
+#: src/forms/StockForms.tsx:740
 msgid "Adjust Packaging"
 msgstr "Điều chỉnh bao bì"
 
-#: src/forms/PurchaseOrderForms.tsx:648
-#: src/forms/StockForms.tsx:729
+#: src/forms/PurchaseOrderForms.tsx:650
+#: src/forms/StockForms.tsx:731
 #: src/hooks/UseStockAdjustActions.tsx:152
 msgid "Change Status"
 msgstr "Thay đổi trạng thái"
 
-#: src/forms/PurchaseOrderForms.tsx:655
+#: src/forms/PurchaseOrderForms.tsx:657
 msgid "Add Note"
 msgstr "Thêm ghi chú"
 
@@ -5012,22 +5052,22 @@ msgstr "Thêm ghi chú"
 #~ msgid "Receive line items"
 #~ msgstr "Receive line items"
 
-#: src/forms/PurchaseOrderForms.tsx:722
+#: src/forms/PurchaseOrderForms.tsx:724
 msgid "Store at default location"
 msgstr "Cửa hàng ở vị trí mặc định"
 
-#: src/forms/PurchaseOrderForms.tsx:737
+#: src/forms/PurchaseOrderForms.tsx:739
 msgid "Store at line item destination "
 msgstr ""
 
-#: src/forms/PurchaseOrderForms.tsx:749
+#: src/forms/PurchaseOrderForms.tsx:751
 msgid "Store with already received stock"
 msgstr "Cửa hàng đã nhận hàng"
 
-#: src/forms/PurchaseOrderForms.tsx:773
-#: src/pages/build/BuildDetail.tsx:398
-#: src/pages/stock/StockDetail.tsx:282
-#: src/pages/stock/StockDetail.tsx:1008
+#: src/forms/PurchaseOrderForms.tsx:775
+#: src/pages/build/BuildDetail.tsx:400
+#: src/pages/stock/StockDetail.tsx:291
+#: src/pages/stock/StockDetail.tsx:1021
 #: src/tables/Filter.tsx:125
 #: src/tables/build/BuildAllocatedStockTable.tsx:116
 #: src/tables/build/BuildOutputTable.tsx:114
@@ -5038,51 +5078,51 @@ msgstr "Cửa hàng đã nhận hàng"
 msgid "Batch Code"
 msgstr "Mã lô hàng"
 
-#: src/forms/PurchaseOrderForms.tsx:774
+#: src/forms/PurchaseOrderForms.tsx:776
 msgid "Enter batch code for received items"
 msgstr ""
 
-#: src/forms/PurchaseOrderForms.tsx:787
-#: src/forms/StockForms.tsx:223
+#: src/forms/PurchaseOrderForms.tsx:789
+#: src/forms/StockForms.tsx:224
 msgid "Serial Numbers"
 msgstr "Số sê-ri"
 
-#: src/forms/PurchaseOrderForms.tsx:788
+#: src/forms/PurchaseOrderForms.tsx:790
 msgid "Enter serial numbers for received items"
 msgstr ""
 
-#: src/forms/PurchaseOrderForms.tsx:805
-#: src/pages/stock/StockDetail.tsx:384
-#: src/tables/stock/StockItemTable.tsx:160
+#: src/forms/PurchaseOrderForms.tsx:807
+#: src/pages/stock/StockDetail.tsx:393
+#: src/tables/stock/StockItemTable.tsx:161
 msgid "Expiry Date"
 msgstr ""
 
-#: src/forms/PurchaseOrderForms.tsx:806
+#: src/forms/PurchaseOrderForms.tsx:808
 msgid "Enter an expiry date for received items"
 msgstr ""
 
-#: src/forms/PurchaseOrderForms.tsx:818
-#: src/forms/StockForms.tsx:773
-#: src/pages/company/SupplierPartDetail.tsx:175
-#: src/pages/company/SupplierPartDetail.tsx:239
-#: src/pages/stock/StockDetail.tsx:421
+#: src/forms/PurchaseOrderForms.tsx:820
+#: src/forms/StockForms.tsx:775
+#: src/pages/company/SupplierPartDetail.tsx:177
+#: src/pages/company/SupplierPartDetail.tsx:244
+#: src/pages/stock/StockDetail.tsx:430
 #: src/tables/purchasing/PurchaseOrderLineItemTable.tsx:222
 msgid "Packaging"
 msgstr "Đóng gói"
 
-#: src/forms/PurchaseOrderForms.tsx:842
-#: src/pages/company/SupplierPartDetail.tsx:123
+#: src/forms/PurchaseOrderForms.tsx:844
+#: src/pages/company/SupplierPartDetail.tsx:125
 #: src/tables/ColumnRenderers.tsx:516
 msgid "Note"
 msgstr "Ghi chú"
 
-#: src/forms/PurchaseOrderForms.tsx:914
-#: src/pages/company/SupplierPartDetail.tsx:141
+#: src/forms/PurchaseOrderForms.tsx:916
+#: src/pages/company/SupplierPartDetail.tsx:143
 #: src/tables/purchasing/SupplierPriceBreakTable.tsx:49
 msgid "SKU"
 msgstr "SKU"
 
-#: src/forms/PurchaseOrderForms.tsx:915
+#: src/forms/PurchaseOrderForms.tsx:917
 #: src/tables/part/PartPurchaseOrdersTable.tsx:127
 #: src/tables/purchasing/PurchaseOrderLineItemTable.tsx:209
 #: src/tables/purchasing/PurchaseOrderLineItemTable.tsx:280
@@ -5090,69 +5130,69 @@ msgstr "SKU"
 msgid "Received"
 msgstr "Đã nhận"
 
-#: src/forms/PurchaseOrderForms.tsx:932
+#: src/forms/PurchaseOrderForms.tsx:934
 msgid "Receive Line Items"
 msgstr "Nhận hạng mục"
 
-#: src/forms/PurchaseOrderForms.tsx:938
+#: src/forms/PurchaseOrderForms.tsx:940
 msgid "Items received"
 msgstr ""
 
-#: src/forms/ReturnOrderForms.tsx:259
+#: src/forms/ReturnOrderForms.tsx:261
 msgid "Receive Items"
 msgstr ""
 
-#: src/forms/ReturnOrderForms.tsx:266
+#: src/forms/ReturnOrderForms.tsx:268
 msgid "Item received into stock"
 msgstr ""
 
 #. placeholder {0}: salePrice ? `; suggested: (${salePrice})` : '.'
-#: src/forms/SalesOrderForms.tsx:188
+#: src/forms/SalesOrderForms.tsx:190
 msgid "Price based on part and quantity differs{0}"
 msgstr ""
 
-#: src/forms/SalesOrderForms.tsx:219
 #: src/forms/SalesOrderForms.tsx:221
-#: src/tables/sales/SalesOrderShipmentTable.tsx:210
+#: src/forms/SalesOrderForms.tsx:223
+#: src/tables/sales/SalesOrderShipmentTable.tsx:208
 msgid "Check Shipment"
 msgstr ""
 
-#: src/forms/SalesOrderForms.tsx:222
+#: src/forms/SalesOrderForms.tsx:224
 msgid "Marking the shipment as checked indicates that you have verified that all items included in this shipment are correct"
 msgstr ""
 
-#: src/forms/SalesOrderForms.tsx:232
+#: src/forms/SalesOrderForms.tsx:234
 msgid "Shipment marked as checked"
 msgstr ""
 
-#: src/forms/SalesOrderForms.tsx:247
 #: src/forms/SalesOrderForms.tsx:249
-#: src/tables/sales/SalesOrderShipmentTable.tsx:223
+#: src/forms/SalesOrderForms.tsx:251
+#: src/tables/sales/SalesOrderShipmentTable.tsx:221
 msgid "Uncheck Shipment"
 msgstr ""
 
-#: src/forms/SalesOrderForms.tsx:250
+#: src/forms/SalesOrderForms.tsx:252
 msgid "Marking the shipment as unchecked indicates that the shipment requires further verification"
 msgstr ""
 
-#: src/forms/SalesOrderForms.tsx:260
+#: src/forms/SalesOrderForms.tsx:262
 msgid "Shipment marked as unchecked"
 msgstr ""
 
-#: src/forms/SalesOrderForms.tsx:278
+#: src/forms/SalesOrderForms.tsx:280
 msgid "Completing shipment"
 msgstr ""
 
-#: src/forms/SalesOrderForms.tsx:279
+#: src/forms/SalesOrderForms.tsx:281
 msgid "Shipment completed successfully"
 msgstr ""
 
-#: src/forms/SalesOrderForms.tsx:286
-#: src/tables/sales/SalesOrderShipmentTable.tsx:233
+#: src/forms/SalesOrderForms.tsx:288
+#: src/tables/sales/SalesOrderShipmentTable.tsx:231
 msgid "Complete Shipment"
 msgstr ""
 
-#: src/forms/SalesOrderForms.tsx:532
+#: src/forms/SalesOrderForms.tsx:534
 msgid "Leave blank to use the order address"
 msgstr ""
 
@@ -5164,218 +5204,218 @@ msgstr ""
 #~ msgid "Stock item updated"
 #~ msgstr "Stock item updated"
 
-#: src/forms/StockForms.tsx:201
+#: src/forms/StockForms.tsx:202
 msgid "Add given quantity as packs instead of individual items"
 msgstr "Thêm số lượng đã có theo gói thay vì các mục đơn lẻ"
 
-#: src/forms/StockForms.tsx:215
+#: src/forms/StockForms.tsx:216
 msgid "Enter initial quantity for this stock item"
 msgstr "Nhập số lượng khởi đầu cho kho hàng này"
 
-#: src/forms/StockForms.tsx:225
+#: src/forms/StockForms.tsx:226
 msgid "Enter serial numbers for new stock (or leave blank)"
 msgstr "Điền số sê-ri cho kho mới (hoặc để trống)"
 
-#: src/forms/StockForms.tsx:246
+#: src/forms/StockForms.tsx:247
 msgid "Stock Status"
 msgstr "Trạng thái kho"
 
-#: src/forms/StockForms.tsx:324
-#: src/pages/stock/StockDetail.tsx:740
-#: src/tables/stock/StockItemTable.tsx:411
-#: src/tables/stock/StockItemTable.tsx:460
+#: src/forms/StockForms.tsx:326
+#: src/pages/stock/StockDetail.tsx:754
+#: src/tables/stock/StockItemTable.tsx:413
+#: src/tables/stock/StockItemTable.tsx:462
 msgid "Add Stock Item"
 msgstr "Thêm mặt hàng trong kho"
 
-#: src/forms/StockForms.tsx:369
+#: src/forms/StockForms.tsx:371
 msgid "Select the part to install"
 msgstr ""
 
-#: src/forms/StockForms.tsx:504
+#: src/forms/StockForms.tsx:506
 msgid "Confirm Stock Transfer"
 msgstr ""
 
-#: src/forms/StockForms.tsx:705
+#: src/forms/StockForms.tsx:707
 msgid "Confirm Stock Return"
 msgstr ""
 
-#: src/forms/StockForms.tsx:717
+#: src/forms/StockForms.tsx:719
 msgid "Move to default location"
 msgstr "Đến vị trí mặc định"
 
-#: src/forms/StockForms.tsx:840
+#: src/forms/StockForms.tsx:842
 msgid "Move"
 msgstr "Di chuyển"
 
-#: src/forms/StockForms.tsx:888
+#: src/forms/StockForms.tsx:890
 msgid "Return"
 msgstr ""
 
-#: src/forms/StockForms.tsx:903
+#: src/forms/StockForms.tsx:905
 msgid "Merge into existing stock"
 msgstr ""
 
-#: src/forms/StockForms.tsx:904
+#: src/forms/StockForms.tsx:906
 msgid "Merge returned items into existing stock items if possible"
 msgstr ""
 
-#: src/forms/StockForms.tsx:910
+#: src/forms/StockForms.tsx:912
 msgid "Stock transaction notes"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1041
+#: src/forms/StockForms.tsx:1043
 #: src/pages/Index/Scan.tsx:180
 msgid "Count"
 msgstr "Đếm"
 
-#: src/forms/StockForms.tsx:1354
+#: src/forms/StockForms.tsx:1356
 #: src/hooks/UseStockAdjustActions.tsx:112
 msgid "Add Stock"
 msgstr "Thêm kho"
 
-#: src/forms/StockForms.tsx:1355
+#: src/forms/StockForms.tsx:1357
 msgid "Stock added"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1358
+#: src/forms/StockForms.tsx:1360
 msgid "Increase the quantity of the selected stock items by a given amount."
 msgstr ""
 
-#: src/forms/StockForms.tsx:1369
+#: src/forms/StockForms.tsx:1371
 #: src/hooks/UseStockAdjustActions.tsx:122
 msgid "Remove Stock"
 msgstr "Xoá kho"
 
-#: src/forms/StockForms.tsx:1370
+#: src/forms/StockForms.tsx:1372
 msgid "Stock removed"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1373
+#: src/forms/StockForms.tsx:1375
 msgid "Decrease the quantity of the selected stock items by a given amount."
 msgstr ""
 
-#: src/forms/StockForms.tsx:1384
+#: src/forms/StockForms.tsx:1386
 #: src/hooks/UseStockAdjustActions.tsx:132
 msgid "Transfer Stock"
 msgstr "Chuyển kho"
 
-#: src/forms/StockForms.tsx:1385
+#: src/forms/StockForms.tsx:1387
 msgid "Stock transferred"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1388
+#: src/forms/StockForms.tsx:1390
 msgid "Transfer selected items to the specified location."
 msgstr ""
 
-#: src/forms/StockForms.tsx:1399
+#: src/forms/StockForms.tsx:1401
 #: src/hooks/UseStockAdjustActions.tsx:182
 msgid "Return Stock"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1400
+#: src/forms/StockForms.tsx:1402
 msgid "Stock returned"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1403
+#: src/forms/StockForms.tsx:1405
 msgid "Return selected items into stock, to the specified location."
 msgstr ""
 
-#: src/forms/StockForms.tsx:1414
+#: src/forms/StockForms.tsx:1416
 #: src/hooks/UseStockAdjustActions.tsx:102
 msgid "Count Stock"
 msgstr "Kiểm kê"
 
-#: src/forms/StockForms.tsx:1415
+#: src/forms/StockForms.tsx:1417
 msgid "Stock counted"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1418
+#: src/forms/StockForms.tsx:1420
 msgid "Count the selected stock items, and adjust the quantity accordingly."
 msgstr ""
 
-#: src/forms/StockForms.tsx:1429
+#: src/forms/StockForms.tsx:1431
 msgid "Change Stock Status"
 msgstr "Đổi trạng thái kho"
 
-#: src/forms/StockForms.tsx:1430
+#: src/forms/StockForms.tsx:1432
 msgid "Stock status changed"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1433
+#: src/forms/StockForms.tsx:1435
 msgid "Change the status of the selected stock items."
 msgstr ""
 
-#: src/forms/StockForms.tsx:1456
+#: src/forms/StockForms.tsx:1458
 #: src/hooks/UseStockAdjustActions.tsx:162
 msgid "Change Batch Code"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1459
+#: src/forms/StockForms.tsx:1461
 msgid "Change batch code for the selected stock items"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1476
+#: src/forms/StockForms.tsx:1478
 #: src/hooks/UseStockAdjustActions.tsx:142
 msgid "Merge Stock"
 msgstr "Gộp kho"
 
-#: src/forms/StockForms.tsx:1477
+#: src/forms/StockForms.tsx:1479
 msgid "Stock merged"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1479
+#: src/forms/StockForms.tsx:1481
 msgid "Merge Stock Items"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1481
+#: src/forms/StockForms.tsx:1483
 msgid "Merge operation cannot be reversed"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1482
+#: src/forms/StockForms.tsx:1484
 msgid "Tracking information may be lost when merging items"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1483
+#: src/forms/StockForms.tsx:1485
 msgid "Supplier information may be lost when merging items"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1501
+#: src/forms/StockForms.tsx:1503
 msgid "Assign Stock to Customer"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1502
+#: src/forms/StockForms.tsx:1504
 msgid "Stock assigned to customer"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1512
+#: src/forms/StockForms.tsx:1514
 msgid "Delete Stock Items"
 msgstr "Xóa mặt hàng trong kho"
 
-#: src/forms/StockForms.tsx:1513
+#: src/forms/StockForms.tsx:1515
 msgid "Stock deleted"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1516
+#: src/forms/StockForms.tsx:1518
 msgid "This operation will permanently delete the selected stock items."
 msgstr ""
 
-#: src/forms/StockForms.tsx:1525
+#: src/forms/StockForms.tsx:1527
 msgid "Parent stock location"
 msgstr "Vị trí kho lớn"
 
-#: src/forms/StockForms.tsx:1652
+#: src/forms/StockForms.tsx:1654
 msgid "Find Serial Number"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1663
+#: src/forms/StockForms.tsx:1665
 msgid "No matching items"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1669
+#: src/forms/StockForms.tsx:1671
 msgid "Multiple matching items"
 msgstr ""
 
-#: src/forms/StockForms.tsx:1678
+#: src/forms/StockForms.tsx:1680
 msgid "Invalid response from server"
 msgstr ""
 
@@ -5389,9 +5429,10 @@ msgstr ""
 
 #: src/forms/selectionListFields.tsx:100
 #: src/pages/part/PartStockHistoryDetail.tsx:64
-#: src/tables/FilterSelectDrawer.tsx:155
-#: src/tables/FilterSelectDrawer.tsx:178
-#: src/tables/FilterSelectDrawer.tsx:190
+#: src/tables/FilterSelectDrawer.tsx:165
+#: src/tables/FilterSelectDrawer.tsx:247
+#: src/tables/FilterSelectDrawer.tsx:270
+#: src/tables/FilterSelectDrawer.tsx:282
 #: src/tables/part/PartTestResultTable.tsx:206
 #: src/tables/stock/StockItemTestResultTable.tsx:207
 msgid "Value"
@@ -5612,6 +5653,19 @@ msgstr "Bạn có chắc chắn muốn xóa đối tượng này?"
 #~ msgid "Latest serial number"
 #~ msgstr "Latest serial number"
 
+#: src/hooks/UseRemotePlugin.tsx:102
+msgid "Failed to load module: {moduleUrl}"
+msgstr ""
+
+#. placeholder {0}: typeof func
+#: src/hooks/UseRemotePlugin.tsx:129
+msgid "Export {exportName} in {moduleUrl} is not a function (found type {0})."
+msgstr ""
+
+#: src/hooks/UseRemotePlugin.tsx:131
+msgid "Plugin entrypoint {exportName} does not exist in {moduleUrl}."
+msgstr ""
+
 #: src/hooks/UseStockAdjustActions.tsx:104
 msgid "Count selected stock items"
 msgstr ""
@@ -5661,7 +5715,7 @@ msgid "Delete selected stock items"
 msgstr ""
 
 #: src/hooks/UseStockAdjustActions.tsx:219
-#: src/pages/part/PartDetail.tsx:1091
+#: src/pages/part/PartDetail.tsx:1095
 msgid "Stock Actions"
 msgstr "Thao tác kho"
 
@@ -6585,7 +6639,7 @@ msgid "The following email addresses are associated with your account:"
 msgstr "Địa chỉ email sau đã được liên kết với tài khoản của bạn:"
 
 #: src/pages/Index/Settings/AccountSettings/SecurityContent.tsx:228
-#: src/tables/purchasing/SupplierPartTable.tsx:254
+#: src/tables/purchasing/SupplierPartTable.tsx:256
 msgid "Primary"
 msgstr "Chính"
 
@@ -7191,7 +7245,7 @@ msgstr ""
 
 #: src/pages/Index/Settings/SystemSettings.tsx:285
 #: src/pages/part/PartStockHistoryDetail.tsx:296
-#: src/pages/stock/StockDetail.tsx:541
+#: src/pages/stock/StockDetail.tsx:554
 msgid "Stock Tracking"
 msgstr "Theo dõi tồn kho"
 
@@ -7247,15 +7301,15 @@ msgstr "Đánh dấu chưa đọc"
 #~ msgid "Delete notifications"
 #~ msgstr "Delete notifications"
 
-#: src/pages/build/BuildDetail.tsx:71
+#: src/pages/build/BuildDetail.tsx:72
 msgid "No Required Items"
 msgstr ""
 
-#: src/pages/build/BuildDetail.tsx:73
+#: src/pages/build/BuildDetail.tsx:74
 msgid "This build order does not have any required items."
 msgstr ""
 
-#: src/pages/build/BuildDetail.tsx:74
+#: src/pages/build/BuildDetail.tsx:75
 msgid "The assembled part may not have a Bill of Materials (BOM) defined, or the BOM is empty."
 msgstr ""
 
@@ -7263,15 +7317,15 @@ msgstr ""
 #~ msgid "Build Status"
 #~ msgstr "Build Status"
 
-#: src/pages/build/BuildDetail.tsx:121
-#: src/pages/part/PartDetail.tsx:706
+#: src/pages/build/BuildDetail.tsx:122
+#: src/pages/part/PartDetail.tsx:709
 #: src/pages/part/bom/BomActions.tsx:115
 #: src/pages/part/bom/BomActions.tsx:120
 msgid "BOM Not Validated"
 msgstr ""
 
-#: src/pages/build/BuildDetail.tsx:123
-#: src/pages/part/PartDetail.tsx:708
+#: src/pages/build/BuildDetail.tsx:124
+#: src/pages/part/PartDetail.tsx:711
 msgid "The Bill of Materials for this assembly has not been validated."
 msgstr ""
 
@@ -7307,62 +7361,62 @@ msgstr ""
 #~ msgid "Delete build order"
 #~ msgstr "Delete build order"
 
-#: src/pages/build/BuildDetail.tsx:273
-#: src/pages/part/PartDetail.tsx:339
-#: src/pages/stock/StockDetail.tsx:163
+#: src/pages/build/BuildDetail.tsx:275
+#: src/pages/part/PartDetail.tsx:341
+#: src/pages/stock/StockDetail.tsx:172
 #: src/tables/bom/UsedInTable.tsx:54
 #: src/tables/build/BuildOrderTable.tsx:66
-#: src/tables/stock/StockItemTable.tsx:70
+#: src/tables/stock/StockItemTable.tsx:71
 msgid "Revision"
 msgstr "Sửa đổi"
 
-#: src/pages/build/BuildDetail.tsx:286
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:175
-#: src/pages/sales/ReturnOrderDetail.tsx:142
-#: src/pages/sales/SalesOrderDetail.tsx:132
-#: src/pages/stock/StockDetail.tsx:178
-#: src/pages/stock/TransferOrderDetail.tsx:135
+#: src/pages/build/BuildDetail.tsx:288
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:178
+#: src/pages/sales/ReturnOrderDetail.tsx:144
+#: src/pages/sales/SalesOrderDetail.tsx:134
+#: src/pages/stock/StockDetail.tsx:187
+#: src/pages/stock/TransferOrderDetail.tsx:137
 msgid "Custom Status"
 msgstr ""
 
-#: src/pages/build/BuildDetail.tsx:295
-#: src/pages/build/BuildDetail.tsx:785
-#: src/pages/stock/LocationDetail.tsx:158
-#: src/tables/build/BuildOrderFilters.tsx:76
+#: src/pages/build/BuildDetail.tsx:297
+#: src/pages/build/BuildDetail.tsx:791
+#: src/pages/stock/LocationDetail.tsx:174
+#: src/tables/build/BuildOrderFilters.tsx:78
 #: src/tables/build/BuildOrderTable.tsx:106
 #: src/tables/stock/StockLocationTable.tsx:48
 msgid "External"
 msgstr "Bên ngoài"
 
-#: src/pages/build/BuildDetail.tsx:302
+#: src/pages/build/BuildDetail.tsx:304
 #: src/pages/part/bom/BomCompare.tsx:34
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:142
-#: src/pages/sales/ReturnOrderDetail.tsx:109
-#: src/pages/sales/SalesOrderDetail.tsx:99
-#: src/pages/stock/TransferOrderDetail.tsx:103
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:145
+#: src/pages/sales/ReturnOrderDetail.tsx:111
+#: src/pages/sales/SalesOrderDetail.tsx:101
+#: src/pages/stock/TransferOrderDetail.tsx:105
 #: src/tables/ColumnRenderers.tsx:504
 #: src/tables/build/BuildAllocatedStockTable.tsx:110
 #: src/tables/build/BuildLineTable.tsx:354
 msgid "Reference"
 msgstr "Tham chiếu"
 
-#: src/pages/build/BuildDetail.tsx:316
+#: src/pages/build/BuildDetail.tsx:318
 msgid "Parent Build"
 msgstr "Phiên bản cha"
 
-#: src/pages/build/BuildDetail.tsx:327
+#: src/pages/build/BuildDetail.tsx:329
 msgid "Build Quantity"
 msgstr "Số lượng đơn vị"
 
-#: src/pages/build/BuildDetail.tsx:333
-#: src/pages/part/PartDetail.tsx:457
+#: src/pages/build/BuildDetail.tsx:335
+#: src/pages/part/PartDetail.tsx:459
 #: src/tables/bom/BomTable.tsx:392
 #: src/tables/bom/BomTable.tsx:435
 msgid "Can Build"
 msgstr "Có thể dựng"
 
-#: src/pages/build/BuildDetail.tsx:342
-#: src/pages/build/BuildDetail.tsx:528
+#: src/pages/build/BuildDetail.tsx:344
+#: src/pages/build/BuildDetail.tsx:533
 msgid "Completed Outputs"
 msgstr "Đầu ra hoàn thiện"
 
@@ -7371,8 +7425,8 @@ msgstr "Đầu ra hoàn thiện"
 #~ msgid "Test Statistics"
 #~ msgstr "Test Statistics"
 
-#: src/pages/build/BuildDetail.tsx:359
-#: src/tables/Filter.tsx:459
+#: src/pages/build/BuildDetail.tsx:361
+#: src/tables/Filter.tsx:482
 #: src/tables/build/BuildOrderTable.tsx:126
 msgid "Issued By"
 msgstr "Cấp bởi"
@@ -7385,213 +7439,204 @@ msgstr "Cấp bởi"
 #~ msgid "Print build report"
 #~ msgstr "Print build report"
 
-#: src/pages/build/BuildDetail.tsx:385
+#: src/pages/build/BuildDetail.tsx:387
 msgid "Any location"
 msgstr "Vị trí bất kỳ"
 
-#: src/pages/build/BuildDetail.tsx:392
-#: src/pages/stock/TransferOrderDetail.tsx:117
-#: src/tables/stock/TransferOrderTable.tsx:109
+#: src/pages/build/BuildDetail.tsx:394
+#: src/pages/stock/TransferOrderDetail.tsx:119
+#: src/tables/stock/TransferOrderTable.tsx:52
 msgid "Destination Location"
 msgstr "Địa điểm đích"
 
-#: src/pages/build/BuildDetail.tsx:408
+#: src/pages/build/BuildDetail.tsx:410
 #: src/tables/settings/ApiTokenTable.tsx:98
 #: src/tables/settings/PendingTasksTable.tsx:41
-#: src/tables/stock/StockItemTable.tsx:151
+#: src/tables/stock/StockItemTable.tsx:152
 msgid "Created"
 msgstr "Đã tạo"
 
-#: src/pages/build/BuildDetail.tsx:463
+#: src/pages/build/BuildDetail.tsx:468
 msgid "Build Details"
 msgstr "Chi tiết bản dựng"
 
-#: src/pages/build/BuildDetail.tsx:469
+#: src/pages/build/BuildDetail.tsx:474
 msgid "Required Parts"
 msgstr ""
 
-#: src/pages/build/BuildDetail.tsx:481
-#: src/pages/sales/SalesOrderDetail.tsx:417
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:259
-#: src/pages/stock/TransferOrderDetail.tsx:316
+#: src/pages/build/BuildDetail.tsx:486
+#: src/pages/sales/SalesOrderDetail.tsx:423
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:264
+#: src/pages/stock/TransferOrderDetail.tsx:321
 #: src/tables/part/PartSalesAllocationsTable.tsx:71
 msgid "Allocated Stock"
 msgstr "Kho hàng đã phân bổ"
 
-#: src/pages/build/BuildDetail.tsx:497
+#: src/pages/build/BuildDetail.tsx:502
 msgid "Consumed Stock"
 msgstr "Kho tiêu thụ"
 
-#: src/pages/build/BuildDetail.tsx:515
+#: src/pages/build/BuildDetail.tsx:520
 msgid "Incomplete Outputs"
 msgstr "Đầu ra chưa hoàn hiện"
 
-#: src/pages/build/BuildDetail.tsx:543
+#: src/pages/build/BuildDetail.tsx:548
 msgid "External Orders"
 msgstr ""
 
-#: src/pages/build/BuildDetail.tsx:557
+#: src/pages/build/BuildDetail.tsx:562
 msgid "Child Build Orders"
 msgstr "Đơn đặt bản dựng con"
 
-#: src/pages/build/BuildDetail.tsx:568
-#: src/pages/part/PartDetail.tsx:829
-#: src/pages/stock/StockDetail.tsx:620
-#: src/tables/build/BuildOutputTable.tsx:756
+#: src/pages/build/BuildDetail.tsx:573
+#: src/pages/part/PartDetail.tsx:832
+#: src/pages/stock/StockDetail.tsx:633
+#: src/tables/build/BuildOutputTable.tsx:758
 #: src/tables/stock/StockItemTestResultTable.tsx:173
 msgid "Test Results"
 msgstr "Kết quả kiểm tra"
 
-#: src/pages/build/BuildDetail.tsx:612
+#: src/pages/build/BuildDetail.tsx:617
 msgid "Edit Build Order"
 msgstr "Sửa đơn đặt bản dựng"
 
-#: src/pages/build/BuildDetail.tsx:634
+#: src/pages/build/BuildDetail.tsx:640
 #: src/tables/build/BuildOrderTable.tsx:150
 #: src/tables/build/BuildOrderTable.tsx:167
 msgid "Add Build Order"
 msgstr "Tạo đơn đặt bản dựng"
 
-#: src/pages/build/BuildDetail.tsx:644
+#: src/pages/build/BuildDetail.tsx:650
 msgid "Cancel Build Order"
 msgstr "Hủy đơn đặt bản dựng"
 
-#: src/pages/build/BuildDetail.tsx:646
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:437
-#: src/pages/sales/ReturnOrderDetail.tsx:442
-#: src/pages/sales/SalesOrderDetail.tsx:475
-#: src/pages/stock/TransferOrderDetail.tsx:408
+#: src/pages/build/BuildDetail.tsx:652
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:443
+#: src/pages/sales/ReturnOrderDetail.tsx:448
+#: src/pages/sales/SalesOrderDetail.tsx:481
+#: src/pages/stock/TransferOrderDetail.tsx:414
 msgid "Order cancelled"
 msgstr "Đã huỷ giao dịch"
 
-#: src/pages/build/BuildDetail.tsx:647
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:436
-#: src/pages/sales/ReturnOrderDetail.tsx:441
-#: src/pages/sales/SalesOrderDetail.tsx:474
-#: src/pages/stock/TransferOrderDetail.tsx:407
+#: src/pages/build/BuildDetail.tsx:653
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:442
+#: src/pages/sales/ReturnOrderDetail.tsx:447
+#: src/pages/sales/SalesOrderDetail.tsx:480
+#: src/pages/stock/TransferOrderDetail.tsx:413
 msgid "Cancel this order"
 msgstr "Hủy đơn hàng này"
 
-#: src/pages/build/BuildDetail.tsx:656
+#: src/pages/build/BuildDetail.tsx:662
 msgid "Hold Build Order"
 msgstr "Chuyển trạng thái chờ đơn đặt bản dựng"
 
-#: src/pages/build/BuildDetail.tsx:658
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:444
-#: src/pages/sales/ReturnOrderDetail.tsx:449
-#: src/pages/sales/SalesOrderDetail.tsx:482
-#: src/pages/stock/TransferOrderDetail.tsx:415
+#: src/pages/build/BuildDetail.tsx:664
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:450
+#: src/pages/sales/ReturnOrderDetail.tsx:455
+#: src/pages/sales/SalesOrderDetail.tsx:488
+#: src/pages/stock/TransferOrderDetail.tsx:421
 msgid "Place this order on hold"
 msgstr "Chuyển đơn hàng sang trạng thái chờ"
 
-#: src/pages/build/BuildDetail.tsx:659
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:445
-#: src/pages/sales/ReturnOrderDetail.tsx:450
-#: src/pages/sales/SalesOrderDetail.tsx:483
-#: src/pages/stock/TransferOrderDetail.tsx:416
+#: src/pages/build/BuildDetail.tsx:665
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:451
+#: src/pages/sales/ReturnOrderDetail.tsx:456
+#: src/pages/sales/SalesOrderDetail.tsx:489
+#: src/pages/stock/TransferOrderDetail.tsx:422
 msgid "Order placed on hold"
 msgstr "Đơn hàng đã chuyển sang chờ"
 
-#: src/pages/build/BuildDetail.tsx:664
+#: src/pages/build/BuildDetail.tsx:670
 msgid "Issue Build Order"
 msgstr "Xác nhận"
 
-#: src/pages/build/BuildDetail.tsx:666
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:428
-#: src/pages/sales/ReturnOrderDetail.tsx:433
-#: src/pages/sales/SalesOrderDetail.tsx:466
-#: src/pages/stock/TransferOrderDetail.tsx:399
+#: src/pages/build/BuildDetail.tsx:672
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:434
+#: src/pages/sales/ReturnOrderDetail.tsx:439
+#: src/pages/sales/SalesOrderDetail.tsx:472
+#: src/pages/stock/TransferOrderDetail.tsx:405
 msgid "Issue this order"
 msgstr "Xác nhận"
 
-#: src/pages/build/BuildDetail.tsx:667
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:429
-#: src/pages/sales/ReturnOrderDetail.tsx:434
-#: src/pages/sales/SalesOrderDetail.tsx:467
-#: src/pages/stock/TransferOrderDetail.tsx:400
+#: src/pages/build/BuildDetail.tsx:673
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:435
+#: src/pages/sales/ReturnOrderDetail.tsx:440
+#: src/pages/sales/SalesOrderDetail.tsx:473
+#: src/pages/stock/TransferOrderDetail.tsx:406
 msgid "Order issued"
 msgstr "Đã xác nhận"
 
-#: src/pages/build/BuildDetail.tsx:686
+#: src/pages/build/BuildDetail.tsx:692
 msgid "Complete Build Order"
 msgstr "Hoàn thành"
 
-#: src/pages/build/BuildDetail.tsx:692
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:457
-#: src/pages/sales/ReturnOrderDetail.tsx:457
-#: src/pages/sales/SalesOrderDetail.tsx:501
-#: src/pages/stock/TransferOrderDetail.tsx:423
+#: src/pages/build/BuildDetail.tsx:698
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:463
+#: src/pages/sales/ReturnOrderDetail.tsx:463
+#: src/pages/sales/SalesOrderDetail.tsx:507
+#: src/pages/stock/TransferOrderDetail.tsx:429
 msgid "Mark this order as complete"
 msgstr "Đánh dấu hoàn thành"
 
-#: src/pages/build/BuildDetail.tsx:695
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:451
-#: src/pages/sales/ReturnOrderDetail.tsx:458
-#: src/pages/sales/SalesOrderDetail.tsx:502
-#: src/pages/stock/TransferOrderDetail.tsx:424
+#: src/pages/build/BuildDetail.tsx:701
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:457
+#: src/pages/sales/ReturnOrderDetail.tsx:464
+#: src/pages/sales/SalesOrderDetail.tsx:508
+#: src/pages/stock/TransferOrderDetail.tsx:430
 msgid "Order completed"
 msgstr "Hoàn thành"
 
-#: src/pages/build/BuildDetail.tsx:722
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:480
-#: src/pages/sales/ReturnOrderDetail.tsx:485
-#: src/pages/sales/SalesOrderDetail.tsx:537
-#: src/pages/stock/TransferOrderDetail.tsx:449
+#: src/pages/build/BuildDetail.tsx:728
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:486
+#: src/pages/sales/ReturnOrderDetail.tsx:491
+#: src/pages/sales/SalesOrderDetail.tsx:543
+#: src/pages/stock/TransferOrderDetail.tsx:455
 msgid "Issue Order"
 msgstr "Xác nhận"
 
-#: src/pages/build/BuildDetail.tsx:729
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:487
-#: src/pages/sales/ReturnOrderDetail.tsx:492
-#: src/pages/sales/SalesOrderDetail.tsx:551
-#: src/pages/stock/TransferOrderDetail.tsx:456
+#: src/pages/build/BuildDetail.tsx:735
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:493
+#: src/pages/sales/ReturnOrderDetail.tsx:498
+#: src/pages/sales/SalesOrderDetail.tsx:557
+#: src/pages/stock/TransferOrderDetail.tsx:462
 msgid "Complete Order"
 msgstr "Hoàn thành"
 
-#: src/pages/build/BuildDetail.tsx:748
+#: src/pages/build/BuildDetail.tsx:754
 msgid "Build Order Actions"
 msgstr "Thao tác đơn đặt bản dựng"
 
-#: src/pages/build/BuildDetail.tsx:753
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:510
-#: src/pages/sales/ReturnOrderDetail.tsx:515
-#: src/pages/sales/SalesOrderDetail.tsx:575
-#: src/pages/stock/TransferOrderDetail.tsx:479
+#: src/pages/build/BuildDetail.tsx:759
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:516
+#: src/pages/sales/ReturnOrderDetail.tsx:521
+#: src/pages/sales/SalesOrderDetail.tsx:581
+#: src/pages/stock/TransferOrderDetail.tsx:485
 msgid "Edit order"
 msgstr "Chỉnh sửa đơn hàng"
 
-#: src/pages/build/BuildDetail.tsx:757
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:518
-#: src/pages/sales/ReturnOrderDetail.tsx:521
-#: src/pages/sales/SalesOrderDetail.tsx:580
-#: src/pages/stock/TransferOrderDetail.tsx:485
+#: src/pages/build/BuildDetail.tsx:763
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:524
+#: src/pages/sales/ReturnOrderDetail.tsx:527
+#: src/pages/sales/SalesOrderDetail.tsx:586
+#: src/pages/stock/TransferOrderDetail.tsx:491
 msgid "Duplicate order"
 msgstr "Nhân bản đơn hàng"
 
-#: src/pages/build/BuildDetail.tsx:761
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:521
-#: src/pages/sales/ReturnOrderDetail.tsx:526
-#: src/pages/sales/SalesOrderDetail.tsx:583
-#: src/pages/stock/TransferOrderDetail.tsx:490
+#: src/pages/build/BuildDetail.tsx:767
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:527
+#: src/pages/sales/ReturnOrderDetail.tsx:532
+#: src/pages/sales/SalesOrderDetail.tsx:589
+#: src/pages/stock/TransferOrderDetail.tsx:496
 msgid "Hold order"
 msgstr "Giữ đơn hàng"
 
-#: src/pages/build/BuildDetail.tsx:766
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:526
-#: src/pages/sales/ReturnOrderDetail.tsx:531
-#: src/pages/sales/SalesOrderDetail.tsx:588
-#: src/pages/stock/TransferOrderDetail.tsx:495
+#: src/pages/build/BuildDetail.tsx:772
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:532
+#: src/pages/sales/ReturnOrderDetail.tsx:537
+#: src/pages/sales/SalesOrderDetail.tsx:594
+#: src/pages/stock/TransferOrderDetail.tsx:501
 msgid "Cancel order"
 msgstr "Hủy đơn hàng"
-
-#: src/pages/build/BuildDetail.tsx:804
-#: src/pages/stock/StockDetail.tsx:346
-#: src/tables/build/BuildAllocatedStockTable.tsx:85
-#: src/tables/part/PartBuildAllocationsTable.tsx:45
-#: src/tables/purchasing/PurchaseOrderLineItemTable.tsx:153
-#: src/tables/stock/StockTrackingTable.tsx:142
-msgid "Build Order"
-msgstr "Xây dựng đơn hàng"
 
 #: src/pages/build/BuildIndex.tsx:23
 #~ msgid "Build order created"
@@ -7611,8 +7656,8 @@ msgstr "Xây dựng đơn hàng"
 #: src/pages/sales/SalesIndex.tsx:113
 #: src/pages/sales/SalesIndex.tsx:153
 #: src/pages/sales/SalesIndex.tsx:180
-#: src/pages/stock/LocationDetail.tsx:200
-#: src/pages/stock/LocationDetail.tsx:242
+#: src/pages/stock/LocationDetail.tsx:216
+#: src/pages/stock/LocationDetail.tsx:258
 msgid "Table View"
 msgstr ""
 
@@ -7620,7 +7665,7 @@ msgstr ""
 #: src/pages/purchasing/PurchasingIndex.tsx:108
 #: src/pages/sales/SalesIndex.tsx:119
 #: src/pages/sales/SalesIndex.tsx:159
-#: src/pages/stock/LocationDetail.tsx:248
+#: src/pages/stock/LocationDetail.tsx:264
 msgid "Calendar View"
 msgstr ""
 
@@ -7634,50 +7679,50 @@ msgstr ""
 #: src/pages/sales/SalesIndex.tsx:125
 #: src/pages/sales/SalesIndex.tsx:165
 #: src/pages/sales/SalesIndex.tsx:192
-#: src/pages/stock/LocationDetail.tsx:206
-#: src/pages/stock/LocationDetail.tsx:260
+#: src/pages/stock/LocationDetail.tsx:222
+#: src/pages/stock/LocationDetail.tsx:270
 msgid "Parametric View"
 msgstr ""
 
-#: src/pages/company/CompanyDetail.tsx:108
+#: src/pages/company/CompanyDetail.tsx:111
 msgid "Phone Number"
 msgstr "Số điện thoại"
 
-#: src/pages/company/CompanyDetail.tsx:115
+#: src/pages/company/CompanyDetail.tsx:118
 msgid "Email Address"
 msgstr "Địa chỉ email"
 
-#: src/pages/company/CompanyDetail.tsx:122
+#: src/pages/company/CompanyDetail.tsx:125
 msgid "Tax ID"
 msgstr ""
 
-#: src/pages/company/CompanyDetail.tsx:132
+#: src/pages/company/CompanyDetail.tsx:135
 msgid "Default Currency"
 msgstr "Tiền tệ mặc định"
 
-#: src/pages/company/CompanyDetail.tsx:143
+#: src/pages/company/CompanyDetail.tsx:146
 #: src/pages/company/ManufacturerDetail.tsx:8
-#: src/pages/company/ManufacturerPartDetail.tsx:103
-#: src/pages/company/ManufacturerPartDetail.tsx:272
-#: src/pages/company/SupplierPartDetail.tsx:155
-#: src/tables/Filter.tsx:425
-#: src/tables/company/CompanyTable.tsx:111
-#: src/tables/purchasing/SupplierPartTable.tsx:113
+#: src/pages/company/ManufacturerPartDetail.tsx:105
+#: src/pages/company/ManufacturerPartDetail.tsx:278
+#: src/pages/company/SupplierPartDetail.tsx:157
+#: src/tables/Filter.tsx:448
+#: src/tables/company/CompanyTable.tsx:112
+#: src/tables/purchasing/SupplierPartTable.tsx:115
 msgid "Manufacturer"
 msgstr "Nhà sản xuất"
 
-#: src/pages/company/CompanyDetail.tsx:149
+#: src/pages/company/CompanyDetail.tsx:152
 #: src/pages/company/CustomerDetail.tsx:8
 #: src/pages/part/pricing/SaleHistoryPanel.tsx:31
-#: src/pages/sales/ReturnOrderDetail.tsx:124
-#: src/pages/sales/SalesOrderDetail.tsx:114
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:111
-#: src/pages/stock/StockDetail.tsx:372
-#: src/tables/company/CompanyTable.tsx:116
+#: src/pages/sales/ReturnOrderDetail.tsx:126
+#: src/pages/sales/SalesOrderDetail.tsx:116
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:113
+#: src/pages/stock/StockDetail.tsx:381
+#: src/tables/company/CompanyTable.tsx:117
 #: src/tables/sales/ReturnOrderParametricTable.tsx:25
 #: src/tables/sales/ReturnOrderTable.tsx:64
 #: src/tables/sales/SalesOrderParametricTable.tsx:25
-#: src/tables/sales/SalesOrderShipmentTable.tsx:125
+#: src/tables/sales/SalesOrderShipmentTable.tsx:123
 #: src/tables/sales/SalesOrderTable.tsx:87
 #: src/tables/stock/StockTrackingTable.tsx:197
 msgid "Customer"
@@ -7687,91 +7732,91 @@ msgstr "Khách hàng"
 #~ msgid "Edit company"
 #~ msgstr "Edit company"
 
-#: src/pages/company/CompanyDetail.tsx:182
+#: src/pages/company/CompanyDetail.tsx:188
 msgid "Company Details"
 msgstr ""
-
-#: src/pages/company/CompanyDetail.tsx:188
-msgid "Supplied Parts"
-msgstr "Nguyên liệu nhà cung cấp"
 
 #: src/pages/company/CompanyDetail.tsx:189
 #~ msgid "Delete company"
 #~ msgstr "Delete company"
 
-#: src/pages/company/CompanyDetail.tsx:195
+#: src/pages/company/CompanyDetail.tsx:194
+msgid "Supplied Parts"
+msgstr "Nguyên liệu nhà cung cấp"
+
+#: src/pages/company/CompanyDetail.tsx:201
 msgid "Manufactured Parts"
 msgstr "Nguyên liệu nhà sản xuất"
 
-#: src/pages/company/CompanyDetail.tsx:242
+#: src/pages/company/CompanyDetail.tsx:248
 msgid "Assigned Stock"
 msgstr "Kho đã được giao"
 
-#: src/pages/company/CompanyDetail.tsx:289
-#: src/tables/company/CompanyTable.tsx:92
+#: src/pages/company/CompanyDetail.tsx:295
+#: src/tables/company/CompanyTable.tsx:93
 msgid "Edit Company"
 msgstr "Sửa doanh nghiệp"
 
-#: src/pages/company/CompanyDetail.tsx:297
+#: src/pages/company/CompanyDetail.tsx:304
 msgid "Delete Company"
 msgstr "Xóa doanh nghiệp"
 
-#: src/pages/company/CompanyDetail.tsx:312
+#: src/pages/company/CompanyDetail.tsx:319
 msgid "Company Actions"
 msgstr "Chức năng doanh nghiệp"
 
-#: src/pages/company/ManufacturerPartDetail.tsx:77
-#: src/pages/company/SupplierPartDetail.tsx:92
+#: src/pages/company/ManufacturerPartDetail.tsx:79
+#: src/pages/company/SupplierPartDetail.tsx:94
 msgid "Internal Part"
 msgstr "Nguyên liệu nội bộ"
 
-#: src/pages/company/ManufacturerPartDetail.tsx:111
+#: src/pages/company/ManufacturerPartDetail.tsx:113
 msgid "Manufacturer Part Number"
 msgstr "Mã số nguyên liệu"
 
-#: src/pages/company/ManufacturerPartDetail.tsx:128
-#: src/pages/company/SupplierPartDetail.tsx:116
+#: src/pages/company/ManufacturerPartDetail.tsx:130
+#: src/pages/company/SupplierPartDetail.tsx:118
 msgid "External Link"
 msgstr "Liên kết Ngoài"
 
-#: src/pages/company/ManufacturerPartDetail.tsx:147
-#: src/pages/company/SupplierPartDetail.tsx:235
-#: src/pages/part/PartDetail.tsx:654
+#: src/pages/company/ManufacturerPartDetail.tsx:150
+#: src/pages/company/SupplierPartDetail.tsx:238
+#: src/pages/part/PartDetail.tsx:657
 msgid "Part Details"
 msgstr "Chi tiết"
 
-#: src/pages/company/ManufacturerPartDetail.tsx:150
+#: src/pages/company/ManufacturerPartDetail.tsx:155
 msgid "Manufacturer Details"
 msgstr "Chi tiết"
 
-#: src/pages/company/ManufacturerPartDetail.tsx:159
+#: src/pages/company/ManufacturerPartDetail.tsx:164
 msgid "Manufacturer Part Details"
 msgstr "Chi tiết nguyên liệu"
 
-#: src/pages/company/ManufacturerPartDetail.tsx:165
-#: src/pages/company/SupplierPartDetail.tsx:255
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:391
+#: src/pages/company/ManufacturerPartDetail.tsx:170
+#: src/pages/company/SupplierPartDetail.tsx:260
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:397
 msgid "Received Stock"
 msgstr "Kho đã nhận hàng"
 
-#: src/pages/company/ManufacturerPartDetail.tsx:212
-#: src/tables/purchasing/ManufacturerPartTable.tsx:128
+#: src/pages/company/ManufacturerPartDetail.tsx:217
+#: src/tables/purchasing/ManufacturerPartTable.tsx:129
 msgid "Edit Manufacturer Part"
 msgstr "Sửa"
 
-#: src/pages/company/ManufacturerPartDetail.tsx:219
-#: src/tables/purchasing/ManufacturerPartTable.tsx:115
-#: src/tables/purchasing/ManufacturerPartTable.tsx:135
-#: src/tables/purchasing/ManufacturerPartTable.tsx:176
+#: src/pages/company/ManufacturerPartDetail.tsx:225
+#: src/tables/purchasing/ManufacturerPartTable.tsx:116
+#: src/tables/purchasing/ManufacturerPartTable.tsx:136
+#: src/tables/purchasing/ManufacturerPartTable.tsx:178
 msgid "Add Manufacturer Part"
 msgstr "Thêm"
 
-#: src/pages/company/ManufacturerPartDetail.tsx:231
-#: src/tables/purchasing/ManufacturerPartTable.tsx:146
+#: src/pages/company/ManufacturerPartDetail.tsx:237
+#: src/tables/purchasing/ManufacturerPartTable.tsx:147
 msgid "Delete Manufacturer Part"
 msgstr "Xoá"
 
-#: src/pages/company/ManufacturerPartDetail.tsx:246
+#: src/pages/company/ManufacturerPartDetail.tsx:252
 msgid "Manufacturer Part Actions"
 msgstr "Thao tác"
 
@@ -7779,63 +7824,63 @@ msgstr "Thao tác"
 #~ msgid "ManufacturerPart"
 #~ msgstr "ManufacturerPart"
 
-#: src/pages/company/SupplierPartDetail.tsx:107
+#: src/pages/company/SupplierPartDetail.tsx:109
 #: src/tables/part/RelatedPartTable.tsx:83
 msgid "Part Description"
 msgstr "Mô tả sản phẩm"
 
-#: src/pages/company/SupplierPartDetail.tsx:182
+#: src/pages/company/SupplierPartDetail.tsx:184
 #: src/tables/part/PartPurchaseOrdersTable.tsx:73
 #: src/tables/purchasing/PurchaseOrderLineItemTable.tsx:187
 #: src/tables/purchasing/PurchaseOrderLineItemTable.tsx:228
-#: src/tables/purchasing/SupplierPartTable.tsx:169
+#: src/tables/purchasing/SupplierPartTable.tsx:171
 msgid "Pack Quantity"
 msgstr "Số lượng gói"
 
-#: src/pages/company/SupplierPartDetail.tsx:207
+#: src/pages/company/SupplierPartDetail.tsx:209
 msgid "Supplier Availability"
 msgstr "Khả dụng"
 
-#: src/pages/company/SupplierPartDetail.tsx:215
+#: src/pages/company/SupplierPartDetail.tsx:217
 msgid "Availability Updated"
 msgstr "Đã cập nhật"
 
-#: src/pages/company/SupplierPartDetail.tsx:240
+#: src/pages/company/SupplierPartDetail.tsx:245
 msgid "Availability"
 msgstr "Khả dụng"
 
-#: src/pages/company/SupplierPartDetail.tsx:249
+#: src/pages/company/SupplierPartDetail.tsx:254
 msgid "Supplier Part Details"
 msgstr "Chi tiết"
 
-#: src/pages/company/SupplierPartDetail.tsx:282
+#: src/pages/company/SupplierPartDetail.tsx:287
 #: src/pages/part/PartPricingPanel.tsx:113
 #: src/pages/part/pricing/PricingOverviewPanel.tsx:239
 msgid "Supplier Pricing"
 msgstr "Giá nhà cung cấp"
 
-#: src/pages/company/SupplierPartDetail.tsx:316
+#: src/pages/company/SupplierPartDetail.tsx:321
 msgid "Supplier Part Actions"
 msgstr "Thao tác"
 
-#: src/pages/company/SupplierPartDetail.tsx:340
-#: src/tables/purchasing/SupplierPartTable.tsx:283
+#: src/pages/company/SupplierPartDetail.tsx:345
+#: src/tables/purchasing/SupplierPartTable.tsx:285
 msgid "Edit Supplier Part"
 msgstr "Sửa sản phẩm nhà cung cấp"
 
-#: src/pages/company/SupplierPartDetail.tsx:348
-#: src/tables/purchasing/SupplierPartTable.tsx:308
+#: src/pages/company/SupplierPartDetail.tsx:354
+#: src/tables/purchasing/SupplierPartTable.tsx:310
 msgid "Delete Supplier Part"
 msgstr "Xoá"
 
-#: src/pages/company/SupplierPartDetail.tsx:356
-#: src/tables/purchasing/SupplierPartTable.tsx:203
-#: src/tables/purchasing/SupplierPartTable.tsx:292
+#: src/pages/company/SupplierPartDetail.tsx:362
+#: src/tables/purchasing/SupplierPartTable.tsx:205
+#: src/tables/purchasing/SupplierPartTable.tsx:294
 msgid "Add Supplier Part"
 msgstr "Thêm sản phẩm nhà cung cấp"
 
-#: src/pages/company/SupplierPartDetail.tsx:396
-#: src/pages/part/PartDetail.tsx:941
+#: src/pages/company/SupplierPartDetail.tsx:402
+#: src/pages/part/PartDetail.tsx:944
 msgid "No Stock"
 msgstr "Hết hàng"
 
@@ -7887,7 +7932,7 @@ msgstr ""
 #~ msgstr "Basic user"
 
 #: src/pages/part/CategoryDetail.tsx:105
-#: src/pages/stock/LocationDetail.tsx:112
+#: src/pages/stock/LocationDetail.tsx:128
 #: src/tables/ColumnRenderers.tsx:335
 #: src/tables/settings/ErrorTable.tsx:63
 #: src/tables/settings/ErrorTable.tsx:108
@@ -7904,7 +7949,7 @@ msgid "Subcategories"
 msgstr "Phụ mục"
 
 #: src/pages/part/CategoryDetail.tsx:151
-#: src/pages/stock/LocationDetail.tsx:152
+#: src/pages/stock/LocationDetail.tsx:168
 #: src/tables/part/PartCategoryTable.tsx:91
 #: src/tables/stock/StockLocationTable.tsx:43
 msgid "Structural"
@@ -7933,7 +7978,7 @@ msgid "Move items to parent category"
 msgstr ""
 
 #: src/pages/part/CategoryDetail.tsx:194
-#: src/pages/stock/LocationDetail.tsx:305
+#: src/pages/stock/LocationDetail.tsx:315
 msgid "Delete items"
 msgstr "Xoá"
 
@@ -7968,13 +8013,13 @@ msgid "Category Details"
 msgstr "Chi tiết"
 
 #: src/pages/part/PartAllocationPanel.tsx:21
-#: src/pages/stock/StockDetail.tsx:570
+#: src/pages/stock/StockDetail.tsx:583
 #: src/tables/part/PartTable.tsx:139
 msgid "Build Order Allocations"
 msgstr "Phân bổ đơn hàng bản dựng"
 
 #: src/pages/part/PartAllocationPanel.tsx:31
-#: src/pages/stock/StockDetail.tsx:585
+#: src/pages/stock/StockDetail.tsx:598
 #: src/tables/part/PartTable.tsx:147
 msgid "Sales Order Allocations"
 msgstr "Phân bổ đơn hàng bán"
@@ -7995,7 +8040,7 @@ msgstr "Phân bổ đơn hàng bán"
 #~ msgid "Duplicate part"
 #~ msgstr "Duplicate part"
 
-#: src/pages/part/PartDetail.tsx:323
+#: src/pages/part/PartDetail.tsx:325
 msgid "Variant of"
 msgstr "Biến thể của"
 
@@ -8003,39 +8048,39 @@ msgstr "Biến thể của"
 #~ msgid "Delete part"
 #~ msgstr "Delete part"
 
-#: src/pages/part/PartDetail.tsx:331
+#: src/pages/part/PartDetail.tsx:333
 msgid "Revision of"
 msgstr "Sửa đổi của"
 
-#: src/pages/part/PartDetail.tsx:352
+#: src/pages/part/PartDetail.tsx:354
 #: src/tables/ColumnRenderers.tsx:389
 #: src/tables/ColumnRenderers.tsx:398
 msgid "Default Location"
 msgstr "Vị trí mặc định"
 
-#: src/pages/part/PartDetail.tsx:359
+#: src/pages/part/PartDetail.tsx:361
 msgid "Category Default Location"
 msgstr "Vị trí danh mục mặc định"
 
-#: src/pages/part/PartDetail.tsx:366
+#: src/pages/part/PartDetail.tsx:368
 msgid "Units"
 msgstr "Đơn vị"
 
-#: src/pages/part/PartDetail.tsx:373
+#: src/pages/part/PartDetail.tsx:375
 #: src/tables/settings/PendingTasksTable.tsx:51
 msgid "Keywords"
 msgstr "Từ khóa"
 
-#: src/pages/part/PartDetail.tsx:401
+#: src/pages/part/PartDetail.tsx:403
 #: src/tables/bom/BomTable.tsx:472
 #: src/tables/build/BuildLineTable.tsx:311
-#: src/tables/part/PartTableFilters.tsx:135
+#: src/tables/part/PartTableFilters.tsx:137
 #: src/tables/sales/SalesOrderLineItemTable.tsx:137
 #: src/tables/stock/TransferOrderLineItemTable.tsx:118
 msgid "Available Stock"
 msgstr "Số hàng tồn"
 
-#: src/pages/part/PartDetail.tsx:407
+#: src/pages/part/PartDetail.tsx:409
 #: src/tables/bom/BomTable.tsx:368
 #: src/tables/build/BuildLineTable.tsx:273
 #: src/tables/sales/SalesOrderLineItemTable.tsx:179
@@ -8043,46 +8088,46 @@ msgstr "Số hàng tồn"
 msgid "On order"
 msgstr "Đang đặt hàng"
 
-#: src/pages/part/PartDetail.tsx:414
+#: src/pages/part/PartDetail.tsx:416
 msgid "Required for Orders"
 msgstr "Yêu cầu cho đơn hàng"
 
-#: src/pages/part/PartDetail.tsx:425
+#: src/pages/part/PartDetail.tsx:427
 msgid "Allocated to Build Orders"
 msgstr "Đã phân bổ đơn hàng"
 
-#: src/pages/part/PartDetail.tsx:437
+#: src/pages/part/PartDetail.tsx:439
 msgid "Allocated to Sales Orders"
 msgstr "Đã phân bổ đơn hàng"
 
-#: src/pages/part/PartDetail.tsx:464
+#: src/pages/part/PartDetail.tsx:466
 msgid "Minimum Stock"
 msgstr "Kho tối thiểu"
 
-#: src/pages/part/PartDetail.tsx:471
+#: src/pages/part/PartDetail.tsx:473
 msgid "Maximum Stock"
 msgstr ""
 
-#: src/pages/part/PartDetail.tsx:486
+#: src/pages/part/PartDetail.tsx:488
 #: src/tables/bom/UsedInTable.tsx:95
-#: src/tables/part/PartTableFilters.tsx:17
+#: src/tables/part/PartTableFilters.tsx:19
 msgid "Locked"
 msgstr "Khóa"
 
-#: src/pages/part/PartDetail.tsx:492
+#: src/pages/part/PartDetail.tsx:494
 msgid "Template Part"
 msgstr "Nguyên liệu mẫu"
 
-#: src/pages/part/PartDetail.tsx:497
+#: src/pages/part/PartDetail.tsx:499
 #: src/tables/bom/BomTable.tsx:462
 msgid "Assembled Part"
 msgstr "Đã lắp ráp"
 
-#: src/pages/part/PartDetail.tsx:502
+#: src/pages/part/PartDetail.tsx:504
 msgid "Component Part"
 msgstr "Thành phần"
 
-#: src/pages/part/PartDetail.tsx:507
+#: src/pages/part/PartDetail.tsx:509
 #: src/tables/bom/BomTable.tsx:447
 msgid "Testable Part"
 msgstr "Có thể kiểm"
@@ -8091,50 +8136,50 @@ msgstr "Có thể kiểm"
 #~ msgid "Stocktake By"
 #~ msgstr "Stocktake By"
 
-#: src/pages/part/PartDetail.tsx:513
+#: src/pages/part/PartDetail.tsx:515
 #: src/tables/bom/BomTable.tsx:452
 msgid "Trackable Part"
 msgstr "Có thể theo dõi"
 
-#: src/pages/part/PartDetail.tsx:518
+#: src/pages/part/PartDetail.tsx:520
 msgid "Purchaseable Part"
 msgstr "Có thể đặt"
 
-#: src/pages/part/PartDetail.tsx:524
+#: src/pages/part/PartDetail.tsx:526
 msgid "Saleable Part"
 msgstr "Có thể bán"
 
-#: src/pages/part/PartDetail.tsx:544
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:272
-#: src/pages/sales/ReturnOrderDetail.tsx:250
-#: src/pages/sales/SalesOrderDetail.tsx:243
-#: src/pages/stock/TransferOrderDetail.tsx:196
+#: src/pages/part/PartDetail.tsx:546
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:275
+#: src/pages/sales/ReturnOrderDetail.tsx:252
+#: src/pages/sales/SalesOrderDetail.tsx:245
+#: src/pages/stock/TransferOrderDetail.tsx:198
 #: src/tables/ColumnRenderers.tsx:706
 msgid "Creation Date"
 msgstr "Ngày tạo"
 
-#: src/pages/part/PartDetail.tsx:549
+#: src/pages/part/PartDetail.tsx:551
 #: src/tables/ColumnRenderers.tsx:638
-#: src/tables/Filter.tsx:451
+#: src/tables/Filter.tsx:474
 msgid "Created By"
 msgstr "Tạo bởi"
 
-#: src/pages/part/PartDetail.tsx:563
+#: src/pages/part/PartDetail.tsx:565
 msgid "Default Expiry"
 msgstr ""
 
-#: src/pages/part/PartDetail.tsx:568
+#: src/pages/part/PartDetail.tsx:570
 msgid "days"
 msgstr ""
 
-#: src/pages/part/PartDetail.tsx:578
+#: src/pages/part/PartDetail.tsx:580
 #: src/pages/part/pricing/BomPricingPanel.tsx:78
 #: src/pages/part/pricing/VariantPricingPanel.tsx:95
 #: src/tables/part/PartTable.tsx:197
 msgid "Price Range"
 msgstr "Khoảng giá"
 
-#: src/pages/part/PartDetail.tsx:588
+#: src/pages/part/PartDetail.tsx:590
 msgid "Latest Serial Number"
 msgstr ""
 
@@ -8142,20 +8187,20 @@ msgstr ""
 #~ msgid "Scheduling"
 #~ msgstr "Scheduling"
 
-#: src/pages/part/PartDetail.tsx:622
+#: src/pages/part/PartDetail.tsx:625
 msgid "Select Part Revision"
 msgstr "Chọn lịch sử nguyên liệu"
 
-#: src/pages/part/PartDetail.tsx:679
+#: src/pages/part/PartDetail.tsx:682
 msgid "Variants"
 msgstr "Biến thể"
 
-#: src/pages/part/PartDetail.tsx:686
-#: src/pages/stock/StockDetail.tsx:551
+#: src/pages/part/PartDetail.tsx:689
+#: src/pages/stock/StockDetail.tsx:564
 msgid "Allocations"
 msgstr "Phân bổ"
 
-#: src/pages/part/PartDetail.tsx:693
+#: src/pages/part/PartDetail.tsx:696
 msgid "Bill of Materials"
 msgstr "Hóa đơn nguyên vật liệu"
 
@@ -8163,34 +8208,34 @@ msgstr "Hóa đơn nguyên vật liệu"
 #~ msgid "Default Supplier"
 #~ msgstr "Default Supplier"
 
-#: src/pages/part/PartDetail.tsx:722
+#: src/pages/part/PartDetail.tsx:725
 msgid "Used In"
 msgstr "Sử dụng trong"
 
-#: src/pages/part/PartDetail.tsx:729
+#: src/pages/part/PartDetail.tsx:732
 msgid "Part Pricing"
 msgstr "Giá"
 
-#: src/pages/part/PartDetail.tsx:813
+#: src/pages/part/PartDetail.tsx:816
 msgid "Test Templates"
 msgstr "Mẫu thử nghiệm"
 
-#: src/pages/part/PartDetail.tsx:840
+#: src/pages/part/PartDetail.tsx:843
 msgid "Related Parts"
 msgstr "Phụ kiện liên quan"
 
-#: src/pages/part/PartDetail.tsx:852
+#: src/pages/part/PartDetail.tsx:855
 #: src/tables/ColumnRenderers.tsx:75
 #: src/tables/bom/BomTable.tsx:712
 #: src/tables/part/PartTestTemplateTable.tsx:258
 msgid "Part is Locked"
 msgstr "Nguyên liệu bị khoá"
 
-#: src/pages/part/PartDetail.tsx:857
+#: src/pages/part/PartDetail.tsx:860
 msgid "Part parameters cannot be edited, as the part is locked"
 msgstr ""
 
-#: src/pages/part/PartDetail.tsx:953
+#: src/pages/part/PartDetail.tsx:956
 #: src/tables/part/PartTestTemplateTable.tsx:112
 #: src/tables/stock/StockItemTestResultTable.tsx:405
 msgid "Required"
@@ -8204,49 +8249,49 @@ msgstr "Bắt buộc"
 #~ msgid "Transfer part stock"
 #~ msgstr "Transfer part stock"
 
-#: src/pages/part/PartDetail.tsx:971
+#: src/pages/part/PartDetail.tsx:974
 msgid "Deficit"
 msgstr ""
 
-#: src/pages/part/PartDetail.tsx:1011
+#: src/pages/part/PartDetail.tsx:1015
 #: src/tables/part/PartTable.tsx:278
 #: src/tables/part/PartTable.tsx:332
 msgid "Add Part"
 msgstr "Thêm nguyên liệu"
 
-#: src/pages/part/PartDetail.tsx:1025
+#: src/pages/part/PartDetail.tsx:1029
 msgid "Delete Part"
 msgstr "Xoá nguyên liệu"
 
-#: src/pages/part/PartDetail.tsx:1034
+#: src/pages/part/PartDetail.tsx:1038
 msgid "Deleting this part cannot be reversed"
 msgstr "Không thể khôi phục việc xóa nguyên liệu này"
 
-#: src/pages/part/PartDetail.tsx:1097
-#: src/pages/stock/StockDetail.tsx:932
+#: src/pages/part/PartDetail.tsx:1101
+#: src/pages/stock/StockDetail.tsx:945
 msgid "Order"
 msgstr ""
 
-#: src/pages/part/PartDetail.tsx:1098
-#: src/pages/stock/StockDetail.tsx:933
+#: src/pages/part/PartDetail.tsx:1102
+#: src/pages/stock/StockDetail.tsx:946
 #: src/tables/build/BuildLineTable.tsx:815
 msgid "Order Stock"
 msgstr ""
 
-#: src/pages/part/PartDetail.tsx:1110
+#: src/pages/part/PartDetail.tsx:1114
 msgid "Search by serial number"
 msgstr ""
 
-#: src/pages/part/PartDetail.tsx:1118
+#: src/pages/part/PartDetail.tsx:1122
 #: src/tables/part/PartTable.tsx:389
 msgid "Part Actions"
 msgstr "Thao tác"
 
-#: src/pages/part/PartDetail.tsx:1178
+#: src/pages/part/PartDetail.tsx:1182
 msgid "Part locked"
 msgstr ""
 
-#: src/pages/part/PartDetail.tsx:1178
+#: src/pages/part/PartDetail.tsx:1182
 msgid "Part unlocked"
 msgstr ""
 
@@ -8343,8 +8388,8 @@ msgstr ""
 
 #: src/pages/part/PartStockHistoryDetail.tsx:129
 #: src/pages/part/PartStockHistoryDetail.tsx:242
-#: src/pages/stock/StockDetail.tsx:404
-#: src/tables/stock/StockItemTable.tsx:129
+#: src/pages/stock/StockDetail.tsx:413
+#: src/tables/stock/StockItemTable.tsx:130
 msgid "Stock Value"
 msgstr ""
 
@@ -8534,7 +8579,7 @@ msgstr "Tổng tiền"
 #: src/pages/part/pricing/BomPricingPanel.tsx:77
 #: src/pages/part/pricing/BomPricingPanel.tsx:101
 #: src/tables/bom/UsedInTable.tsx:64
-#: src/tables/part/PartTableFilters.tsx:41
+#: src/tables/part/PartTableFilters.tsx:43
 msgid "Component"
 msgstr "Thành phần"
 
@@ -8563,12 +8608,12 @@ msgstr "Giá cao nhất"
 #: src/pages/part/pricing/PurchaseHistoryPanel.tsx:71
 #: src/pages/part/pricing/PurchaseHistoryPanel.tsx:126
 #: src/pages/part/pricing/SupplierPricingPanel.tsx:66
-#: src/pages/stock/StockDetail.tsx:392
+#: src/pages/stock/StockDetail.tsx:401
 #: src/tables/bom/BomTable.tsx:299
 #: src/tables/general/ExtraLineItemTable.tsx:66
 #: src/tables/purchasing/PurchaseOrderLineItemTable.tsx:254
 #: src/tables/purchasing/SupplierPriceBreakTable.tsx:84
-#: src/tables/stock/StockItemTable.tsx:117
+#: src/tables/stock/StockItemTable.tsx:118
 msgid "Unit Price"
 msgstr "Đơn giá"
 
@@ -8646,13 +8691,13 @@ msgid "Purchase Pricing"
 msgstr "Giá mua"
 
 #: src/pages/part/pricing/PricingOverviewPanel.tsx:288
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:311
-#: src/pages/sales/ReturnOrderDetail.tsx:289
-#: src/pages/sales/SalesOrderDetail.tsx:280
-#: src/pages/stock/StockDetail.tsx:428
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:314
+#: src/pages/sales/ReturnOrderDetail.tsx:291
+#: src/pages/sales/SalesOrderDetail.tsx:282
+#: src/pages/stock/StockDetail.tsx:437
 #: src/tables/general/ParameterTable.tsx:101
 #: src/tables/settings/TemplateTable.tsx:250
-#: src/tables/stock/StockItemTable.tsx:156
+#: src/tables/stock/StockItemTable.tsx:157
 msgid "Last Updated"
 msgstr "Cập nhật lần cuối"
 
@@ -8719,17 +8764,17 @@ msgstr "Giá nhà cung cấp"
 msgid "Variant Part"
 msgstr "Biến thể nguyên liệu"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:90
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:92
 msgid "Edit Purchase Order"
 msgstr "Sửa đơn mua"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:126
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:129
 #: src/tables/purchasing/PurchaseOrderTable.tsx:118
 #: src/tables/purchasing/PurchaseOrderTable.tsx:132
 msgid "Add Purchase Order"
 msgstr "Thêm đơn mua"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:148
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:151
 msgid "Supplier Reference"
 msgstr "Tham chiếu nhà cung cấp"
 
@@ -8739,21 +8784,21 @@ msgstr "Tham chiếu nhà cung cấp"
 #~ msgid "Order Currency,"
 #~ msgstr "Order Currency,"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:188
-#: src/pages/sales/ReturnOrderDetail.tsx:161
-#: src/pages/sales/SalesOrderDetail.tsx:145
-#: src/pages/stock/TransferOrderDetail.tsx:160
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:191
+#: src/pages/sales/ReturnOrderDetail.tsx:163
+#: src/pages/sales/SalesOrderDetail.tsx:147
+#: src/pages/stock/TransferOrderDetail.tsx:162
 msgid "Completed Line Items"
 msgstr "Những mục hoàn thành"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:197
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:200
 #: src/tables/purchasing/PurchaseOrderLineItemTable.tsx:269
 msgid "Destination"
 msgstr "Đích đến"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:203
-#: src/pages/sales/ReturnOrderDetail.tsx:168
-#: src/pages/sales/SalesOrderDetail.tsx:162
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:206
+#: src/pages/sales/ReturnOrderDetail.tsx:170
+#: src/pages/sales/SalesOrderDetail.tsx:164
 msgid "Order Currency"
 msgstr "Tiền tệ đơn hàng"
 
@@ -8763,103 +8808,103 @@ msgstr "Tiền tệ đơn hàng"
 #~ msgid "Created On"
 #~ msgstr "Created On"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:209
-#: src/pages/sales/ReturnOrderDetail.tsx:175
-#: src/pages/sales/SalesOrderDetail.tsx:168
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:212
+#: src/pages/sales/ReturnOrderDetail.tsx:177
+#: src/pages/sales/SalesOrderDetail.tsx:170
 msgid "Total Cost"
 msgstr "Tổng chi phí"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:238
-#: src/pages/sales/ReturnOrderDetail.tsx:216
-#: src/pages/sales/SalesOrderDetail.tsx:209
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:241
+#: src/pages/sales/ReturnOrderDetail.tsx:218
+#: src/pages/sales/SalesOrderDetail.tsx:211
 msgid "Contact Email"
 msgstr ""
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:246
-#: src/pages/sales/ReturnOrderDetail.tsx:224
-#: src/pages/sales/SalesOrderDetail.tsx:217
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:249
+#: src/pages/sales/ReturnOrderDetail.tsx:226
+#: src/pages/sales/SalesOrderDetail.tsx:219
 msgid "Contact Phone"
 msgstr ""
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:279
-#: src/pages/sales/ReturnOrderDetail.tsx:258
-#: src/pages/sales/SalesOrderDetail.tsx:250
-#: src/pages/stock/TransferOrderDetail.tsx:204
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:282
+#: src/pages/sales/ReturnOrderDetail.tsx:260
+#: src/pages/sales/SalesOrderDetail.tsx:252
+#: src/pages/stock/TransferOrderDetail.tsx:206
 msgid "Issue Date"
 msgstr ""
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:304
-#: src/pages/sales/ReturnOrderDetail.tsx:282
-#: src/pages/sales/SalesOrderDetail.tsx:273
-#: src/pages/stock/TransferOrderDetail.tsx:228
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:307
+#: src/pages/sales/ReturnOrderDetail.tsx:284
+#: src/pages/sales/SalesOrderDetail.tsx:275
+#: src/pages/stock/TransferOrderDetail.tsx:230
 #: src/tables/ColumnRenderers.tsx:714
 #: src/tables/build/BuildOrderTable.tsx:120
 #: src/tables/part/PartPurchaseOrdersTable.tsx:106
 msgid "Completion Date"
 msgstr ""
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:343
-#: src/pages/sales/ReturnOrderDetail.tsx:321
-#: src/pages/sales/SalesOrderDetail.tsx:359
-#: src/pages/stock/TransferOrderDetail.tsx:259
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:349
+#: src/pages/sales/ReturnOrderDetail.tsx:326
+#: src/pages/sales/SalesOrderDetail.tsx:365
+#: src/pages/stock/TransferOrderDetail.tsx:264
 msgid "Order Details"
 msgstr "Chi tiết đơn đặt"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:349
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:358
-#: src/pages/sales/ReturnOrderDetail.tsx:154
-#: src/pages/sales/ReturnOrderDetail.tsx:327
-#: src/pages/sales/ReturnOrderDetail.tsx:336
-#: src/pages/sales/SalesOrderDetail.tsx:365
-#: src/pages/sales/SalesOrderDetail.tsx:374
-#: src/pages/stock/TransferOrderDetail.tsx:153
-#: src/pages/stock/TransferOrderDetail.tsx:265
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:355
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:364
+#: src/pages/sales/ReturnOrderDetail.tsx:156
+#: src/pages/sales/ReturnOrderDetail.tsx:332
+#: src/pages/sales/ReturnOrderDetail.tsx:341
+#: src/pages/sales/SalesOrderDetail.tsx:371
+#: src/pages/sales/SalesOrderDetail.tsx:380
+#: src/pages/stock/TransferOrderDetail.tsx:155
+#: src/pages/stock/TransferOrderDetail.tsx:270
 msgid "Line Items"
 msgstr "Dòng hàng hóa"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:373
-#: src/pages/sales/ReturnOrderDetail.tsx:351
-#: src/pages/sales/SalesOrderDetail.tsx:388
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:379
+#: src/pages/sales/ReturnOrderDetail.tsx:356
+#: src/pages/sales/SalesOrderDetail.tsx:394
 msgid "Extra Line Items"
 msgstr "Thêm dòng mở rộng"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:426
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:432
 msgid "Issue Purchase Order"
 msgstr "Xác nhận đơn hàng"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:434
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:440
 msgid "Cancel Purchase Order"
 msgstr "Huỷ đơn hàng"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:442
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:448
 msgid "Hold Purchase Order"
 msgstr "Tạm hoãn đơn hàng"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:450
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:456
 msgid "Complete Purchase Order"
 msgstr "Hoàn thành đơn hàng"
 
-#: src/pages/purchasing/PurchaseOrderDetail.tsx:506
-#: src/pages/sales/ReturnOrderDetail.tsx:511
-#: src/pages/sales/SalesOrderDetail.tsx:570
-#: src/pages/stock/TransferOrderDetail.tsx:475
+#: src/pages/purchasing/PurchaseOrderDetail.tsx:512
+#: src/pages/sales/ReturnOrderDetail.tsx:517
+#: src/pages/sales/SalesOrderDetail.tsx:576
+#: src/pages/stock/TransferOrderDetail.tsx:481
 msgid "Order Actions"
 msgstr "Chức năng đơn đặt"
 
-#: src/pages/sales/ReturnOrderDetail.tsx:115
-#: src/pages/sales/SalesOrderDetail.tsx:105
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:132
+#: src/pages/sales/ReturnOrderDetail.tsx:117
+#: src/pages/sales/SalesOrderDetail.tsx:107
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:134
 #: src/tables/sales/SalesOrderTable.tsx:95
 msgid "Customer Reference"
 msgstr "Tham chiếu khách hàng"
 
-#: src/pages/sales/ReturnOrderDetail.tsx:196
+#: src/pages/sales/ReturnOrderDetail.tsx:198
 msgid "Return Address"
 msgstr ""
 
-#: src/pages/sales/ReturnOrderDetail.tsx:202
-#: src/pages/sales/SalesOrderDetail.tsx:195
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:179
+#: src/pages/sales/ReturnOrderDetail.tsx:204
+#: src/pages/sales/SalesOrderDetail.tsx:197
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:181
 msgid "Not specified"
 msgstr ""
 
@@ -8867,117 +8912,117 @@ msgstr ""
 #~ msgid "Order canceled"
 #~ msgstr "Order canceled"
 
-#: src/pages/sales/ReturnOrderDetail.tsx:404
+#: src/pages/sales/ReturnOrderDetail.tsx:409
 msgid "Edit Return Order"
 msgstr "Sửa đơn hoàn"
 
-#: src/pages/sales/ReturnOrderDetail.tsx:422
+#: src/pages/sales/ReturnOrderDetail.tsx:428
 #: src/tables/sales/ReturnOrderTable.tsx:115
 #: src/tables/sales/ReturnOrderTable.tsx:129
 msgid "Add Return Order"
 msgstr "Thêm đơn hoàn"
 
-#: src/pages/sales/ReturnOrderDetail.tsx:431
+#: src/pages/sales/ReturnOrderDetail.tsx:437
 msgid "Issue Return Order"
 msgstr "Xác nhận đơn hoàn"
 
-#: src/pages/sales/ReturnOrderDetail.tsx:439
+#: src/pages/sales/ReturnOrderDetail.tsx:445
 msgid "Cancel Return Order"
 msgstr "Huỷ đơn hoàn"
 
-#: src/pages/sales/ReturnOrderDetail.tsx:447
+#: src/pages/sales/ReturnOrderDetail.tsx:453
 msgid "Hold Return Order"
 msgstr "Tạm hoãn đơn hoàn"
 
-#: src/pages/sales/ReturnOrderDetail.tsx:455
+#: src/pages/sales/ReturnOrderDetail.tsx:461
 msgid "Complete Return Order"
 msgstr "Hoàn thành đơn hoàn"
 
-#: src/pages/sales/SalesOrderDetail.tsx:154
+#: src/pages/sales/SalesOrderDetail.tsx:156
 msgid "Completed Shipments"
 msgstr "Vận đơn đã hoàn thành"
 
-#: src/pages/sales/SalesOrderDetail.tsx:189
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:168
+#: src/pages/sales/SalesOrderDetail.tsx:191
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:170
 msgid "Shipping Address"
 msgstr ""
 
-#: src/pages/sales/SalesOrderDetail.tsx:326
+#: src/pages/sales/SalesOrderDetail.tsx:331
 msgid "Edit Sales Order"
 msgstr "Sửa đơn hàng sale"
 
-#: src/pages/sales/SalesOrderDetail.tsx:348
+#: src/pages/sales/SalesOrderDetail.tsx:354
 #: src/tables/sales/SalesOrderTable.tsx:61
 #: src/tables/sales/SalesOrderTable.tsx:75
 msgid "Add Sales Order"
 msgstr "Thêm đơn hàng sale"
 
-#: src/pages/sales/SalesOrderDetail.tsx:406
+#: src/pages/sales/SalesOrderDetail.tsx:412
 #: src/tables/sales/SalesOrderTable.tsx:105
 msgid "Shipments"
 msgstr "Vận chuyển"
 
-#: src/pages/sales/SalesOrderDetail.tsx:464
+#: src/pages/sales/SalesOrderDetail.tsx:470
 msgid "Issue Sales Order"
 msgstr "Xác nhận đơn hàng sale"
 
-#: src/pages/sales/SalesOrderDetail.tsx:472
+#: src/pages/sales/SalesOrderDetail.tsx:478
 msgid "Cancel Sales Order"
 msgstr "Huỷ đơn hàng sale"
 
-#: src/pages/sales/SalesOrderDetail.tsx:480
+#: src/pages/sales/SalesOrderDetail.tsx:486
 msgid "Hold Sales Order"
 msgstr "Tạm hoãn đơn hàng sale"
 
-#: src/pages/sales/SalesOrderDetail.tsx:488
+#: src/pages/sales/SalesOrderDetail.tsx:494
 msgid "Ship Sales Order"
 msgstr ""
 
-#: src/pages/sales/SalesOrderDetail.tsx:490
+#: src/pages/sales/SalesOrderDetail.tsx:496
 msgid "Ship this order?"
 msgstr ""
 
-#: src/pages/sales/SalesOrderDetail.tsx:491
+#: src/pages/sales/SalesOrderDetail.tsx:497
 msgid "Order shipped"
 msgstr ""
 
-#: src/pages/sales/SalesOrderDetail.tsx:499
+#: src/pages/sales/SalesOrderDetail.tsx:505
 msgid "Complete Sales Order"
 msgstr "Hoàn thành đơn hàng sale"
 
-#: src/pages/sales/SalesOrderDetail.tsx:544
+#: src/pages/sales/SalesOrderDetail.tsx:550
 msgid "Ship Order"
 msgstr "Thứ tự vận đơn"
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:140
-#: src/tables/sales/SalesOrderShipmentTable.tsx:150
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:142
+#: src/tables/sales/SalesOrderShipmentTable.tsx:148
 msgid "Shipment Reference"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:146
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:148
 msgid "Tracking Number"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:154
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:156
 msgid "Invoice Number"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:189
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:191
 msgid "Allocated Items"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:194
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:196
 msgid "Checked By"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:200
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:202
 msgid "Not checked"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:206
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:208
 #: src/tables/ColumnRenderers.tsx:722
 #: src/tables/sales/SalesOrderAllocationTable.tsx:181
-#: src/tables/sales/SalesOrderShipmentTable.tsx:184
+#: src/tables/sales/SalesOrderShipmentTable.tsx:182
 msgid "Shipment Date"
 msgstr "Ngày giao hàng"
 
@@ -8985,98 +9030,98 @@ msgstr "Ngày giao hàng"
 #~ msgid "Assigned Items"
 #~ msgstr "Assigned Items"
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:214
-#: src/tables/sales/SalesOrderShipmentTable.tsx:188
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:216
+#: src/tables/sales/SalesOrderShipmentTable.tsx:186
 msgid "Delivery Date"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:253
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:258
 msgid "Shipment Details"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:297
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:402
-#: src/tables/sales/SalesOrderShipmentTable.tsx:98
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:302
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:408
+#: src/tables/sales/SalesOrderShipmentTable.tsx:96
 msgid "Edit Shipment"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:304
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:421
-#: src/tables/sales/SalesOrderShipmentTable.tsx:90
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:310
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:427
+#: src/tables/sales/SalesOrderShipmentTable.tsx:88
 msgid "Cancel Shipment"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:334
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:340
 #: src/tables/part/PartPurchaseOrdersTable.tsx:122
 msgid "Pending"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:340
-#: src/tables/sales/SalesOrderShipmentTable.tsx:163
-#: src/tables/sales/SalesOrderShipmentTable.tsx:294
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:346
+#: src/tables/sales/SalesOrderShipmentTable.tsx:161
+#: src/tables/sales/SalesOrderShipmentTable.tsx:292
 msgid "Checked"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:346
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:352
 msgid "Not Checked"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:352
-#: src/tables/sales/SalesOrderShipmentTable.tsx:170
-#: src/tables/sales/SalesOrderShipmentTable.tsx:299
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:358
+#: src/tables/sales/SalesOrderShipmentTable.tsx:168
+#: src/tables/sales/SalesOrderShipmentTable.tsx:297
 msgid "Shipped"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:358
-#: src/tables/sales/SalesOrderShipmentTable.tsx:177
-#: src/tables/sales/SalesOrderShipmentTable.tsx:304
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:364
+#: src/tables/sales/SalesOrderShipmentTable.tsx:175
+#: src/tables/sales/SalesOrderShipmentTable.tsx:302
 #: src/tables/settings/EmailTable.tsx:31
 msgid "Delivered"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:373
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:379
 msgid "Send Shipment"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:397
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:403
 msgid "Shipment Actions"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:406
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:412
 msgid "Check"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:407
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:413
 msgid "Mark shipment as checked"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:413
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:419
 msgid "Uncheck"
 msgstr ""
 
-#: src/pages/sales/SalesOrderShipmentDetail.tsx:414
+#: src/pages/sales/SalesOrderShipmentDetail.tsx:420
 msgid "Mark shipment as unchecked"
 msgstr ""
 
-#: src/pages/stock/LocationDetail.tsx:128
+#: src/pages/stock/LocationDetail.tsx:144
 msgid "Parent Location"
 msgstr "Địa chỉ chính"
 
-#: src/pages/stock/LocationDetail.tsx:146
-#: src/pages/stock/LocationDetail.tsx:192
+#: src/pages/stock/LocationDetail.tsx:162
+#: src/pages/stock/LocationDetail.tsx:208
 msgid "Sublocations"
 msgstr "Địa chỉ phụ"
-
-#: src/pages/stock/LocationDetail.tsx:164
-#: src/tables/stock/StockLocationTable.tsx:57
-msgid "Location Type"
-msgstr "Loại vị trí"
 
 #: src/pages/stock/LocationDetail.tsx:166
 #~ msgid "Top level stock location"
 #~ msgstr "Top level stock location"
 
-#: src/pages/stock/LocationDetail.tsx:185
+#: src/pages/stock/LocationDetail.tsx:180
+#: src/tables/stock/StockLocationTable.tsx:57
+msgid "Location Type"
+msgstr "Loại vị trí"
+
+#: src/pages/stock/LocationDetail.tsx:201
 msgid "Location Details"
 msgstr "Chi tiết địa điểm"
 
@@ -9084,7 +9129,7 @@ msgstr "Chi tiết địa điểm"
 #~ msgid "Child Locations Action"
 #~ msgstr "Child Locations Action"
 
-#: src/pages/stock/LocationDetail.tsx:268
+#: src/pages/stock/LocationDetail.tsx:278
 msgid "Default Parts"
 msgstr "Nguyên liệu mặc định"
 
@@ -9092,84 +9137,80 @@ msgstr "Nguyên liệu mặc định"
 #~ msgid "Locations Action"
 #~ msgstr "Locations Action"
 
-#: src/pages/stock/LocationDetail.tsx:292
-#: src/pages/stock/LocationDetail.tsx:454
+#: src/pages/stock/LocationDetail.tsx:302
+#: src/pages/stock/LocationDetail.tsx:464
 #: src/tables/stock/StockLocationTable.tsx:124
 msgid "Edit Stock Location"
 msgstr "Sửa vị trí kho"
 
-#: src/pages/stock/LocationDetail.tsx:301
+#: src/pages/stock/LocationDetail.tsx:311
 msgid "Move items to parent location"
 msgstr ""
 
-#: src/pages/stock/LocationDetail.tsx:313
-#: src/pages/stock/LocationDetail.tsx:459
+#: src/pages/stock/LocationDetail.tsx:323
+#: src/pages/stock/LocationDetail.tsx:469
 msgid "Delete Stock Location"
 msgstr "Xoá vị trí kho"
 
-#: src/pages/stock/LocationDetail.tsx:316
+#: src/pages/stock/LocationDetail.tsx:326
 msgid "Items Action"
 msgstr "Thao tác items"
 
-#: src/pages/stock/LocationDetail.tsx:318
+#: src/pages/stock/LocationDetail.tsx:328
 msgid "Action for stock items in this location"
 msgstr "Thao tác cho kho tại vị trí này"
 
-#: src/pages/stock/LocationDetail.tsx:323
-#: src/pages/stock/LocationDetail.tsx:450
+#: src/pages/stock/LocationDetail.tsx:333
+#: src/pages/stock/LocationDetail.tsx:460
 #: src/tables/stock/StockLocationTable.tsx:145
 msgid "Location Actions"
 msgstr "Thao tác vị trí"
 
-#: src/pages/stock/LocationDetail.tsx:325
+#: src/pages/stock/LocationDetail.tsx:335
 msgid "Action for child locations in this location"
 msgstr "Thao tác cho vị trí phụ tại vị trí này"
 
-#: src/pages/stock/LocationDetail.tsx:360
+#: src/pages/stock/LocationDetail.tsx:370
 msgid "Scan Stock Item"
 msgstr ""
 
-#: src/pages/stock/LocationDetail.tsx:378
-#: src/pages/stock/StockDetail.tsx:867
+#: src/pages/stock/LocationDetail.tsx:388
+#: src/pages/stock/StockDetail.tsx:881
 msgid "Scanned stock item into location"
 msgstr ""
 
-#: src/pages/stock/LocationDetail.tsx:384
-#: src/pages/stock/StockDetail.tsx:873
+#: src/pages/stock/LocationDetail.tsx:394
+#: src/pages/stock/StockDetail.tsx:887
 msgid "Error scanning stock item"
 msgstr ""
 
-#: src/pages/stock/LocationDetail.tsx:391
+#: src/pages/stock/LocationDetail.tsx:401
 msgid "Scan Stock Location"
 msgstr ""
 
-#: src/pages/stock/LocationDetail.tsx:403
+#: src/pages/stock/LocationDetail.tsx:413
 msgid "Scanned stock location into location"
 msgstr ""
 
-#: src/pages/stock/LocationDetail.tsx:409
+#: src/pages/stock/LocationDetail.tsx:419
 msgid "Error scanning stock location"
 msgstr ""
 
-#: src/pages/stock/LocationDetail.tsx:427
+#: src/pages/stock/LocationDetail.tsx:437
 msgid "Scan in stock items"
 msgstr ""
 
-#: src/pages/stock/LocationDetail.tsx:429
+#: src/pages/stock/LocationDetail.tsx:439
 msgid "Scan item into this location"
 msgstr ""
 
-#: src/pages/stock/LocationDetail.tsx:433
+#: src/pages/stock/LocationDetail.tsx:443
 msgid "Scan in container"
 msgstr ""
 
-#: src/pages/stock/LocationDetail.tsx:435
+#: src/pages/stock/LocationDetail.tsx:445
 msgid "Scan container into this location"
 msgstr ""
-
-#: src/pages/stock/StockDetail.tsx:149
-msgid "Base Part"
-msgstr "Sản phẩm cơ bản"
 
 #: src/pages/stock/StockDetail.tsx:155
 #~ msgid "Link custom barcode to stock item"
@@ -9179,6 +9220,10 @@ msgstr "Sản phẩm cơ bản"
 #~ msgid "Completed Tests"
 #~ msgstr "Completed Tests"
 
+#: src/pages/stock/StockDetail.tsx:158
+msgid "Base Part"
+msgstr "Sản phẩm cơ bản"
+
 #: src/pages/stock/StockDetail.tsx:161
 #~ msgid "Unlink custom barcode from stock item"
 #~ msgstr "Unlink custom barcode from stock item"
@@ -9187,7 +9232,7 @@ msgstr "Sản phẩm cơ bản"
 #~ msgid "Edit stock item"
 #~ msgstr "Edit stock item"
 
-#: src/pages/stock/StockDetail.tsx:208
+#: src/pages/stock/StockDetail.tsx:217
 msgid "Previous serial number"
 msgstr ""
 
@@ -9195,31 +9240,31 @@ msgstr ""
 #~ msgid "Delete stock item"
 #~ msgstr "Delete stock item"
 
-#: src/pages/stock/StockDetail.tsx:230
+#: src/pages/stock/StockDetail.tsx:239
 msgid "Find serial number"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:236
+#: src/pages/stock/StockDetail.tsx:245
 msgid "Next serial number"
 msgstr "Số seri kế tiếp"
 
-#: src/pages/stock/StockDetail.tsx:274
+#: src/pages/stock/StockDetail.tsx:283
 msgid "Allocated to Orders"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:307
+#: src/pages/stock/StockDetail.tsx:316
 msgid "Installed In"
 msgstr "Nhập vào"
 
-#: src/pages/stock/StockDetail.tsx:327
+#: src/pages/stock/StockDetail.tsx:336
 msgid "Parent Item"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:331
+#: src/pages/stock/StockDetail.tsx:340
 msgid "Parent stock item"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:337
+#: src/pages/stock/StockDetail.tsx:346
 msgid "Consumed By"
 msgstr "Sử dụng bởi"
 
@@ -9227,11 +9272,11 @@ msgstr "Sử dụng bởi"
 #~ msgid "Duplicate stock item"
 #~ msgstr "Duplicate stock item"
 
-#: src/pages/stock/StockDetail.tsx:434
+#: src/pages/stock/StockDetail.tsx:443
 msgid "Last Stocktake"
 msgstr "Kiểm kê cuối cùng"
 
-#: src/pages/stock/StockDetail.tsx:535
+#: src/pages/stock/StockDetail.tsx:548
 msgid "Stock Details"
 msgstr "Chi tiết kho"
 
@@ -9239,15 +9284,15 @@ msgstr "Chi tiết kho"
 #~ msgid "Test Data"
 #~ msgstr "Test Data"
 
-#: src/pages/stock/StockDetail.tsx:603
+#: src/pages/stock/StockDetail.tsx:616
 msgid "Transfer Order Allocations"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:634
+#: src/pages/stock/StockDetail.tsx:647
 msgid "Installed Items"
 msgstr "Mục đã cài đặt"
 
-#: src/pages/stock/StockDetail.tsx:641
+#: src/pages/stock/StockDetail.tsx:654
 msgid "Child Items"
 msgstr "Mục con"
 
@@ -9261,25 +9306,17 @@ msgstr "Mục con"
 #~ msgid "Remove stock"
 #~ msgstr "Remove stock"
 
-#: src/pages/stock/StockDetail.tsx:695
-msgid "Edit Stock Item"
-msgstr "Sửa hàng trong kho"
-
 #: src/pages/stock/StockDetail.tsx:698
 #: src/tables/stock/StockItemTable.tsx:481
 #~ msgid "Transfer stock"
 #~ msgstr "Transfer stock"
 
-#: src/pages/stock/StockDetail.tsx:715
+#: src/pages/stock/StockDetail.tsx:708
+msgid "Edit Stock Item"
+msgstr "Sửa hàng trong kho"
+
+#: src/pages/stock/StockDetail.tsx:729
 msgid "Convert Stock Item"
-msgstr ""
-
-#: src/pages/stock/StockDetail.tsx:757
-msgid "Items Created"
-msgstr ""
-
-#: src/pages/stock/StockDetail.tsx:758
-msgid "Created {n} stock items"
 msgstr ""
 
 #: src/pages/stock/StockDetail.tsx:762
@@ -9290,23 +9327,31 @@ msgstr ""
 #~ msgid "Return this item into stock. This will remove the customer assignment."
 #~ msgstr "Return this item into stock. This will remove the customer assignment."
 
-#: src/pages/stock/StockDetail.tsx:775
-msgid "Delete Stock Item"
-msgstr "Xoá kho item"
+#: src/pages/stock/StockDetail.tsx:771
+msgid "Items Created"
+msgstr ""
+
+#: src/pages/stock/StockDetail.tsx:772
+msgid "Created {n} stock items"
+msgstr ""
 
 #: src/pages/stock/StockDetail.tsx:777
 #~ msgid "Item returned to stock"
 #~ msgstr "Item returned to stock"
 
-#: src/pages/stock/StockDetail.tsx:825
+#: src/pages/stock/StockDetail.tsx:789
+msgid "Delete Stock Item"
+msgstr "Xoá kho item"
+
+#: src/pages/stock/StockDetail.tsx:839
 msgid "Serialize Stock Item"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:841
+#: src/pages/stock/StockDetail.tsx:855
 msgid "Stock item serialized"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:849
+#: src/pages/stock/StockDetail.tsx:863
 msgid "Scan Into Location"
 msgstr ""
 
@@ -9322,30 +9367,26 @@ msgstr ""
 #~ msgid "Transfer"
 #~ msgstr "Transfer"
 
-#: src/pages/stock/StockDetail.tsx:901
+#: src/pages/stock/StockDetail.tsx:914
 msgid "Scan into location"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:903
+#: src/pages/stock/StockDetail.tsx:916
 msgid "Scan this item into a location"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:915
+#: src/pages/stock/StockDetail.tsx:928
 msgid "Stock Operations"
 msgstr "Hoạt động kho"
 
-#: src/pages/stock/StockDetail.tsx:920
-#: src/tables/build/BuildOutputTable.tsx:623
+#: src/pages/stock/StockDetail.tsx:933
+#: src/tables/build/BuildOutputTable.tsx:625
 msgid "Serialize"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:921
+#: src/pages/stock/StockDetail.tsx:934
 msgid "Serialize stock"
 msgstr ""
-
-#: src/pages/stock/StockDetail.tsx:946
-msgid "Stock Item Actions"
-msgstr "Thao tác kho items"
 
 #: src/pages/stock/StockDetail.tsx:950
 #~ msgid "Assign to Customer"
@@ -9355,55 +9396,59 @@ msgstr "Thao tác kho items"
 #~ msgid "Assign to a customer"
 #~ msgstr "Assign to a customer"
 
-#: src/pages/stock/StockDetail.tsx:957
+#: src/pages/stock/StockDetail.tsx:959
+msgid "Stock Item Actions"
+msgstr "Thao tác kho items"
+
+#: src/pages/stock/StockDetail.tsx:970
 msgid "Convert"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:958
+#: src/pages/stock/StockDetail.tsx:971
 msgid "Convert this stock item to a different part"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:1023
-#: src/tables/stock/StockItemTable.tsx:266
+#: src/pages/stock/StockDetail.tsx:1036
+#: src/tables/stock/StockItemTable.tsx:267
 msgid "Stale"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:1029
-#: src/tables/stock/StockItemTable.tsx:260
+#: src/pages/stock/StockDetail.tsx:1042
+#: src/tables/stock/StockItemTable.tsx:261
 msgid "Expired"
 msgstr ""
 
-#: src/pages/stock/StockDetail.tsx:1035
+#: src/pages/stock/StockDetail.tsx:1048
 msgid "Unavailable"
 msgstr ""
 
-#: src/pages/stock/TransferOrderDetail.tsx:317
+#: src/pages/stock/TransferOrderDetail.tsx:322
 msgid "Transferred Stock"
 msgstr ""
 
-#: src/pages/stock/TransferOrderDetail.tsx:370
+#: src/pages/stock/TransferOrderDetail.tsx:375
 msgid "Edit Transfer Order"
 msgstr ""
 
-#: src/pages/stock/TransferOrderDetail.tsx:388
-#: src/tables/stock/TransferOrderTable.tsx:143
-#: src/tables/stock/TransferOrderTable.tsx:154
+#: src/pages/stock/TransferOrderDetail.tsx:394
+#: src/tables/stock/TransferOrderTable.tsx:86
+#: src/tables/stock/TransferOrderTable.tsx:97
 msgid "Add Transfer Order"
 msgstr ""
 
-#: src/pages/stock/TransferOrderDetail.tsx:397
+#: src/pages/stock/TransferOrderDetail.tsx:403
 msgid "Issue Transfer Order"
 msgstr ""
 
-#: src/pages/stock/TransferOrderDetail.tsx:405
+#: src/pages/stock/TransferOrderDetail.tsx:411
 msgid "Cancel Transfer Order"
 msgstr ""
 
-#: src/pages/stock/TransferOrderDetail.tsx:413
+#: src/pages/stock/TransferOrderDetail.tsx:419
 msgid "Hold Transfer Order"
 msgstr ""
 
-#: src/pages/stock/TransferOrderDetail.tsx:421
+#: src/pages/stock/TransferOrderDetail.tsx:427
 msgid "Complete Transfer Order"
 msgstr ""
 
@@ -9492,7 +9537,7 @@ msgid "Stock Information"
 msgstr "Thông tin kho"
 
 #: src/tables/ColumnRenderers.tsx:544
-#: src/tables/build/BuildOutputTable.tsx:712
+#: src/tables/build/BuildOutputTable.tsx:714
 msgid "Allocated Lines"
 msgstr ""
 
@@ -9652,7 +9697,7 @@ msgid "Show items with a start date after this date"
 msgstr ""
 
 #: src/tables/Filter.tsx:257
-#: src/tables/stock/TransferOrderTable.tsx:81
+#: src/tables/stock/TransferOrderFilters.tsx:63
 msgid "Has Start Date"
 msgstr ""
 
@@ -9661,7 +9706,7 @@ msgid "Show items with a start date"
 msgstr ""
 
 #: src/tables/Filter.tsx:266
-#: src/tables/stock/TransferOrderTable.tsx:75
+#: src/tables/stock/TransferOrderFilters.tsx:57
 msgid "Has Target Date"
 msgstr ""
 
@@ -9754,77 +9799,105 @@ msgstr ""
 msgid "Filter by responsible owner"
 msgstr ""
 
-#: src/tables/Filter.tsx:414
+#: src/tables/Filter.tsx:410
+msgid "Filter by tags"
+msgstr ""
+
+#: src/tables/Filter.tsx:437
 #: src/tables/settings/ApiTokenTable.tsx:128
 #: src/tables/stock/StockTrackingTable.tsx:238
 msgid "Filter by user"
 msgstr ""
 
-#: src/tables/Filter.tsx:426
+#: src/tables/Filter.tsx:449
 msgid "Filter by manufacturer"
 msgstr ""
 
-#: src/tables/Filter.tsx:439
+#: src/tables/Filter.tsx:462
 msgid "Filter by supplier"
 msgstr ""
 
-#: src/tables/Filter.tsx:452
+#: src/tables/Filter.tsx:475
 msgid "Filter by user who created the order"
 msgstr ""
 
-#: src/tables/Filter.tsx:460
+#: src/tables/Filter.tsx:483
 msgid "Filter by user who issued the order"
 msgstr ""
 
-#: src/tables/Filter.tsx:468
+#: src/tables/Filter.tsx:491
 msgid "Filter by part category"
 msgstr ""
 
-#: src/tables/Filter.tsx:479
+#: src/tables/Filter.tsx:502
 msgid "Filter by stock location"
 msgstr ""
 
-#: src/tables/FilterSelectDrawer.tsx:97
+#: src/tables/FilterSelectDrawer.tsx:105
 msgid "Remove filter"
 msgstr "Xoá bộ lọc"
 
-#: src/tables/FilterSelectDrawer.tsx:143
-#: src/tables/FilterSelectDrawer.tsx:145
-#: src/tables/FilterSelectDrawer.tsx:192
+#: src/tables/FilterSelectDrawer.tsx:166
+msgid "Select one or more values"
+msgstr ""
+
+#: src/tables/FilterSelectDrawer.tsx:227
+#: src/tables/FilterSelectDrawer.tsx:229
+#: src/tables/FilterSelectDrawer.tsx:284
 msgid "Select filter value"
 msgstr "Lựa chọn giá trị để lọc"
 
-#: src/tables/FilterSelectDrawer.tsx:157
+#: src/tables/FilterSelectDrawer.tsx:249
 msgid "Enter filter value"
 msgstr ""
 
-#: src/tables/FilterSelectDrawer.tsx:179
+#: src/tables/FilterSelectDrawer.tsx:271
 msgid "Select date value"
 msgstr ""
 
-#: src/tables/FilterSelectDrawer.tsx:301
+#: src/tables/FilterSelectDrawer.tsx:393
 msgid "Select filter"
 msgstr "Chọn bộ lọc"
 
-#: src/tables/FilterSelectDrawer.tsx:302
+#: src/tables/FilterSelectDrawer.tsx:394
 msgid "Filter"
 msgstr "Bộ lọc"
 
-#: src/tables/FilterSelectDrawer.tsx:354
+#: src/tables/FilterSelectDrawer.tsx:422
+msgid "Saved Filter Groups"
+msgstr ""
+
+#: src/tables/FilterSelectDrawer.tsx:443
+msgid "Load filter group"
+msgstr ""
+
+#: src/tables/FilterSelectDrawer.tsx:458
+msgid "Delete filter group"
+msgstr ""
+
+#: src/tables/FilterSelectDrawer.tsx:526
 #: src/tables/InvenTreeTableHeader.tsx:263
 msgid "Table Filters"
 msgstr "Bộ lọc bảng"
 
-#: src/tables/FilterSelectDrawer.tsx:392
+#: src/tables/FilterSelectDrawer.tsx:566
 msgid "Add Filter"
 msgstr "Thêm bộ lọc"
 
-#: src/tables/FilterSelectDrawer.tsx:401
+#: src/tables/FilterSelectDrawer.tsx:575
 msgid "Clear Filters"
 msgstr "Xóa bộ lọc"
 
+#: src/tables/FilterSelectDrawer.tsx:585
+msgid "Group name"
+msgstr ""
+
+#: src/tables/FilterSelectDrawer.tsx:624
+msgid "Save Filters"
+msgstr ""
+
 #: src/tables/InvenTreeTable.tsx:51
-#: src/tables/InvenTreeTable.tsx:522
+#: src/tables/InvenTreeTable.tsx:534
 msgid "No records found"
 msgstr "Không tìm thấy biểu ghi"
 
@@ -9856,7 +9929,7 @@ msgstr ""
 #~ msgid "This action cannot be undone!"
 #~ msgstr "This action cannot be undone!"
 
-#: src/tables/InvenTreeTable.tsx:567
+#: src/tables/InvenTreeTable.tsx:579
 msgid "Server returned incorrect data type"
 msgstr "Máy chủ trả chưa đúng dữ liệu"
 
@@ -9865,7 +9938,7 @@ msgstr "Máy chủ trả chưa đúng dữ liệu"
 #~ msgid "Print actions"
 #~ msgstr "Print actions"
 
-#: src/tables/InvenTreeTable.tsx:600
+#: src/tables/InvenTreeTable.tsx:612
 msgid "Error loading table data"
 msgstr ""
 
@@ -9882,7 +9955,7 @@ msgstr ""
 #~ msgid "Clear custom query filters"
 #~ msgstr "Clear custom query filters"
 
-#: src/tables/InvenTreeTable.tsx:732
+#: src/tables/InvenTreeTable.tsx:744
 msgid "View {model}"
 msgstr ""
 
@@ -10035,8 +10108,8 @@ msgstr "Hiển thị items có thể theo dõi"
 
 #: src/tables/bom/BomTable.tsx:457
 #: src/tables/purchasing/ManufacturerPartParametricTable.tsx:42
-#: src/tables/purchasing/ManufacturerPartTable.tsx:154
-#: src/tables/purchasing/SupplierPartTable.tsx:259
+#: src/tables/purchasing/ManufacturerPartTable.tsx:155
+#: src/tables/purchasing/SupplierPartTable.tsx:261
 msgid "Active Part"
 msgstr ""
 
@@ -10088,7 +10161,7 @@ msgid "Show consumable items"
 msgstr "Hiện items tiêu hao"
 
 #: src/tables/bom/BomTable.tsx:507
-#: src/tables/part/PartTableFilters.tsx:129
+#: src/tables/part/PartTableFilters.tsx:131
 msgid "Has Pricing"
 msgstr "Có định giá"
 
@@ -10180,8 +10253,8 @@ msgstr "Không thể sửa BOM, do nguyên liệu bị khoá"
 #: src/tables/bom/UsedInTable.tsx:46
 #: src/tables/build/BuildLineTable.tsx:213
 #: src/tables/part/PartBuildAllocationsTable.tsx:60
-#: src/tables/part/PartTableFilters.tsx:23
-#: src/tables/stock/StockItemTable.tsx:195
+#: src/tables/part/PartTableFilters.tsx:25
+#: src/tables/stock/StockItemTable.tsx:196
 msgid "Assembly"
 msgstr "Lắp ráp"
 
@@ -10194,7 +10267,7 @@ msgid "Show active assemblies"
 msgstr "Hiện dây chuyền đang hoạt động"
 
 #: src/tables/bom/UsedInTable.tsx:110
-#: src/tables/part/PartTableFilters.tsx:53
+#: src/tables/part/PartTableFilters.tsx:55
 #: src/tables/part/PartVariantTable.tsx:30
 msgid "Trackable"
 msgstr "Có thể theo dõi"
@@ -10251,7 +10324,7 @@ msgstr ""
 #: src/tables/part/PartPurchaseOrdersTable.tsx:132
 #: src/tables/part/PartSalesAllocationsTable.tsx:67
 #: src/tables/sales/SalesOrderAllocationTable.tsx:123
-#: src/tables/sales/SalesOrderShipmentTable.tsx:145
+#: src/tables/sales/SalesOrderShipmentTable.tsx:143
 #: src/tables/stock/TransferOrderAllocationTable.tsx:107
 msgid "Order Status"
 msgstr ""
@@ -10342,12 +10415,12 @@ msgid "Show optional lines"
 msgstr ""
 
 #: src/tables/build/BuildLineTable.tsx:218
-#: src/tables/part/PartTableFilters.tsx:47
+#: src/tables/part/PartTableFilters.tsx:49
 msgid "Testable"
 msgstr ""
 
 #: src/tables/build/BuildLineTable.tsx:223
-#: src/tables/stock/StockItemTable.tsx:250
+#: src/tables/stock/StockItemTable.tsx:251
 msgid "Tracked"
 msgstr ""
 
@@ -10393,12 +10466,12 @@ msgid "Create Build Order"
 msgstr ""
 
 #: src/tables/build/BuildLineTable.tsx:583
-#: src/tables/build/BuildOutputTable.tsx:226
+#: src/tables/build/BuildOutputTable.tsx:228
 msgid "Allocating stock to build order"
 msgstr ""
 
 #: src/tables/build/BuildLineTable.tsx:584
-#: src/tables/build/BuildOutputTable.tsx:227
+#: src/tables/build/BuildOutputTable.tsx:229
 #: src/tables/sales/SalesOrderLineItemTable.tsx:338
 msgid "Stock allocation complete"
 msgstr ""
@@ -10410,8 +10483,8 @@ msgstr ""
 #: src/tables/build/BuildLineTable.tsx:594
 #: src/tables/build/BuildLineTable.tsx:602
 #: src/tables/build/BuildLineTable.tsx:856
-#: src/tables/build/BuildOutputTable.tsx:250
-#: src/tables/build/BuildOutputTable.tsx:534
+#: src/tables/build/BuildOutputTable.tsx:252
+#: src/tables/build/BuildOutputTable.tsx:536
 #: src/tables/sales/SalesOrderLineItemTable.tsx:369
 #: src/tables/sales/SalesOrderLineItemTable.tsx:440
 msgid "Auto Allocate Stock"
@@ -10437,8 +10510,8 @@ msgstr ""
 #: src/tables/build/BuildLineTable.tsx:662
 #: src/tables/build/BuildLineTable.tsx:805
 #: src/tables/build/BuildLineTable.tsx:909
-#: src/tables/build/BuildOutputTable.tsx:445
-#: src/tables/build/BuildOutputTable.tsx:450
+#: src/tables/build/BuildOutputTable.tsx:447
+#: src/tables/build/BuildOutputTable.tsx:452
 msgid "Deallocate Stock"
 msgstr ""
 
@@ -10464,7 +10537,7 @@ msgstr ""
 msgid "View Part"
 msgstr ""
 
-#: src/tables/build/BuildOrderFilters.tsx:77
+#: src/tables/build/BuildOrderFilters.tsx:79
 msgid "Show external build orders"
 msgstr ""
 
@@ -10511,7 +10584,7 @@ msgstr ""
 #~ msgid "Auto-allocation in progress"
 #~ msgstr "Auto-allocation in progress"
 
-#: src/tables/build/BuildOutputTable.tsx:251
+#: src/tables/build/BuildOutputTable.tsx:253
 msgid "Automatically allocate tracked BOM items to this build according to the selected options"
 msgstr ""
 
@@ -10519,55 +10592,55 @@ msgstr ""
 #~ msgid "Edit build output"
 #~ msgstr "Edit build output"
 
-#: src/tables/build/BuildOutputTable.tsx:330
-#: src/tables/build/BuildOutputTable.tsx:575
+#: src/tables/build/BuildOutputTable.tsx:332
+#: src/tables/build/BuildOutputTable.tsx:577
 msgid "Add Build Output"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:333
+#: src/tables/build/BuildOutputTable.tsx:335
 msgid "Build output created"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:355
+#: src/tables/build/BuildOutputTable.tsx:357
 msgid "Completing build outputs"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:356
+#: src/tables/build/BuildOutputTable.tsx:358
 msgid "Build outputs have been completed"
 msgstr "Xây dựng đầu ra đã hoàn thành"
 
-#: src/tables/build/BuildOutputTable.tsx:365
+#: src/tables/build/BuildOutputTable.tsx:367
 msgid "Scrapping build outputs"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:366
+#: src/tables/build/BuildOutputTable.tsx:368
 msgid "Build outputs have been scrapped"
 msgstr "Xây dựng đầu ra đã bị hủy bỏ"
 
-#: src/tables/build/BuildOutputTable.tsx:375
+#: src/tables/build/BuildOutputTable.tsx:377
 msgid "Cancelling build outputs"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:376
+#: src/tables/build/BuildOutputTable.tsx:378
 msgid "Build outputs have been cancelled"
 msgstr "Xây dựng đầu ra đã bị hủy"
 
-#: src/tables/build/BuildOutputTable.tsx:436
-#: src/tables/build/BuildOutputTable.tsx:645
+#: src/tables/build/BuildOutputTable.tsx:438
+#: src/tables/build/BuildOutputTable.tsx:647
 msgid "Edit Build Output"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:452
+#: src/tables/build/BuildOutputTable.tsx:454
 msgid "This action will deallocate all stock from the selected build output"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:477
+#: src/tables/build/BuildOutputTable.tsx:479
 msgid "Serialize Build Output"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:495
+#: src/tables/build/BuildOutputTable.tsx:497
 #: src/tables/part/PartTestResultTable.tsx:319
-#: src/tables/stock/StockItemTable.tsx:190
+#: src/tables/stock/StockItemTable.tsx:191
 msgid "Filter by stock status"
 msgstr ""
 
@@ -10575,63 +10648,63 @@ msgstr ""
 #~ msgid "View Build Output"
 #~ msgstr "View Build Output"
 
-#: src/tables/build/BuildOutputTable.tsx:542
+#: src/tables/build/BuildOutputTable.tsx:544
 msgid "Complete selected outputs"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:553
+#: src/tables/build/BuildOutputTable.tsx:555
 msgid "Scrap selected outputs"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:564
+#: src/tables/build/BuildOutputTable.tsx:566
 msgid "Cancel selected outputs"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:595
+#: src/tables/build/BuildOutputTable.tsx:597
 msgid "Allocate"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:596
+#: src/tables/build/BuildOutputTable.tsx:598
 msgid "Allocate stock to build output"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:609
+#: src/tables/build/BuildOutputTable.tsx:611
 msgid "Deallocate"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:610
+#: src/tables/build/BuildOutputTable.tsx:612
 msgid "Deallocate stock from build output"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:624
+#: src/tables/build/BuildOutputTable.tsx:626
 msgid "Serialize build output"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:635
+#: src/tables/build/BuildOutputTable.tsx:637
 msgid "Complete build output"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:652
+#: src/tables/build/BuildOutputTable.tsx:654
 msgid "Scrap"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:653
+#: src/tables/build/BuildOutputTable.tsx:655
 msgid "Scrap build output"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:663
+#: src/tables/build/BuildOutputTable.tsx:665
 msgid "Cancel build output"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:727
+#: src/tables/build/BuildOutputTable.tsx:729
 msgid "Required Tests"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:803
+#: src/tables/build/BuildOutputTable.tsx:805
 msgid "External Build"
 msgstr ""
 
-#: src/tables/build/BuildOutputTable.tsx:805
+#: src/tables/build/BuildOutputTable.tsx:807
 msgid "This build order is fulfilled by an external purchase order"
 msgstr ""
 
@@ -10660,25 +10733,25 @@ msgstr ""
 #~ msgid "New Company"
 #~ msgstr "New Company"
 
-#: src/tables/company/CompanyTable.tsx:79
-#: src/tables/company/CompanyTable.tsx:130
+#: src/tables/company/CompanyTable.tsx:80
+#: src/tables/company/CompanyTable.tsx:132
 msgid "Add Company"
 msgstr ""
 
-#: src/tables/company/CompanyTable.tsx:102
+#: src/tables/company/CompanyTable.tsx:103
 #: src/tables/company/ParametricCompanyTable.tsx:20
 msgid "Show active companies"
 msgstr ""
 
-#: src/tables/company/CompanyTable.tsx:107
+#: src/tables/company/CompanyTable.tsx:108
 msgid "Show companies which are suppliers"
 msgstr ""
 
-#: src/tables/company/CompanyTable.tsx:112
+#: src/tables/company/CompanyTable.tsx:113
 msgid "Show companies which are manufacturers"
 msgstr ""
 
-#: src/tables/company/CompanyTable.tsx:117
+#: src/tables/company/CompanyTable.tsx:118
 msgid "Show companies which are customers"
 msgstr ""
 
@@ -10912,7 +10985,7 @@ msgid "Show templates with choices"
 msgstr ""
 
 #: src/tables/general/ParameterTemplateTable.tsx:138
-#: src/tables/part/PartTableFilters.tsx:59
+#: src/tables/part/PartTableFilters.tsx:61
 msgid "Has Units"
 msgstr "Có đơn vị"
 
@@ -11225,7 +11298,7 @@ msgid "You are subscribed to notifications for this category"
 msgstr ""
 
 #: src/tables/part/PartCategoryTable.tsx:86
-#: src/tables/part/PartTableFilters.tsx:35
+#: src/tables/part/PartTableFilters.tsx:37
 msgid "Include Subcategories"
 msgstr "Bao gồm danh mục con"
 
@@ -11310,7 +11383,7 @@ msgid "Show received items"
 msgstr ""
 
 #: src/tables/part/PartSalesAllocationsTable.tsx:88
-#: src/tables/sales/SalesOrderShipmentTable.tsx:258
+#: src/tables/sales/SalesOrderShipmentTable.tsx:256
 msgid "View Sales Order"
 msgstr ""
 
@@ -11375,131 +11448,131 @@ msgstr ""
 msgid "Import parts from a supplier plugin"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:12
+#: src/tables/part/PartTableFilters.tsx:14
 msgid "Filter by part active status"
 msgstr "Lọc theo trạng thái mở phụ kiện"
 
-#: src/tables/part/PartTableFilters.tsx:18
+#: src/tables/part/PartTableFilters.tsx:20
 msgid "Filter by part locked status"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:24
+#: src/tables/part/PartTableFilters.tsx:26
 msgid "Filter by assembly attribute"
 msgstr "Lọc theo thuộc tính lắp ráp"
 
-#: src/tables/part/PartTableFilters.tsx:29
+#: src/tables/part/PartTableFilters.tsx:31
 msgid "BOM Valid"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:30
+#: src/tables/part/PartTableFilters.tsx:32
 msgid "Filter by parts with a valid BOM"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:36
+#: src/tables/part/PartTableFilters.tsx:38
 msgid "Include parts in subcategories"
 msgstr "Bao gồm phụ kiên trong danh mục con"
 
-#: src/tables/part/PartTableFilters.tsx:42
+#: src/tables/part/PartTableFilters.tsx:44
 msgid "Filter by component attribute"
 msgstr "Lọc theo thuộc tính thành phần"
 
-#: src/tables/part/PartTableFilters.tsx:48
+#: src/tables/part/PartTableFilters.tsx:50
 msgid "Filter by testable attribute"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:54
+#: src/tables/part/PartTableFilters.tsx:56
 msgid "Filter by trackable attribute"
 msgstr "Lọc theo thuộc tính có thể theo dõi"
 
-#: src/tables/part/PartTableFilters.tsx:60
+#: src/tables/part/PartTableFilters.tsx:62
 msgid "Filter by parts which have units"
 msgstr "Lọc theo phụ kiện có chứa đơn vị"
 
-#: src/tables/part/PartTableFilters.tsx:65
+#: src/tables/part/PartTableFilters.tsx:67
 msgid "Has IPN"
 msgstr "Có IPN"
 
-#: src/tables/part/PartTableFilters.tsx:66
+#: src/tables/part/PartTableFilters.tsx:68
 msgid "Filter by parts which have an internal part number"
 msgstr "Lọc theo sản phẩm có số sản phẩm nội bộ"
 
-#: src/tables/part/PartTableFilters.tsx:71
+#: src/tables/part/PartTableFilters.tsx:73
 msgid "Has Stock"
 msgstr "Có kho"
 
-#: src/tables/part/PartTableFilters.tsx:72
+#: src/tables/part/PartTableFilters.tsx:74
 msgid "Filter by parts which have stock"
 msgstr "Lọc theo sản phẩm có trong kho"
 
-#: src/tables/part/PartTableFilters.tsx:78
+#: src/tables/part/PartTableFilters.tsx:80
 msgid "Filter by parts which have low stock"
 msgstr "Lọc theo sản phẩm có ít hàng"
 
-#: src/tables/part/PartTableFilters.tsx:84
+#: src/tables/part/PartTableFilters.tsx:86
 msgid "Filter by parts which have high stock"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:89
+#: src/tables/part/PartTableFilters.tsx:91
 msgid "Purchaseable"
 msgstr "Có thể mua"
 
-#: src/tables/part/PartTableFilters.tsx:90
+#: src/tables/part/PartTableFilters.tsx:92
 msgid "Filter by parts which are purchaseable"
 msgstr "Lọc theo sản phẩm có thể mua"
 
-#: src/tables/part/PartTableFilters.tsx:95
+#: src/tables/part/PartTableFilters.tsx:97
 msgid "Salable"
 msgstr "Có thể bán"
 
-#: src/tables/part/PartTableFilters.tsx:96
+#: src/tables/part/PartTableFilters.tsx:98
 msgid "Filter by parts which are salable"
 msgstr "Lọc theo sản phẩm có thể bán"
 
-#: src/tables/part/PartTableFilters.tsx:102
+#: src/tables/part/PartTableFilters.tsx:104
 msgid "Filter by parts which are virtual"
 msgstr "Lọc theo sản phẩm ảo"
 
-#: src/tables/part/PartTableFilters.tsx:107
+#: src/tables/part/PartTableFilters.tsx:109
 msgid "Is Template"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:108
+#: src/tables/part/PartTableFilters.tsx:110
 msgid "Filter by parts which are templates"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:113
+#: src/tables/part/PartTableFilters.tsx:115
 msgid "Is Variant"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:114
+#: src/tables/part/PartTableFilters.tsx:116
 msgid "Filter by parts which are variants"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:119
+#: src/tables/part/PartTableFilters.tsx:121
 msgid "Is Revision"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:120
+#: src/tables/part/PartTableFilters.tsx:122
 msgid "Filter by parts which are revisions"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:124
+#: src/tables/part/PartTableFilters.tsx:126
 msgid "Has Revisions"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:125
+#: src/tables/part/PartTableFilters.tsx:127
 msgid "Filter by parts which have revisions"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:130
+#: src/tables/part/PartTableFilters.tsx:132
 msgid "Filter by parts which have pricing information"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:136
+#: src/tables/part/PartTableFilters.tsx:138
 msgid "Filter by parts which have available stock"
 msgstr ""
 
-#: src/tables/part/PartTableFilters.tsx:142
+#: src/tables/part/PartTableFilters.tsx:144
 msgid "Filter by parts to which the user is subscribed"
 msgstr ""
 
@@ -11897,7 +11970,7 @@ msgid "Sample"
 msgstr "Mẫu"
 
 #: src/tables/plugin/PluginListTable.tsx:440
-#: src/tables/stock/StockItemTable.tsx:234
+#: src/tables/stock/StockItemTable.tsx:235
 msgid "Installed"
 msgstr "Đã cài đặt"
 
@@ -11918,23 +11991,23 @@ msgstr "Đã cài đặt"
 #~ msgstr "Are you sure you want to delete this parameter?"
 
 #: src/tables/purchasing/ManufacturerPartParametricTable.tsx:31
-#: src/tables/purchasing/ManufacturerPartTable.tsx:100
-#: src/tables/purchasing/SupplierPartTable.tsx:122
+#: src/tables/purchasing/ManufacturerPartTable.tsx:101
+#: src/tables/purchasing/SupplierPartTable.tsx:124
 msgid "MPN"
 msgstr "MPN"
 
 #: src/tables/purchasing/ManufacturerPartParametricTable.tsx:43
-#: src/tables/purchasing/ManufacturerPartTable.tsx:155
+#: src/tables/purchasing/ManufacturerPartTable.tsx:156
 msgid "Show manufacturer parts for active internal parts."
 msgstr ""
 
 #: src/tables/purchasing/ManufacturerPartParametricTable.tsx:48
-#: src/tables/purchasing/ManufacturerPartTable.tsx:160
+#: src/tables/purchasing/ManufacturerPartTable.tsx:161
 msgid "Active Manufacturer"
 msgstr ""
 
 #: src/tables/purchasing/ManufacturerPartParametricTable.tsx:49
-#: src/tables/purchasing/ManufacturerPartTable.tsx:162
+#: src/tables/purchasing/ManufacturerPartTable.tsx:163
 msgid "Show manufacturer parts for active manufacturers."
 msgstr ""
 
@@ -11989,7 +12062,7 @@ msgstr "Nhận hạng mục"
 msgid "Receive items"
 msgstr "Nhận hàng hóa"
 
-#: src/tables/purchasing/SupplierPartTable.tsx:160
+#: src/tables/purchasing/SupplierPartTable.tsx:162
 msgid "Base units"
 msgstr "Đơn vị cơ sở"
 
@@ -12005,35 +12078,35 @@ msgstr "Đơn vị cơ sở"
 #~ msgid "Are you sure you want to remove this supplier part?"
 #~ msgstr "Are you sure you want to remove this supplier part?"
 
-#: src/tables/purchasing/SupplierPartTable.tsx:226
+#: src/tables/purchasing/SupplierPartTable.tsx:228
 msgid "Add supplier part"
 msgstr "Thêm sản phẩm nhà cung cấp"
 
-#: src/tables/purchasing/SupplierPartTable.tsx:234
+#: src/tables/purchasing/SupplierPartTable.tsx:236
 msgid "Import supplier part"
 msgstr ""
 
-#: src/tables/purchasing/SupplierPartTable.tsx:250
+#: src/tables/purchasing/SupplierPartTable.tsx:252
 msgid "Show active supplier parts"
 msgstr ""
 
-#: src/tables/purchasing/SupplierPartTable.tsx:255
+#: src/tables/purchasing/SupplierPartTable.tsx:257
 msgid "Show primary supplier parts"
 msgstr ""
 
-#: src/tables/purchasing/SupplierPartTable.tsx:260
+#: src/tables/purchasing/SupplierPartTable.tsx:262
 msgid "Show active internal parts"
 msgstr ""
 
-#: src/tables/purchasing/SupplierPartTable.tsx:264
+#: src/tables/purchasing/SupplierPartTable.tsx:266
 msgid "Active Supplier"
 msgstr ""
 
-#: src/tables/purchasing/SupplierPartTable.tsx:265
+#: src/tables/purchasing/SupplierPartTable.tsx:267
 msgid "Show active suppliers"
 msgstr ""
 
-#: src/tables/purchasing/SupplierPartTable.tsx:270
+#: src/tables/purchasing/SupplierPartTable.tsx:272
 msgid "Show supplier parts with stock"
 msgstr ""
 
@@ -12172,39 +12245,39 @@ msgstr ""
 #~ msgid "Delete Shipment"
 #~ msgstr "Delete Shipment"
 
-#: src/tables/sales/SalesOrderShipmentTable.tsx:79
+#: src/tables/sales/SalesOrderShipmentTable.tsx:77
 msgid "Create Shipment"
 msgstr ""
 
-#: src/tables/sales/SalesOrderShipmentTable.tsx:80
+#: src/tables/sales/SalesOrderShipmentTable.tsx:78
 msgid "Shipment created"
 msgstr ""
 
-#: src/tables/sales/SalesOrderShipmentTable.tsx:159
+#: src/tables/sales/SalesOrderShipmentTable.tsx:157
 msgid "Items"
 msgstr ""
 
-#: src/tables/sales/SalesOrderShipmentTable.tsx:243
+#: src/tables/sales/SalesOrderShipmentTable.tsx:241
 msgid "Edit shipment"
 msgstr ""
 
-#: src/tables/sales/SalesOrderShipmentTable.tsx:251
+#: src/tables/sales/SalesOrderShipmentTable.tsx:249
 msgid "Cancel shipment"
 msgstr ""
 
-#: src/tables/sales/SalesOrderShipmentTable.tsx:281
+#: src/tables/sales/SalesOrderShipmentTable.tsx:279
 msgid "Add shipment"
 msgstr ""
 
-#: src/tables/sales/SalesOrderShipmentTable.tsx:295
+#: src/tables/sales/SalesOrderShipmentTable.tsx:293
 msgid "Show shipments which have been checked"
 msgstr ""
 
-#: src/tables/sales/SalesOrderShipmentTable.tsx:300
+#: src/tables/sales/SalesOrderShipmentTable.tsx:298
 msgid "Show shipments which have been shipped"
 msgstr ""
 
-#: src/tables/sales/SalesOrderShipmentTable.tsx:305
+#: src/tables/sales/SalesOrderShipmentTable.tsx:303
 msgid "Show shipments which have been delivered"
 msgstr ""
 
@@ -12842,112 +12915,112 @@ msgstr ""
 msgid "Icon"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:167
+#: src/tables/stock/StockItemTable.tsx:168
 msgid "Stocktake Date"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:185
+#: src/tables/stock/StockItemTable.tsx:186
 msgid "Show stock for active parts"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:196
+#: src/tables/stock/StockItemTable.tsx:197
 msgid "Show stock for assembled parts"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:201
+#: src/tables/stock/StockItemTable.tsx:202
 msgid "Show items which have been allocated"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:206
+#: src/tables/stock/StockItemTable.tsx:207
 msgid "Show items which are available"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:210
+#: src/tables/stock/StockItemTable.tsx:211
 #: src/tables/stock/StockLocationTable.tsx:38
 msgid "Include Sublocations"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:211
+#: src/tables/stock/StockItemTable.tsx:212
 msgid "Include stock in sublocations"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:215
+#: src/tables/stock/StockItemTable.tsx:216
 msgid "Depleted"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:216
+#: src/tables/stock/StockItemTable.tsx:217
 msgid "Show depleted stock items"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:222
+#: src/tables/stock/StockItemTable.tsx:223
 msgid "Show items which are in production"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:230
+#: src/tables/stock/StockItemTable.tsx:231
 msgid "Show items which have been consumed by a build order"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:235
+#: src/tables/stock/StockItemTable.tsx:236
 msgid "Show stock items which are installed in other items"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:239
+#: src/tables/stock/StockItemTable.tsx:240
 msgid "Sent to Customer"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:240
+#: src/tables/stock/StockItemTable.tsx:241
 msgid "Show items which have been sent to a customer"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:251
+#: src/tables/stock/StockItemTable.tsx:252
 msgid "Show tracked items"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:255
+#: src/tables/stock/StockItemTable.tsx:256
 msgid "Has Purchase Price"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:256
+#: src/tables/stock/StockItemTable.tsx:257
 msgid "Show items which have a purchase price"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:261
+#: src/tables/stock/StockItemTable.tsx:262
 msgid "Show items which have expired"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:267
+#: src/tables/stock/StockItemTable.tsx:268
 msgid "Show items which are stale"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:272
+#: src/tables/stock/StockItemTable.tsx:273
 msgid "Expired Before"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:273
+#: src/tables/stock/StockItemTable.tsx:274
 msgid "Show items which expired before this date"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:279
+#: src/tables/stock/StockItemTable.tsx:280
 msgid "Expired After"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:280
+#: src/tables/stock/StockItemTable.tsx:281
 msgid "Show items which expired after this date"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:290
+#: src/tables/stock/StockItemTable.tsx:291
 msgid "Stocktake Before"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:291
+#: src/tables/stock/StockItemTable.tsx:292
 msgid "Show items counted before this date"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:296
+#: src/tables/stock/StockItemTable.tsx:297
 msgid "Stocktake After"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:297
+#: src/tables/stock/StockItemTable.tsx:298
 msgid "Show items counted after this date"
 msgstr ""
 
@@ -12955,19 +13028,19 @@ msgstr ""
 #~ msgid "Show stock for assmebled parts"
 #~ msgstr "Show stock for assmebled parts"
 
-#: src/tables/stock/StockItemTable.tsx:302
+#: src/tables/stock/StockItemTable.tsx:303
 msgid "Has Stocktake Date"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:303
+#: src/tables/stock/StockItemTable.tsx:304
 msgid "Show items which have a stocktake date"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:307
+#: src/tables/stock/StockItemTable.tsx:308
 msgid "External Location"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:308
+#: src/tables/stock/StockItemTable.tsx:309
 msgid "Show items in an external location"
 msgstr ""
 
@@ -12983,11 +13056,11 @@ msgstr ""
 #~ msgid "Serial Number GTE"
 #~ msgstr "Serial Number GTE"
 
-#: src/tables/stock/StockItemTable.tsx:425
+#: src/tables/stock/StockItemTable.tsx:427
 msgid "Stock item created"
 msgstr ""
 
-#: src/tables/stock/StockItemTable.tsx:447
+#: src/tables/stock/StockItemTable.tsx:449
 msgid "Order items"
 msgstr ""
 
@@ -13183,16 +13256,16 @@ msgstr ""
 #~ msgid "Total"
 #~ msgstr "Total"
 
-#: src/tables/stock/TransferOrderLineItemTable.tsx:194
-msgid "Transferred"
-msgstr ""
-
-#: src/tables/stock/TransferOrderTable.tsx:76
+#: src/tables/stock/TransferOrderFilters.tsx:58
 msgid "Show orders with a target date"
 msgstr ""
 
-#: src/tables/stock/TransferOrderTable.tsx:82
+#: src/tables/stock/TransferOrderFilters.tsx:64
 msgid "Show orders with a start date"
+msgstr ""
+
+#: src/tables/stock/TransferOrderLineItemTable.tsx:194
+msgid "Transferred"
 msgstr ""
 
 #: src/views/MobileAppView.tsx:25
